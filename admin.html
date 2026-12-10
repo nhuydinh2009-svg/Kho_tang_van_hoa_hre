@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quản lý nội dung | Kho tàng văn hóa H'rê</title>
+<style>
+:root{--g:#244b38;--gold:#d8ad62;--paper:#fbf8ef;--line:#e5dccb;--muted:#777568}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:#29291f;font:14px/1.6 Arial,sans-serif}
+header{background:var(--g);color:white;padding:22px max(5vw,18px);display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+header h1{font-size:19px;margin:0}header p{margin:3px 0 0;color:#dbe5d9;font-size:12px}
+header a{color:#f0d69e;text-decoration:none;font-weight:bold}
+main{max-width:1100px;margin:28px auto;padding:0 18px}
+.notice{background:#f0e7d4;border-left:4px solid var(--gold);padding:13px 16px;margin-bottom:22px;font-size:13px}
+.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}
+button,.button{border:0;background:var(--g);color:white;padding:10px 15px;border-radius:4px;cursor:pointer;font-weight:bold;font-size:12px;text-decoration:none;display:inline-block}
+button.secondary,.button.secondary{background:#e8e0d1;color:#354b3a}button.danger{background:#984e3c}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin:20px 0}
+.tabs button{background:transparent;color:#596454;border-radius:4px 4px 0 0}.tabs button.active{background:var(--g);color:white}
+.panel{background:white;border:1px solid var(--line);padding:22px;margin-bottom:20px}
+h2{font-size:19px;color:var(--g);margin:0 0 15px}
+.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+label{display:block;font-size:12px;font-weight:bold;color:#555;margin-bottom:5px}
+input,select,textarea{width:100%;border:1px solid #d8cfbd;border-radius:4px;padding:10px;font:13px Arial;background:#fff}
+textarea{min-height:110px;resize:vertical}.full{grid-column:1/-1}
+.hint{font-size:11px;color:var(--muted);font-weight:normal}
+.list{display:grid;gap:9px}.item{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:12px;border:1px solid var(--line);background:#fffdf8}.item strong{display:block;color:var(--g)}.item small{color:var(--muted)}
+.actions{display:flex;gap:6px;flex-wrap:wrap}.actions button{padding:7px 10px}
+.hidden{display:none!important}.empty{padding:20px;text-align:center;color:var(--muted);background:#f5f0e5}
+footer{color:var(--muted);font-size:11px;padding:10px 0 35px}
+@media(max-width:650px){.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.item{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div><h1>🌿 QUẢN LÝ KHO TÀNG VĂN HÓA H'RÊ</h1><p>Công cụ nhập và xuất nội dung – không cần sửa mã nguồn</p></div><a href="index.html" target="_blank">Mở website ↗</a></header>
+<main>
+<div class="notice"><b>Cách sử dụng:</b> Thầy nhập hoặc chỉnh sửa tư liệu ở trang này → nhấn <b>Xuất tệp data.js</b> → tải tệp mới lên GitHub, ghi đè tệp <code>data.js</code> cũ. Website sẽ cập nhật sau khi GitHub Pages triển khai lại. Trang quản lý chạy ngay trên máy tính, không cần đăng nhập hay gửi dữ liệu lên máy chủ.</div>
+<div class="toolbar">
+<button id="exportJs">⬇ Xuất tệp data.js</button>
+<button class="secondary" id="exportJson">Sao lưu dữ liệu JSON</button>
+<label class="button secondary" for="importJson">Nhập bản sao lưu</label><input class="hidden" type="file" id="importJson" accept=".json,application/json">
+<button class="secondary" id="reset">Nạp lại dữ liệu gốc</button>
+</div>
+<div class="tabs">
+<button class="active" data-tab="stories">Truyện cổ / Dân ca</button>
+<button data-tab="media">Âm thanh / Video</button>
+<button data-tab="artisans">Nghệ nhân</button>
+</div>
+
+<section id="stories" class="panel tab-panel">
+<h2 id="storyFormTitle">Thêm tư liệu truyện / dân ca</h2>
+<form id="storyForm">
+<input type="hidden" id="storyEditId">
+<div class="formgrid">
+<div><label>Mã tư liệu (không dấu, không khoảng trắng)</label><input id="sId" required placeholder="vi-du-truyen-01"></div>
+<div><label>Loại tư liệu</label><select id="sType"><option value="story">Truyện cổ</option><option value="legend">Truyền thuyết</option><option value="song">Dân ca</option></select></div>
+<div class="full"><label>Tên truyện / tên làn điệu</label><input id="sTitle" required></div>
+<div class="full"><label>Giới thiệu ngắn</label><textarea id="sSummary" required></textarea></div>
+<div><label>Nguyên bản tiếng H'rê <span class="hint">(đã được kiểm chứng)</span></label><textarea id="sHre"></textarea></div>
+<div><label>Bản dịch / diễn giải tiếng Việt</label><textarea id="sVi"></textarea></div>
+<div><label>Người kể / nghệ nhân</label><input id="sNarrator"></div>
+<div><label>Địa phương sưu tầm</label><input id="sLocation"></div>
+<div class="full"><label>Nguồn tư liệu, ngày ghi nhận, tình trạng đồng thuận công bố</label><textarea id="sSource"></textarea></div>
+<div class="full"><label>Đường dẫn ảnh (URL công khai, nếu có)</label><input id="sImage" type="url" placeholder="https://..."></div>
+<div><label>Đường dẫn âm thanh MP3 (nếu có)</label><input id="sAudio" type="url" placeholder="https://..."></div>
+<div><label>Đường dẫn video / YouTube (nếu có)</label><input id="sVideo" type="url" placeholder="https://..."></div>
+</div>
+<div class="toolbar"><button type="submit" id="saveStory">Lưu tư liệu</button><button type="button" class="secondary" id="clearStory">Xóa trắng biểu mẫu</button></div>
+</form>
+<h2>Danh sách tư liệu đã nhập</h2><div class="list" id="storyList"></div>
+</section>
+
+<section id="media" class="panel tab-panel hidden">
+<h2 id="mediaFormTitle">Thêm bản thu âm / video</h2>
+<form id="mediaForm"><input type="hidden" id="mediaEditId">
+<div class="formgrid">
+<div><label>Mã tư liệu</label><input id="mId" required placeholder="dan-ca-01"></div>
+<div><label>Loại phát</label><select id="mKind"><option value="audio">Âm thanh MP3</option><option value="youtube">Video YouTube</option><option value="video">Tệp video trực tiếp</option></select></div>
+<div class="full"><label>Tên tư liệu</label><input id="mTitle" required></div>
+<div class="full"><label>Mô tả</label><textarea id="mDescription"></textarea></div>
+<div class="full"><label>Đường dẫn tệp / video</label><input id="mUrl" type="url" placeholder="https://..." required></div>
+<div class="full"><label>Nguồn / người thể hiện / địa phương</label><input id="mCredit"></div>
+</div>
+<div class="toolbar"><button type="submit">Lưu tư liệu</button><button type="button" class="secondary" id="clearMedia">Xóa trắng biểu mẫu</button></div>
+</form>
+<h2>Danh sách âm thanh / video</h2><div class="list" id="mediaList"></div>
+</section>
+
+<section id="artisans" class="panel tab-panel hidden">
+<h2 id="artisanFormTitle">Thêm thông tin nghệ nhân</h2>
+<form id="artisanForm"><input type="hidden" id="artisanEditIndex">
+<div class="formgrid">
+<div><label>Họ tên / tên giới thiệu</label><input id="aName" required></div>
+<div><label>Vai trò</label><input id="aRole" placeholder="Nghệ nhân kể chuyện, người thực hành dân ca..."></div>
+<div><label>Địa phương</label><input id="aPlace"></div>
+<div><label>Ghi chú giới thiệu</label><input id="aNote"></div>
+</div>
+<div class="toolbar"><button type="submit">Lưu nghệ nhân</button><button type="button" class="secondary" id="clearArtisan">Xóa trắng biểu mẫu</button></div>
+</form>
+<h2>Danh sách nghệ nhân</h2><div class="list" id="artisanList"></div>
+</section>
+<footer>Gợi ý: thường xuyên sao lưu JSON. Chỉ công bố nội dung, hình ảnh và bản ghi âm/video khi đã kiểm tra nguồn và có sự đồng thuận phù hợp.</footer>
+</main>
+<script src="data.js"></script>
+<script>
+const clone=x=>JSON.parse(JSON.stringify(x));
+const original=window.HRE_DATA||{projectOwner:"",stories:[],media:[],topics:[],artisans:[]};
+let db=clone(original);
+const $=id=>document.getElementById(id);
+function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function saveLocal(){try{localStorage.setItem("hre-admin-draft",JSON.stringify(db));}catch(e){}}
+function loadDraft(){try{const x=localStorage.getItem("hre-admin-draft");if(x){db=JSON.parse(x);}}catch(e){}}
+function render(){
+ $("storyList").innerHTML=db.stories.map((x,i)=>`<div class="item"><div><strong>${esc(x.title)}</strong><small>${esc(x.id)} · ${esc(x.type)} · ${esc(x.location||"Chưa ghi địa phương")}</small></div><div class="actions"><button class="secondary" onclick="editStory(${i})">Sửa</button><button class="danger" onclick="deleteStory(${i})">Xóa</button></div></div>`).join("")||'<div class="empty">Chưa có tư liệu.</div>';
+ $("mediaList").innerHTML=db.media.map((x,i)=>`<div class="item"><div><strong>${esc(x.title)}</strong><small>${esc(x.id)} · ${esc(x.kind)} · ${esc(x.credit||"")}</small></div><div class="actions"><button class="secondary" onclick="editMedia(${i})">Sửa</button><button class="danger" onclick="deleteMedia(${i})">Xóa</button></div></div>`).join("")||'<div class="empty">Chưa có bản thu.</div>';
+ $("artisanList").innerHTML=db.artisans.map((x,i)=>`<div class="item"><div><strong>${esc(x.name)}</strong><small>${esc(x.role||"")} · ${esc(x.place||"")}</small></div><div class="actions"><button class="secondary" onclick="editArtisan(${i})">Sửa</button><button class="danger" onclick="deleteArtisan(${i})">Xóa</button></div></div>`).join("")||'<div class="empty">Chưa có nghệ nhân.</div>';
+}
+function val(id){return $(id).value.trim();}
+function clearStory(){ $("storyForm").reset();$("storyEditId").value="";$("storyFormTitle").textContent="Thêm tư liệu truyện / dân ca";}
+function clearMedia(){ $("mediaForm").reset();$("mediaEditId").value="";$("mediaFormTitle").textContent="Thêm bản thu âm / video";}
+function clearArtisan(){ $("artisanForm").reset();$("artisanEditIndex").value="";$("artisanFormTitle").textContent="Thêm thông tin nghệ nhân";}
+$("storyForm").addEventListener("submit",e=>{e.preventDefault();const obj={id:val("sId"),type:val("sType"),title:val("sTitle"),summary:val("sSummary"),hre:val("sHre"),vi:val("sVi"),narrator:val("sNarrator"),location:val("sLocation"),source:val("sSource"),image:val("sImage"),audio:val("sAudio"),video:val("sVideo")};const idx=db.stories.findIndex(x=>x.id===$("storyEditId").value);if(idx>=0)db.stories[idx]=obj;else{if(db.stories.some(x=>x.id===obj.id)){alert("Mã tư liệu đã tồn tại. Hãy chọn mã khác.");return;}db.stories.push(obj);}saveLocal();render();clearStory();});
+window.editStory=i=>{const x=db.stories[i];$("storyEditId").value=x.id;$("sId").value=x.id;$("sType").value=x.type;$("sTitle").value=x.title;$("sSummary").value=x.summary;$("sHre").value=x.hre;$("sVi").value=x.vi;$("sNarrator").value=x.narrator;$("sLocation").value=x.location;$("sSource").value=x.source;$("sImage").value=x.image;$("sAudio").value=x.audio;$("sVideo").value=x.video;$("storyFormTitle").textContent="Chỉnh sửa tư liệu";window.scrollTo({top:0,behavior:"smooth"});};
+window.deleteStory=i=>{if(confirm("Xóa tư liệu này?")){db.stories.splice(i,1);saveLocal();render();}};
+$("mediaForm").addEventListener("submit",e=>{e.preventDefault();const obj={id:val("mId"),kind:val("mKind"),title:val("mTitle"),description:val("mDescription"),url:val("mUrl"),credit:val("mCredit")};const idx=db.media.findIndex(x=>x.id===$("mediaEditId").value);if(idx>=0)db.media[idx]=obj;else{if(db.media.some(x=>x.id===obj.id)){alert("Mã tư liệu đã tồn tại.");return;}db.media.push(obj);}saveLocal();render();clearMedia();});
+window.editMedia=i=>{const x=db.media[i];$("mediaEditId").value=x.id;$("mId").value=x.id;$("mKind").value=x.kind;$("mTitle").value=x.title;$("mDescription").value=x.description;$("mUrl").value=x.url;$("mCredit").value=x.credit;$("mediaFormTitle").textContent="Chỉnh sửa bản thu";window.scrollTo({top:0,behavior:"smooth"});};
+window.deleteMedia=i=>{if(confirm("Xóa tư liệu này?")){db.media.splice(i,1);saveLocal();render();}};
+$("artisanForm").addEventListener("submit",e=>{e.preventDefault();const obj={name:val("aName"),role:val("aRole"),place:val("aPlace"),note:val("aNote")};const idx=$("artisanEditIndex").value;if(idx!=="")db.artisans[Number(idx)]=obj;else db.artisans.push(obj);saveLocal();render();clearArtisan();});
+window.editArtisan=i=>{const x=db.artisans[i];$("artisanEditIndex").value=i;$("aName").value=x.name;$("aRole").value=x.role;$("aPlace").value=x.place;$("aNote").value=x.note;$("artisanFormTitle").textContent="Chỉnh sửa thông tin nghệ nhân";window.scrollTo({top:0,behavior:"smooth"});};
+window.deleteArtisan=i=>{if(confirm("Xóa thông tin nghệ nhân này?")){db.artisans.splice(i,1);saveLocal();render();}};
+$("clearStory").onclick=clearStory;$("clearMedia").onclick=clearMedia;$("clearArtisan").onclick=clearArtisan;
+function download(name,text,type){const blob=new Blob([text],{type}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=name;a.click();URL.revokeObjectURL(url);}
+$("exportJs").onclick=()=>{const source="/* Tệp dữ liệu được xuất từ trang quản lý Kho tàng văn hóa H'rê. */\nwindow.HRE_DATA = "+JSON.stringify(db,null,2)+";\n";download("data.js",source,"text/javascript;charset=utf-8");alert("Đã xuất data.js. Hãy tải tệp này lên GitHub và ghi đè tệp data.js cũ.");};
+$("exportJson").onclick=()=>download("sao-luu-du-lieu-hre.json",JSON.stringify(db,null,2),"application/json");
+$("importJson").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const x=JSON.parse(await f.text());if(!Array.isArray(x.stories)||!Array.isArray(x.media)||!Array.isArray(x.artisans))throw Error();db=x;saveLocal();render();alert("Đã nhập bản sao lưu.");}catch(err){alert("Tệp JSON không đúng định dạng dữ liệu của website.");}e.target.value="";};
+$("reset").onclick=()=>{if(confirm("Nạp lại dữ liệu gốc trong data.js? Bản nháp hiện tại sẽ bị thay thế.")){localStorage.removeItem("hre-admin-draft");db=clone(original);render();}};
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll(".tab-panel").forEach(x=>x.classList.toggle("hidden",x.id!==b.dataset.tab));});
+loadDraft();render();
+</script>
+</body></html>
