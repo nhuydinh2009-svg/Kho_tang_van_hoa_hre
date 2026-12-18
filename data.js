@@ -27,7 +27,7 @@ window.HRE_DATA = {
       "source": "câu chuyện cổ của người H'rê được sưu tầm trong cuốn \"Tri thức và văn học nghệ thuật dân gian dân tộc H'rê tỉnh Quảng Ngãi\" do tác giả Nga Ri Vê - Hội viên Hội Văn học nghệ thuật tỉnh Quảng Ngãi biên soạn và xuất bản năm 2013. Chuyện được ghi chép lại qua lời kể của Bà Đinh Thị Grum (xã Sơn Thượng cũ, nay là xã Sơn Hà, tỉnh Quảng Ngãi) và ông Đinh Văn Thành (huyện An Lão, tỉnh Bình Định cũ, nay là tỉnh Gia Lai)",
       "image": "",
       "audio": "",
-      "video": ""
+      "video": "https://drive.google.com/file/d/1VNdAheRN0z8NmAPORkWUG6jvN-UPRLmC/view?usp=drive_link"
     },
     {
       "id": "truyen-cho-va-heo-lam-ruong",
