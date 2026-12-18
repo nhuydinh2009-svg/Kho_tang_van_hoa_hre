@@ -13,7 +13,7 @@ window.HRE_DATA = {
       "source": "Tu liệu được trích ra từ cuốn \"Tri thức và văn học nghệ thuật dân gian dân tộc Hrê tỉnh Quảng Ngãi\" do cô Nga Ri Vê - Hội viên Hội Văn học nghệ thuật tỉnh Quảng Ngãi biên soạn và xuất hành năm 2013.",
       "image": "",
       "audio": "",
-      "video": ""
+      "video": "https://drive.google.com/file/d/1Dh940snP7E_ZBpnlqmziuh-ENCPFoC85/view?usp=drive_link"
     },
     {
       "id": "TC002",
