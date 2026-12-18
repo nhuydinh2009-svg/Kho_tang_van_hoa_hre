@@ -40,8 +40,8 @@ window.HRE_DATA = {
       "location": "Thôn Nước Tăm - Xã Sơn Hà - Tỉnh Quảng Ngãi",
       "source": "Tư liệu được trích ra từ cuốn \"Tri thức và văn học nghệ thuật dân gian dân tộc Hrê tỉnh Quảng Ngãi\" do cô Nga Ri Vê - Hội viên Hội Văn học nghệ thuật tỉnh Quảng Ngãi biên soạn và xuất hành năm 2013.",
       "image": "",
-      "audio": "https://drive.google.com/file/d/10Xteqr47BUPGLzg2MGSOoGeqHkCFF1Qm/view?usp=drive_link",
-      "video": "https://drive.google.com/file/d/1gXHBbQcZ5opPDgchwYuSrRA4pFOpLQME/view?usp=drive_link"
+      "audio": "",
+      "video": "https://drive.google.com/file/d/1-xfN7fauix6dEwDdq2n_go8tctqMKyhn/view?usp=drive_link"
     }
   ],
   "media": [
