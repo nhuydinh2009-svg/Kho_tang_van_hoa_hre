@@ -1,3 +1,4 @@
+/* Tệp dữ liệu được xuất từ trang quản lý Kho tàng văn hóa H'rê. */
 window.HRE_DATA = {
   "projectOwner": "Bổ sung đơn vị/nhóm thực hiện và thông tin liên hệ",
   "stories": [
@@ -28,20 +29,6 @@ window.HRE_DATA = {
       "image": "",
       "audio": "",
       "video": ""
-    },
-    {
-      "id": "truyen-cho-va-heo-lam-ruong",
-      "type": "story",
-      "title": "CHÓ VÀ HEO LÀM RUỘNG",
-      "summary": "Chó và heo làm ruộng là một truyện cổ của dân tộc Hrê kể về nguồn gốc thói quen sinh hoạt của chó và heo khi sống cùng con người.\n\nKhi gặp hạn hán và thiếu thức ăn trong rừng, chó và heo tìm đến ở cùng con người và nhận lời làm ruộng để có cái ăn. Trong lúc heo chăm chỉ ủi đất, đắp bờ làm luống thì chó lại rong chơi, trêu chọc rồi chạy khắp ruộng để lại dấu chân. Thấy nhiều dấu chân chó, người tưởng chó làm việc vất vả nên cho ăn cơm, còn heo phải ăn cám. Từ đó, hai con vật không còn chơi đùa với nhau nữa, mỗi con giữ một thói quen riêng.\n\nCâu chuyện mang màu sắc dân gian nhẹ nhàng, giải thích thú vị về tập tính của chó và heo, đồng thời gợi suy nghĩ về sự chăm chỉ và cách nhìn nhận công sức lao động.",
-      "hre": "Chưa có văn bản tiếng H'rê được xác minh. Sẽ bổ sung nguyên bản sau khi đối chiếu với người kể/người am hiểu.",
-      "vi": "CHÓ VÀ HEO LÀM RUỘNG\n(Truyện cổ dân tộc Hrê)\nNgày xưa chó và heo đều ở trong rừng, chúng vui chơi không lo lắng gì, vì ngày ấy thức ăn trong rừng rất nhiều. Nhưng một lần trời khô hạn, thức ăn trở nên khan hiếm. Hai con vật đói quá, tìm đến người xin ăn và ở cùng. Người bảo chúng muốn có cái ăn phải làm ruộng. Hai con vật đồng ý.\nLúc làm ruộng, heo chăm chỉ ủi đất, đắp bờ, làm thành luống, còn chó thì mải mê rong chơi. Nó đứng trên bờ xem heo làm, lâu lâu sủa gâu gâu trêu chọc heo. Đến chiều, chó chạy xuống ruộng nhìn ngó chỗ này, chỗ kia, để lại dấu chân khắp ruộng.\nKhi đến thăm ruộng, người thấy chỗ nào cũng có dấu chân chó, cho là chó chăm chỉ còn heo lười biếng. Người cho chó ăn cơm, còn heo ăn cám.\nTừ đó đến nay, hai con vẫn ở chung với người nhưng không chơi đùa với nhau nữa. Chó vẫn suốt ngày rong chơi, heo vẫn chăm chỉ ủi đất.",
-      "narrator": "ĐINH THỊ VÂY",
-      "location": "Thôn Nước Tăm - Xã Sơn Hà - Tỉnh Quảng Ngãi",
-      "source": "Tư liệu được trích ra từ cuốn \"Tri thức và văn học nghệ thuật dân gian dân tộc Hrê tỉnh Quảng Ngãi\" do cô Nga Ri Vê - Hội viên Hội Văn học nghệ thuật tỉnh Quảng Ngãi biên soạn và xuất hành năm 2013.",
-      "image": "",
-      "audio": "https://drive.google.com/file/d/10Xteqr47BUPGLzg2MGSOoGeqHkCFF1Qm/view?usp=drive_link",
-      "video": "https://drive.google.com/file/d/1gXHBbQcZ5opPDgchwYuSrRA4pFOpLQME/view?usp=drive_link"
     }
   ],
   "media": [
@@ -118,4 +105,4 @@ window.HRE_DATA = {
       "note": "Ghi rõ đóng góp, tư liệu và sự đồng ý khi đăng hình/ghi âm."
     }
   ]
-} ;
+};
