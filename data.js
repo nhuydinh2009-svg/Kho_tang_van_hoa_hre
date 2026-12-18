@@ -1,4 +1,4 @@
-{
+window.HRE_DATA = {
   "projectOwner": "Bổ sung đơn vị/nhóm thực hiện và thông tin liên hệ",
   "stories": [
     {
@@ -118,4 +118,4 @@
       "note": "Ghi rõ đóng góp, tư liệu và sự đồng ý khi đăng hình/ghi âm."
     }
   ]
-}
+} ;
