@@ -301,6 +301,14 @@ window.HRE_DATA = {
       "description": "Video hòa tấu được giới thiệu trên kênh Giai Điệu Dân Ca với chủ đề âm nhạc dân gian H’rê. Tư liệu góp phần khơi gợi sự quan tâm của người nghe đối với âm nhạc dân gian và các giá trị văn hóa truyền thống. Video được chia sẻ từ nguồn YouTube với mục đích tham khảo, học tập và lan tỏa tình yêu văn hóa H’rê. Nội dung có nhãn sử dụng AI và chưa được xác minh về tính nguyên bản của làn điệu.",
       "url": "https://www.youtube.com/watch?v=2ANtcVwONiY",
       "credit": "Kênh YouTube Giai Điệu Dân Ca"
+    },
+    {
+      "id": "VD002",
+      "kind": "video",
+      "title": "DÂN CA H'RÊ",
+      "description": "Có những giọng hát không cần nhạc đệm, cũng chẳng cần ánh đèn sân khấu — chỉ cần cất lên là khiến cả không gian chững lại một nhịp. 🍃🎶\nGiữa Long Môn, Minh Long, tỉnh Quảng Ngãi, dân ca Hrê qua tiếng hát của chú Hà Viết Sỹ vang lên như một luồng gió xuyên qua núi rừng: vừa sâu thẳm, vừa mộc mạc, lại mang theo sức sống bền bỉ của cả một cộng đồng. ⛰️✨ Từng câu chữ không chỉ kể chuyện, mà chạm thẳng vào ký ức, vào nếp sống và vào cái tình rất thật của người vùng cao.\nKhi bao thứ ngoài kia trôi qua quá nhanh, nghe những giai điệu nguyên bản như thế mới thấy lòng mình lắng lại thật sự. ❤️ Biết ơn những người giữ lửa như chú — để văn hóa Hrê không chỉ nằm yên trong ký ức, mà vẫn đang thở, đang vang lên và lay động lòng người ngay lúc này.",
+      "url": "<iframe src=\"https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1844451663458809%2F&show_text=0&width=560\" width=\"560\" height=\"316\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share\" allowFullScreen=\"true\"></iframe>",
+      "credit": "Facebook Truyện cổ và dân ca H'rê"
     }
   ],
   "topics": [
