@@ -11,29 +11,29 @@ window.HRE_DATA = {
       "narrator": "Bà Đinh Thị Grum",
       "location": "Xã Sơn Thượng, huyện Sơn Hà, tỉnh Quảng Ngãi, nay là Xã Sơn Hà, tỉnh Quảng Ngãi",
       "source": "Tu liệu được trích ra từ cuốn \"Tri thức và văn học nghệ thuật dân gian dân tộc Hrê tỉnh Quảng Ngãi\" do cô Nga Ri Vê - Hội viên Hội Văn học nghệ thuật tỉnh Quảng Ngãi biên soạn và xuất hành năm 2013.",
-      "image": "https://drive.google.com/drive/folders/1_DIhAnTlmPW5TUUE3wPhKbGKVM9dW2rR?usp=drive_link",
+      "image": "trieng-01.png.jpg",
       "audio": "",
       "video": "https://drive.google.com/file/d/1Dh940snP7E_ZBpnlqmziuh-ENCPFoC85/view?usp=drive_link",
       "songType": "",
       "gallery": [
         {
-          "src": "trieng-01.png",
+          "src": "trieng-01.png.jpg",
           "caption": ""
         },
         {
-          "src": "trieng-02.png",
+          "src": "trieng-02.png.jpg",
           "caption": ""
         },
         {
-          "src": "trieng-03.png",
+          "src": "trieng-03.png.jpg",
           "caption": ""
         },
         {
-          "src": "trieng-04.png",
+          "src": "trieng-04.png.jpg",
           "caption": ""
         },
         {
-          "src": "trieng-05.png",
+          "src": "trieng-05.jpg",
           "caption": ""
         }
       ]
