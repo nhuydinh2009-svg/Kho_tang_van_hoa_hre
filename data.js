@@ -205,6 +205,43 @@ window.HRE_DATA = {
           "caption": ""
         }
       ]
+    },
+    {
+      "id": "TC006",
+      "type": "story",
+      "songType": "",
+      "title": "SỰ TÍCH CÁC DÂN TỘC",
+      "summary": "“Sự tích các dân tộc” là một truyện cổ dân gian của người H’rê mang đậm màu sắc thần thoại, lý giải nguồn gốc và sự hình thành các dân tộc bằng trí tưởng tượng mộc mạc, độc đáo.\n\nChuyện kể rằng, thuở trời và đất còn gần nhau, có hai vợ chồng già không có con nên tìm đường lên trời cầu xin. Thương tình, trời ban cho họ một nắm hạt giống kỳ diệu. Vì quá mong có con, người vợ đã nuốt những hạt giống ngay trên đường trở về. Sau đó, bà lần lượt sinh ra nhiều người con. Những người con ấy ở lại những vùng đất khác nhau, lập gia đình, dựng nhà cửa, sinh con cháu và trở thành tổ tiên của các dân tộc.\n\nQua hình tượng các dân tộc cùng sinh ra từ một người mẹ, câu chuyện thể hiện khát vọng hạnh phúc gia đình, quan niệm về nguồn cội chung của con người, đồng thời gợi nhắc tình đoàn kết, sự yêu thương và gắn bó giữa các dân tộc anh em.",
+      "narrator": "",
+      "location": "",
+      "source": "",
+      "vi": "SỰ TÍCH CÁC DÂN TỘC\n(Truyện cổ dân tộc H’rê)\n\nNgày xửa ngày xưa, trời và đất rất gần nhau, đi bộ cũng lên tới trời.\n\nỞ làng nọ, có hai vợ chồng già không có con, nhà cửa vắng vẻ, rẫy vườn không ai làm, họ rất buồn, bèn rủ nhau lên trời xin trời cho họ có con.\n\n[[anh:1]]\n\nNghe họ kể, trời thương tình cho họ một nắm hạt giống, dặn về đến nhà mới được nuốt.\n\n[[anh:2]]\n\nHai vợ chồng mừng lắm vội quay về. Họ đi rất nhanh, chỉ mong về tới nhà để có con. Lúc nghỉ trên đường, người vợ lấy hạt giống ra xem. Bà sốt ruột quá bỏ hết vào miệng nuốt.\n\n[[anh:3]]\n\nBà thấy trong bụng có gì rất lạ, bà sinh được một đứa con. Hôm sau sinh một con nữa, rồi con khác, con khác nữa...\n\n[[anh:4]]\n\nCác con sinh ở nơi nào ở lại nơi đó, lấy vợ chồng, làm nhà cửa, sinh con cháu. Họ thành tổ tiên các dân tộc như ngày nay.\n\n[[anh:5]]",
+      "hre": "",
+      "image": "",
+      "audio": "",
+      "video": "",
+      "gallery": [
+        {
+          "src": "dantoc-01.png",
+          "caption": "Ước mong có con của hai vợ chồng già"
+        },
+        {
+          "src": "dantoc-02.png",
+          "caption": "Món quà kỳ diệu của trời"
+        },
+        {
+          "src": "dantoc-03.png",
+          "caption": "Người vợ nuốt những hạt giống"
+        },
+        {
+          "src": "dantoc-04.png",
+          "caption": "Những người con lần lượt chào đời"
+        },
+        {
+          "src": "dantoc-05.png",
+          "caption": "Sự hình thành các dân tộc"
+        }
+      ]
     }
   ],
   "media": [
