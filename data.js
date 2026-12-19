@@ -325,6 +325,14 @@ window.HRE_DATA = {
       "description": "",
       "url": "https://youtu.be/kJIYef78rI8?si=ijjoj3Ty_IMGPuQH",
       "credit": "Kênh Youtube: Sơn Hà DMC Studio"
+    },
+    {
+      "id": "VD005",
+      "kind": "facebook",
+      "title": "Tư liệu sống - Chuyện kể Chó và Heo (tiếng H'rê))",
+      "description": "Chuyện cổ \"Chó và Heo\" của đồng bào dân tộc Hrê, với phần kể chuyện ở cuối video từ bà Đinh Thị Vây. Từng lời kể mộc mạc ấy là cách văn hóa xưa vẫn đang sống và thở trong nhịp sống hôm nay.\nMình làm chuỗi video này để góp phần giữ gìn bản sắc dân tộc, mong rằng từ các bạn học sinh trường nội trú đến các bạn bên ngoài đều có thể biết đến, lắng nghe và hiểu thêm về kho tàng truyện cổ Hrê.",
+      "url": "https://www.facebook.com/share/v/1KRVoMATiA/",
+      "credit": "Cụ bà Đinh Thị Vây"
     }
   ],
   "topics": [
