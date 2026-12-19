@@ -79,15 +79,38 @@ window.HRE_DATA = {
       "id": "truyen-cho-va-heo-lam-ruong",
       "type": "story",
       "title": "CHÓ VÀ HEO LÀM RUỘNG",
-      "summary": "Chó và heo làm ruộng là một truyện cổ của dân tộc Hrê kể về nguồn gốc thói quen sinh hoạt của chó và heo khi sống cùng con người.\n\nKhi gặp hạn hán và thiếu thức ăn trong rừng, chó và heo tìm đến ở cùng con người và nhận lời làm ruộng để có cái ăn. Trong lúc heo chăm chỉ ủi đất, đắp bờ làm luống thì chó lại rong chơi, trêu chọc rồi chạy khắp ruộng để lại dấu chân. Thấy nhiều dấu chân chó, người tưởng chó làm việc vất vả nên cho ăn cơm, còn heo phải ăn cám. Từ đó, hai con vật không còn chơi đùa với nhau nữa, mỗi con giữ một thói quen riêng.\n\nCâu chuyện mang màu sắc dân gian nhẹ nhàng, giải thích thú vị về tập tính của chó và heo, đồng thời gợi suy nghĩ về sự chăm chỉ và cách nhìn nhận công sức lao động.",
+      "summary": "Chó và heo làm ruộng là một truyện cổ thú vị của người H’rê, lý giải bằng trí tưởng tượng dân gian về tập tính của hai loài vật khi sống cùng con người. Trong lúc heo chăm chỉ ủi đất, đắp bờ thì chó lại mải rong chơi, chỉ để lại những dấu chân trên ruộng. Sự nhầm lẫn của con người khi đánh giá công sức lao động đã dẫn đến cách đối xử khác nhau với hai con vật. Qua câu chuyện mộc mạc, dân gian gửi gắm bài học về sự cần cù, công bằng và việc đánh giá con người qua hành động thực tế chứ không chỉ qua biểu hiện bề ngoài.",
       "hre": "Chưa có văn bản tiếng H'rê được xác minh. Sẽ bổ sung nguyên bản sau khi đối chiếu với người kể/người am hiểu.",
-      "vi": "CHÓ VÀ HEO LÀM RUỘNG\n(Truyện cổ dân tộc Hrê)\nNgày xưa chó và heo đều ở trong rừng, chúng vui chơi không lo lắng gì, vì ngày ấy thức ăn trong rừng rất nhiều. Nhưng một lần trời khô hạn, thức ăn trở nên khan hiếm. Hai con vật đói quá, tìm đến người xin ăn và ở cùng. Người bảo chúng muốn có cái ăn phải làm ruộng. Hai con vật đồng ý.\nLúc làm ruộng, heo chăm chỉ ủi đất, đắp bờ, làm thành luống, còn chó thì mải mê rong chơi. Nó đứng trên bờ xem heo làm, lâu lâu sủa gâu gâu trêu chọc heo. Đến chiều, chó chạy xuống ruộng nhìn ngó chỗ này, chỗ kia, để lại dấu chân khắp ruộng.\nKhi đến thăm ruộng, người thấy chỗ nào cũng có dấu chân chó, cho là chó chăm chỉ còn heo lười biếng. Người cho chó ăn cơm, còn heo ăn cám.\nTừ đó đến nay, hai con vẫn ở chung với người nhưng không chơi đùa với nhau nữa. Chó vẫn suốt ngày rong chơi, heo vẫn chăm chỉ ủi đất.",
+      "vi": "CHÓ VÀ HEO LÀM RUỘNG\n(Truyện cổ dân tộc Hrê)\nNgày xưa chó và heo đều ở trong rừng, chúng vui chơi không lo lắng gì, vì ngày ấy thức ăn trong rừng rất nhiều.\n\n[[anh:1]]\n\nNhưng một lần trời khô hạn, thức ăn trở nên khan hiếm. Hai con vật đói quá, tìm đến người xin ăn và ở cùng. Người bảo chúng muốn có cái ăn phải làm ruộng. Hai con vật đồng ý.\n\n[[anh:2]]\n\nLúc làm ruộng, heo chăm chỉ ủi đất, đắp bờ, làm thành luống, còn chó thì mải mê rong chơi. Nó đứng trên bờ xem heo làm, lâu lâu sủa gâu gâu trêu chọc heo.\n\n[[anh:3]]\n\nĐến chiều, chó chạy xuống ruộng nhìn ngó chỗ này, chỗ kia, để lại dấu chân khắp ruộng.\n\n[[anh:4]]\n\nKhi đến thăm ruộng, người thấy chỗ nào cũng có dấu chân chó, cho là chó chăm chỉ còn heo lười biếng. Người cho chó ăn cơm, còn heo ăn cám.\n\nTừ đó đến nay, hai con vẫn ở chung với người nhưng không chơi đùa với nhau nữa. Chó vẫn suốt ngày rong chơi, heo vẫn chăm chỉ ủi đất.\n\n[[anh:5]]\n\nÝ NGHĨA\nCâu chuyện gợi nhắc chúng ta trân trọng công sức lao động, biết quan sát và đánh giá sự việc một cách công bằng, không vội kết luận chỉ dựa trên những dấu hiệu bề ngoài.",
       "narrator": "ĐINH THỊ VÂY",
       "location": "Thôn Nước Tăm - Xã Sơn Hà - Tỉnh Quảng Ngãi",
       "source": "Tư liệu được trích ra từ cuốn \"Tri thức và văn học nghệ thuật dân gian dân tộc Hrê tỉnh Quảng Ngãi\" do cô Nga Ri Vê - Hội viên Hội Văn học nghệ thuật tỉnh Quảng Ngãi biên soạn và xuất hành năm 2013.",
-      "image": "",
+      "image": "choheo-01.png",
       "audio": "",
-      "video": "https://drive.google.com/file/d/1-xfN7fauix6dEwDdq2n_go8tctqMKyhn/view?usp=drive_link"
+      "video": "https://drive.google.com/file/d/1-xfN7fauix6dEwDdq2n_go8tctqMKyhn/view?usp=drive_link",
+      "songType": "",
+      "gallery": [
+        {
+          "src": "choheo-01.png",
+          "caption": ""
+        },
+        {
+          "src": "choheo-02.png",
+          "caption": ""
+        },
+        {
+          "src": "choheo-03.png",
+          "caption": ""
+        },
+        {
+          "src": "choheo-04.png",
+          "caption": ""
+        },
+        {
+          "src": "choheo-05.png",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "KL001",
@@ -104,6 +127,47 @@ window.HRE_DATA = {
       "audio": "kaleu-01.mp3",
       "video": "",
       "gallery": []
+    },
+    {
+      "id": "TC004",
+      "type": "story",
+      "songType": "",
+      "title": "VOI VÀ CỌP THI TÀI",
+      "summary": "Chuyện kể về cuộc thi tài giữa voi hiền lành và cọp hung dữ giữa núi rừng. Vì muốn ăn thịt voi, cọp bày ra cuộc thi chạy rồi giành phần thắng. Nhờ sự thông minh của chim phượng hoàng, cuộc thi được chuyển sang thử tài tiếng gầm. Tiếng gầm vang dội của cọp khiến dân làng H’rê kéo đến đánh đuổi. Cọp phải chạy trốn vào rừng cỏ tranh rồi nhảy xuống suối thoát thân.\n\nBằng trí tưởng tượng dân gian, câu chuyện lý giải nguồn gốc những vằn đỏ đen trên mình cọp, đồng thời ca ngợi trí thông minh, lòng nhân hậu và tinh thần đoàn kết.",
+      "narrator": "",
+      "location": "",
+      "source": "Tri thức & văn học nghệ thuật dân gian dân tộc H'rê tỉnh Quảng Ngãi của tác giả Nga Ri Vê, xuất bản năm 11/2013",
+      "vi": "Hãy tạo tranh minh họa cho nội dung câu chuyện cổ sau: “VOI VÀ CỌP THI TÀI”\n\n(Truyện cổ dân tộc Hrê)\n\nMột hôm cọp và voi gặp nhau. Cọp đói muốn ăn thịt voi nhưng sợ vì thấy voi to quá. Nó bảo voi:\n- Bây giờ tao với mày thi chạy, ai chạy nhanh hơn thì được ăn thịt kẻ thua. Voi đồng ý.\nĐược lời cọp lao nhanh về phía trước. Voi to xác chạy chậm, voi thua cọp thắng. Đang chuẩn bị ăn thịt voi thì chim phượng hoàng đậu trên cây kêu lên:\n- Đừng vội, đừng vội! Chúng mày hãy thi xem ai gầm to hơn. Ai thắng được ăn thịt. Cọp và voi đồng ý.\nVoi kêu trước, tiếng voi the thé, nghe tiếng nó chim vẫn hót, hươu nai vẫn gặm cỏ.\nCọp gầm sau, tiếng cọp vang khắp núi rừng, có một làng người Hrê gần đó, nghe tiếng cọp mọi người cầm giáo mác chạy tới đánh đuổi. Cọp bị đánh bị đâm, đau quá chạy vào rừng cỏ tranh. Người ta đốt rừng tranh, cọp bị cháy, vội nhảy xuống suối trốn. Ngày nay mình cọp vẫn còn vết đỏ đen, cọp không bao giờ đến gần làng của người nữa. Còn voi, vẫn là bạn của muôn loài”.",
+      "hre": "",
+      "image": "bia.png",
+      "audio": "",
+      "video": "",
+      "gallery": [
+        {
+          "src": "voicop-01.png",
+          "caption": ""
+        },
+        {
+          "src": "voicop-02.png",
+          "caption": ""
+        },
+        {
+          "src": "voicop-03.png",
+          "caption": ""
+        },
+        {
+          "src": "voicop-04.png",
+          "caption": ""
+        },
+        {
+          "src": "voicop-05.png",
+          "caption": ""
+        },
+        {
+          "src": "voicop-06.png",
+          "caption": ""
+        }
+      ]
     }
   ],
   "media": [
