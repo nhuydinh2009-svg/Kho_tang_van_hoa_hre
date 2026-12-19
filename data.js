@@ -309,6 +309,14 @@ window.HRE_DATA = {
       "description": "Có những giọng hát không cần nhạc đệm, cũng chẳng cần ánh đèn sân khấu — chỉ cần cất lên là khiến cả không gian chững lại một nhịp. 🍃🎶\nGiữa Long Môn, Minh Long, tỉnh Quảng Ngãi, dân ca Hrê qua tiếng hát của chú Hà Viết Sỹ vang lên như một luồng gió xuyên qua núi rừng: vừa sâu thẳm, vừa mộc mạc, lại mang theo sức sống bền bỉ của cả một cộng đồng. ⛰️✨ Từng câu chữ không chỉ kể chuyện, mà chạm thẳng vào ký ức, vào nếp sống và vào cái tình rất thật của người vùng cao.\nKhi bao thứ ngoài kia trôi qua quá nhanh, nghe những giai điệu nguyên bản như thế mới thấy lòng mình lắng lại thật sự. ❤️ Biết ơn những người giữ lửa như chú — để văn hóa Hrê không chỉ nằm yên trong ký ức, mà vẫn đang thở, đang vang lên và lay động lòng người ngay lúc này.",
       "url": "https://www.facebook.com/watch/?v=1844451663458809",
       "credit": "Facebook Truyện cổ và dân ca H'rê"
+    },
+    {
+      "id": "VD003",
+      "kind": "youtube",
+      "title": "Ka lêu Sơn Hà Đổi Mới",
+      "description": "Ka lêu (Ta lêu) là làn điệu dân ca tự sự truyền thống của người H'rê ở Quảng Ngãi. Với âm hưởng mượt mà, giàu chất kể chuyện cùng những tiếng luyến láy đặc trưng (\"lêu lếu lêu...\"), Ka lêu thường được cất lên trong lao động, sinh hoạt cộng đồng và hòa quyện cùng âm thanh của đàn Vroac, sáo Ta lía, kèn Ra ngói... lưu giữ tâm hồn và ký ức văn hóa của đồng bào H'rê qua bao thế hệ.\nSơn Hà đổi mới là bài Ka lêu viết về những sự thay đổi của quê hương Sơn Hà",
+      "url": "https://youtu.be/M7puRG4sy4g?si=ULNe8qBoXwfWyjDP",
+      "credit": "Kênh Youtube H're People Vietnam"
     }
   ],
   "topics": [
