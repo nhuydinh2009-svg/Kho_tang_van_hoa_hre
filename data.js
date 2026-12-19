@@ -295,12 +295,12 @@ window.HRE_DATA = {
       "credit": "Bổ sung tên người kể, địa phương và ngày ghi âm"
     },
     {
-      "id": "video-mau",
+      "id": "VD001",
       "kind": "youtube",
       "title": "Video dân ca H'rê – tư liệu mẫu",
-      "description": "Dán đường dẫn video YouTube được phép nhúng.",
-      "url": "",
-      "credit": "Bổ sung nghệ nhân/đội diễn, địa phương và nguồn video"
+      "description": "Video hòa tấu được giới thiệu trên kênh Giai Điệu Dân Ca với chủ đề âm nhạc dân gian H’rê. Tư liệu góp phần khơi gợi sự quan tâm của người nghe đối với âm nhạc dân gian và các giá trị văn hóa truyền thống. Video được chia sẻ từ nguồn YouTube với mục đích tham khảo, học tập và lan tỏa tình yêu văn hóa H’rê. Nội dung có nhãn sử dụng AI và chưa được xác minh về tính nguyên bản của làn điệu.",
+      "url": "https://www.youtube.com/watch?v=2ANtcVwONiY",
+      "credit": "Kênh YouTube Giai Điệu Dân Ca"
     }
   ],
   "topics": [
