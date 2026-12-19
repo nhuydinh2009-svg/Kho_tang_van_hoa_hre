@@ -88,6 +88,22 @@ window.HRE_DATA = {
       "image": "",
       "audio": "",
       "video": "https://drive.google.com/file/d/1-xfN7fauix6dEwDdq2n_go8tctqMKyhn/view?usp=drive_link"
+    },
+    {
+      "id": "KL001",
+      "type": "song",
+      "songType": "ka-leu",
+      "title": "'DƠTQ CON (RU CON)",
+      "summary": "KA LÊU – 'DƠTQ CON (RU CON) \nDân ca dân tộc H’rê\n\nGiữa không gian yên bình của núi rừng Quảng Ngãi, tiếng ru con của người mẹ H’rê cất lên dịu dàng, sâu lắng, gửi gắm bao tình yêu thương và niềm hy vọng vào những đứa con thơ. Qua làn điệu Ka lêu, lời ru không chỉ đưa trẻ vào giấc ngủ mà còn nuôi dưỡng tâm hồn, vun đắp tình cảm gia đình và kết nối con người với quê hương, nguồn cội.\n\nMộc mạc trong lời ca, tha thiết trong giai điệu, Ka lêu – Ru con là một nét đẹp trong đời sống tinh thần của người H’rê. Việc sưu tầm, lưu giữ và giới thiệu những lời ru góp phần bảo tồn tiếng nói, bản sắc văn hóa và trao truyền những giá trị tinh thần của cộng đồng cho các thế hệ mai sau.\n\nMời quý vị cùng lắng nghe làn điệu Ka lêu – Ru con để cảm nhận sự ấm áp của tình mẫu tử và vẻ đẹp bình dị trong đời sống văn hóa của đồng bào H’rê.",
+      "narrator": "Đinh Ý",
+      "location": "Minh Long",
+      "source": "",
+      "vi": "",
+      "hre": "",
+      "image": "",
+      "audio": "kaleu-01.mp3",
+      "video": "",
+      "gallery": []
     }
   ],
   "media": [
