@@ -317,6 +317,14 @@ window.HRE_DATA = {
       "description": "Ka lêu (Ta lêu) là làn điệu dân ca tự sự truyền thống của người H'rê ở Quảng Ngãi. Với âm hưởng mượt mà, giàu chất kể chuyện cùng những tiếng luyến láy đặc trưng (\"lêu lếu lêu...\"), Ka lêu thường được cất lên trong lao động, sinh hoạt cộng đồng và hòa quyện cùng âm thanh của đàn Vroac, sáo Ta lía, kèn Ra ngói... lưu giữ tâm hồn và ký ức văn hóa của đồng bào H'rê qua bao thế hệ.\nSơn Hà đổi mới là bài Ka lêu viết về những sự thay đổi của quê hương Sơn Hà",
       "url": "https://youtu.be/M7puRG4sy4g?si=ULNe8qBoXwfWyjDP",
       "credit": "Kênh Youtube H're People Vietnam"
+    },
+    {
+      "id": "VD004",
+      "kind": "youtube",
+      "title": "Ka lêu OCOP Ở SƠN HÀ",
+      "description": "",
+      "url": "https://youtu.be/kJIYef78rI8?si=ijjoj3Ty_IMGPuQH",
+      "credit": "Kênh Youtube: Sơn Hà DMC Studio"
     }
   ],
   "topics": [
