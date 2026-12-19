@@ -42,15 +42,38 @@ window.HRE_DATA = {
       "id": "TC002",
       "type": "story",
       "title": "CHÀNG LƯỜI PHÁT RẪY TÌM VÀNG",
-      "summary": "Đây là một câu chuyện cổ của người H'rê được sưu tầm trong cuốn Tri thức và văn học nghệ thuật dân gian dân tộc H'rê tỉnh Quảng Ngãi do tác giả Nga Ri Vê biên soạn và xuất bản năm 2013. Chuyện được ghi chép lại qua lời kể của Bà Đinh Thị Grum (xã Sơn Thượng cũ, nay là xã Sơn Hà, tỉnh Quảng Ngãi) và ông Đinh Văn Thành (huyện An Lão, tỉnh Bình Định cũ, nay là tỉnh Gia Lai)",
+      "summary": "Chàng lười phát rẫy tìm vàng là truyện cổ dân gian H’rê kể về một chàng trai lười biếng được người vợ thông minh giúp thay đổi nhận thức về lao động. Qua câu chuyện tìm vàng và những rẫy bắp, lúa xanh tốt, truyện gửi gắm bài học sâu sắc về đức tính cần cù, sự chăm chỉ và giá trị của thành quả do chính bàn tay con người tạo ra.",
       "hre": "",
-      "vi": "Ngày xưa có một người rất lười, không muốn làm gì ngoài ngủ suốt ngày. Mọi người gọi anh ta là chàng Lười. \nLười may mắn lấy được vợ đẹp. Cha mẹ vợ giận con gái lấy người lười biếng nên đuổi hai vợ chồng đi chỗ khác ở, không cho một tí của cải nào. Hai người đành mang con lên núi làm chòi ở tạm. Lười vẫn anh vẫn ngủ suốt ngày.\nMột lần, vợ lười vẻ mặt hốt hoảng gọi chồng: \"Anh ơi! em giấu mang theo một cục vàng, hôm nay hết gạo ăn, em định  lấy bán mua gạo, chẳng may rơi mất, tìm mãi không thấy anh mau dậy giúp em tìm đi!\nNghe vậy, Luời tiếc của, lấy rựa phát rừng tìm cục vàng. Chàng phát hết ngày này đến ngày khác vẫn không tìm thấy vàng. Ở những khoảng rừng đã bị phát,  vợ Lười chọc lỗ tra bắp, tỉa lúa.\nMột hôm Lười bảo vợ: \"Anh tìm mãi không thấy vàng đâu, chúng ta đành chết đói thôi\". Nghe chồng nói, vợ Lười cười, chỉ rẫy lúa, bắp xanh rờn tươi tốt: \nTìm thấy rồi, anh không thấy sao? Bắp lúa là vàng đấy. Muốn có vàng phải làm lụng vất vả, anh không biết à?",
+      "vi": "Ngày xưa có một người rất lười, không muốn làm gì ngoài ngủ suốt ngày. Mọi người gọi anh ta là chàng Lười.\n\n[[anh:1]]\n\nLười may mắn lấy được vợ đẹp. Cha mẹ vợ giận con gái lấy người lười biếng nên đuổi hai vợ chồng đi chỗ khác ở, không cho một tí của cải nào. Hai người đành mang con lên núi làm chòi ở tạm. Lười vẫn ngủ suốt ngày.\n\n[[anh:2]]\n\nMột lần, vợ Lười vẻ mặt hốt hoảng gọi chồng:\n\n“Anh ơi! Em giấu mang theo một cục vàng. Hôm nay hết gạo ăn, em định lấy bán mua gạo, chẳng may rơi mất, tìm mãi không thấy. Anh mau dậy giúp em tìm đi!”\n\n[[anh:3]]\n\nNghe vậy, Lười tiếc của, lấy rựa phát rừng tìm cục vàng. Chàng phát hết ngày này đến ngày khác vẫn không tìm thấy vàng. Ở những khoảng rừng đã bị phát, vợ Lười chọc lỗ tra bắp, tỉa lúa.\n\n[[anh:4]]\n\nMột hôm, Lười bảo vợ:\n\n“Anh tìm mãi không thấy vàng đâu, chúng ta đành chết đói thôi.”\n\nNghe chồng nói, vợ Lười cười, chỉ rẫy lúa, bắp xanh rờn tươi tốt:\n\n“Tìm thấy rồi, anh không thấy sao? Bắp lúa là vàng đấy. Muốn có vàng phải làm lụng vất vả, anh không biết à?”\n\n[[anh:5]]",
       "narrator": "Bà Đinh Thị Grum (xã Sơn Thượng cũ, nay là xã Sơn Hà, tỉnh Quảng Ngãi) và ông Đinh Văn Thành (huyện An Lão, tỉnh Bình Định cũ, nay là tỉnh Gia Lai)",
       "location": "(xã Sơn Thượng cũ, nay là xã Sơn Hà, tỉnh Quảng Ngãi) và ông Đinh Văn Thành (huyện An Lão, tỉnh Bình Định cũ, nay là tỉnh Gia Lai)",
       "source": "câu chuyện cổ của người H'rê được sưu tầm trong cuốn \"Tri thức và văn học nghệ thuật dân gian dân tộc H'rê tỉnh Quảng Ngãi\" do tác giả Nga Ri Vê - Hội viên Hội Văn học nghệ thuật tỉnh Quảng Ngãi biên soạn và xuất bản năm 2013. Chuyện được ghi chép lại qua lời kể của Bà Đinh Thị Grum (xã Sơn Thượng cũ, nay là xã Sơn Hà, tỉnh Quảng Ngãi) và ông Đinh Văn Thành (huyện An Lão, tỉnh Bình Định cũ, nay là tỉnh Gia Lai)",
-      "image": "",
+      "image": "changluoi-01.png",
       "audio": "",
-      "video": "https://drive.google.com/file/d/1VNdAheRN0z8NmAPORkWUG6jvN-UPRLmC/view?usp=drive_link"
+      "video": "https://drive.google.com/file/d/1VNdAheRN0z8NmAPORkWUG6jvN-UPRLmC/view?usp=drive_link",
+      "songType": "",
+      "gallery": [
+        {
+          "src": "changluoi-01.png",
+          "caption": ""
+        },
+        {
+          "src": "changluoi-02.png",
+          "caption": ""
+        },
+        {
+          "src": "changluoi-03.png",
+          "caption": ""
+        },
+        {
+          "src": "changluoi-04.png",
+          "caption": ""
+        },
+        {
+          "src": "changluoi-05.png",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "truyen-cho-va-heo-lam-ruong",
