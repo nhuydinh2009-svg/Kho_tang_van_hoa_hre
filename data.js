@@ -173,7 +173,7 @@ window.HRE_DATA = {
       "id": "TC005",
       "type": "story",
       "songType": "",
-      "title": "BẮC THANG LÊN TRỜI HÁI",
+      "title": "BẮC THANG LÊN TRỜI HÁI SAO",
       "summary": "Bắc thang lên trời hái sao là một truyện cổ dân gian giàu màu sắc thần thoại của người H’rê, lý giải hình bóng con người trên mặt trăng qua trí tưởng tượng phong phú. Từ câu chuyện về một ngôi sao rơi xuống trần gian và hành trình bắc thang lên trời hái sao của dân làng, tác phẩm thể hiện khát vọng khám phá thiên nhiên, vũ trụ, đồng thời gợi nhắc con người về sự đoàn kết, nhường nhịn và hậu quả của việc tranh giành.",
       "narrator": "",
       "location": "",
