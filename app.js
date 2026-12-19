@@ -9,8 +9,28 @@ function urlValue(value){
   const s=String(value??"").trim();if(!s)return "";
   try{const u=new URL(s,location.href);return ["http:","https:"].includes(u.protocol)||(location.protocol==="file:"&&u.protocol==="file:")?s:"";}catch{return "";}
 }
+// H’rê Heritage 2.3: Facebook / Reels and original-link fallback.
+function facebookInfo(value){
+  try{
+    const u=new URL(value,location.href);
+    if(!["http:","https:"].includes(u.protocol)||u.username||u.password||u.port)return null;
+    if(!["facebook.com","www.facebook.com","m.facebook.com","web.facebook.com","fb.watch","www.fb.watch"].includes(u.hostname))return null;
+    const path=u.pathname;
+    const reel=path.match(/^\/reel\/(\d+)\/?$/i);
+    const video=path.match(/(?:^|\/)videos\/(\d+)\/?$/i);
+    const watch=/^\/(?:watch|video\.php)\/?$/i.test(path)?u.searchParams.get("v"):null;
+    let canonical="";
+    if(reel)canonical="https://www.facebook.com/reel/"+reel[1]+"/";
+    else if(video)canonical="https://www.facebook.com"+path;
+    else if(watch&&/^\d+$/.test(watch))canonical="https://www.facebook.com/watch/?v="+watch;
+    if(!canonical)return {kind:"facebook",src:"",reel:false};
+    const params=new URLSearchParams({href:canonical,show_text:"false",width:reel?"360":"560",height:reel?"640":"315"});
+    return {kind:"facebook",src:"https://www.facebook.com/plugins/video.php?"+params.toString(),reel:!!reel,canonical};
+  }catch{return null;}
+}
 function embedInfo(value){
   const s=urlValue(value);if(!s)return null;
+  const fb=facebookInfo(s);if(fb)return fb;
   try{const u=new URL(s,location.href);let id="";
     if(u.hostname==="drive.google.com"){
       id=u.pathname.match(/^\/file\/d\/([\w-]+)/)?.[1]||u.searchParams.get("id")||"";
@@ -24,7 +44,18 @@ function embedInfo(value){
 }
 function player(value,kind="video",title="Video tư liệu"){
   const s=urlValue(value);if(!s)return "";
+  if(kind==="article"){
+    let host;
+    try{const u=new URL(s);if(!["http:","https:"].includes(u.protocol)||u.username||u.password)return "";host=u.hostname.replace(/^www\./,"");}catch{return "";}
+    return '<p style="font-size:12px;overflow-wrap:anywhere;color:var(--muted)">Nguồn trực tuyến: '+safe(host)+'</p><a class="btn btn-gold" href="'+safe(s)+'" target="_blank" rel="noopener noreferrer" style="margin:8px 0 12px">Đọc bài viết gốc ↗</a>';
+  }
   const embed=embedInfo(s), link='<a href="'+safe(s)+'" target="_blank" rel="noopener noreferrer">Mở tư liệu trong tab mới ↗</a>';
+  if(embed?.kind==="facebook"){
+    const fbLink='<a href="'+safe(s)+'" target="_blank" rel="noopener noreferrer">Xem video gốc trên Facebook ↗</a>';
+    if(!embed.src)return fbLink+'<p class="source-note">Đây là link chia sẻ hoặc bài viết Facebook. Để nhúng trực tiếp, mở video gốc và sao chép URL dạng /reel/…, /videos/… hoặc /watch/?v=….</p>';
+    const frameStyle=embed.reel?'display:block;width:100%;max-width:360px;aspect-ratio:9/16;height:auto;margin:12px auto;border:0':'display:block;width:100%;max-width:560px;aspect-ratio:16/9;height:auto;margin:12px auto;border:0';
+    return '<iframe loading="lazy" src="'+safe(embed.src)+'" title="'+safe(title)+'" style="'+frameStyle+'" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>'+fbLink+'<p class="source-note">Nếu video không hiển thị hoặc yêu cầu đăng nhập, hãy mở video gốc. Facebook quyết định quyền phát và nhúng.</p>';
+  }
   if(embed)return '<iframe loading="lazy" src="'+safe(embed.src)+'" title="'+safe(title)+'" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>'+link+(embed.kind==="drive"?'<p class="source-note">Nếu video không phát, kiểm tra quyền chia sẻ Google Drive hoặc mở trong tab mới.</p>':"");
   if(kind==="audio")return '<audio controls preload="none" src="'+safe(s)+'"></audio>'+link;
   if(/\.(mp4|webm|ogv|mov)(?:[?#]|$)/i.test(s)||kind==="video")return '<video controls playsinline preload="metadata" src="'+safe(s)+'"></video>'+link;
@@ -43,7 +74,7 @@ function renderStories(){const c=$("#categoryFilter").value,q=$("#searchInput").
 function renderSongs(){const c=$("#songFilter").value,q=$("#songSearch").value;renderGrid("#songGrid","#songEmpty",items.filter(x=>x.type==="song"&&(c==="all"||songType(x)===c)&&matches(x,q)),"Chưa có tư liệu dân ca phù hợp. Tư liệu mới sẽ được bổ sung sau khi xác minh.");}
 function renderOther(){
   const media=(data.media||[]).filter(m=>urlValue(m.url));
-  $("#mediaGrid").innerHTML=media.map(m=>'<article class="media-card"><span class="media-label">'+(m.kind==="audio"?"AUDIO":"VIDEO")+'</span><h3>'+safe(m.title)+'</h3><p>'+safe(m.description)+'</p>'+player(m.url,m.kind,m.title)+'<p class="media-label">'+safe(m.credit)+'</p></article>').join("");
+  $("#mediaGrid").innerHTML=media.map(m=>'<article class="media-card"><span class="media-label">'+(m.kind==="article"?"BÀI VIẾT":m.kind==="audio"?"AUDIO":facebookInfo(urlValue(m.url))?"FACEBOOK":"VIDEO")+'</span><h3>'+safe(m.title)+'</h3><p>'+safe(m.description)+'</p>'+player(m.url,m.kind,m.title)+'<p class="media-label">'+safe(m.credit)+'</p></article>').join("");
   $("#mediaEmpty").hidden=!!media.length;
   $("#topicGrid").innerHTML=(data.topics||[]).map(t=>'<article class="topic-card"><span>'+safe(t.icon||"✧")+'</span><h3>'+safe(t.title)+'</h3><p>'+safe(t.description)+'</p></article>').join("");
   const artisans=(data.artisans||[]).filter(a=>a.name&&!normalize(a.name).startsWith("bo sung"));
