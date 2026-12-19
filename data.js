@@ -168,6 +168,43 @@ window.HRE_DATA = {
           "caption": ""
         }
       ]
+    },
+    {
+      "id": "TC005",
+      "type": "story",
+      "songType": "",
+      "title": "BẮC THANG LÊN TRỜI HÁI",
+      "summary": "Bắc thang lên trời hái sao là một truyện cổ dân gian giàu màu sắc thần thoại của người H’rê, lý giải hình bóng con người trên mặt trăng qua trí tưởng tượng phong phú. Từ câu chuyện về một ngôi sao rơi xuống trần gian và hành trình bắc thang lên trời hái sao của dân làng, tác phẩm thể hiện khát vọng khám phá thiên nhiên, vũ trụ, đồng thời gợi nhắc con người về sự đoàn kết, nhường nhịn và hậu quả của việc tranh giành.",
+      "narrator": "",
+      "location": "",
+      "source": "",
+      "vi": "BẮC THANG LÊN TRỜI HÁI SAO\n(Truyện cổ dân tộc Hrê)\n\nNgày xưa, một lần có một ngôi sao rơi xuống đất, nó làm sáng rực khắp cả vùng. Ngôi sao sáng làm cho đêm cũng như ngày. Khi mặt trời xuống núi, trâu bò vẫn gặm cỏ, gà vẫn tìm mồi, người vẫn lên rừng xuống suối.\n\n[[anh:1]]\n\nCó một làng gần đấy, mọi người cầm rìu, rựa đến chặt ngôi sao, mỗi người lấy một mảnh mang về cho sáng nhà.\n\n[[anh:2]]\n\nNgôi sao ấy sáng vài tháng rồi tắt. Họ rủ nhau làm một chiếc thang dài đến trời, để lên trời hái ngôi sao khác.\n\n[[anh:3]]\n\nHọ tranh nhau trèo lên, thang gãy, nhiều người rơi xuống đất. Chỉ có một người nhanh nhẹn trèo được đến trời. Khi thang gãy, người đó đu lên mặt trăng, nhờ vậy anh ta không rơi xuống đất.\n\n[[anh:4]]\n\nNgày nay lúc trăng tròn, nhìn lên mặt trăng ta thấy có hình người, chính là anh ta.\n\n[[anh:5]]",
+      "hre": "",
+      "image": "",
+      "audio": "",
+      "video": "",
+      "gallery": [
+        {
+          "src": "hasao-01.png",
+          "caption": ""
+        },
+        {
+          "src": "hasao-02.png",
+          "caption": ""
+        },
+        {
+          "src": "hasao-03.png",
+          "caption": ""
+        },
+        {
+          "src": "hasao-04.png",
+          "caption": ""
+        },
+        {
+          "src": "hasao-05.png",
+          "caption": ""
+        }
+      ]
     }
   ],
   "media": [
