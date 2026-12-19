@@ -1,0 +1,13 @@
+/* H're Heritage 2.0: bổ sung chức năng, không sửa banner hoặc bảng màu hiện tại */
+[hidden]{display:none!important}
+.modal-panel h3{font-family:'Playfair Display',Georgia,serif;color:var(--forest);margin:22px 0 12px}
+.modal-media iframe,.modal-media video{display:block;width:100%;aspect-ratio:16/9;border:0;background:#e8e0d0}
+.modal-media a{display:inline-block;color:var(--forest);margin:9px 0 16px;font-size:13px}
+.gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.gallery-grid figure{margin:0;min-width:0;border:1px solid var(--line);background:white}
+.gallery-grid img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#f7f3e9;cursor:zoom-in}
+.gallery-grid figcaption{padding:8px 10px;font-size:11px;color:var(--muted)}
+.card-info p{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.card-foot{gap:8px}.card-foot span{overflow-wrap:anywhere}
+.small-button:focus-visible,.content-card:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:650px){.gallery-grid{grid-template-columns:1fr}.qr-area .small-button{margin-bottom:8px}}

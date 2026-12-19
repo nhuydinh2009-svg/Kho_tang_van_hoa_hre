@@ -1,114 +1,81 @@
-const $ = (s) => document.querySelector(s);
-const data = window.HRE_DATA || {};
-let currentLang = "vi";
-let activeItem = null;
-let activeBodyLang = "vi";
-
-const translations = {
-  vi: {
-    navStories:"Truyện cổ",navSongs:"Dân ca",navCulture:"Văn hóa",navArtisans:"Nghệ nhân",navLearning:"Góc học sinh",
-    heroEyebrow:"DI SẢN ĐƯỢC GÌN GIỮ BẰNG TÌNH YÊU",heroTitle:"Kho tàng<br><em>văn hóa H'rê</em>",
-    heroLead:"Lắng nghe lời kể của núi rừng. Khám phá truyện xưa, tiếng hát và những giá trị văn hóa được trao truyền qua bao thế hệ.",
-    explore:"Khám phá kho tàng",aboutProject:"Về dự án ↓",heroNote:"TIẾNG NÓI · CÂU CHUYỆN · ÂM THANH · BẢN SẮC",
-    strip1:"Lưu giữ ký ức cộng đồng",strip2:"Tôn trọng tiếng nói bản địa",strip3:"Kết nối các thế hệ",
-    storiesTitle:"Chuyện xưa còn vang",storiesDesc:"Những câu chuyện được sưu tầm, ghi chép và giới thiệu cùng thông tin về người kể, địa phương và nguồn tư liệu.",
-    viewAll:"Khám phá tư liệu ↓",searchPlaceholder:"Tìm truyện, dân ca, nghệ nhân...",allCategories:"Tất cả chủ đề",
-    soundTitle:"Thanh âm đại ngàn",soundDesc:"Dân ca không chỉ để nghe. Đó còn là ký ức, tình cảm và cách cộng đồng kể câu chuyện của mình.",
-    listenExplore:"Nghe và khám phá ↗",mediaTitle:"Nghe lời kể – Xem điệu hát",mediaDesc:"Tư liệu âm thanh và hình ảnh do cộng đồng cung cấp, có thông tin nguồn và sự đồng thuận khi công bố.",
-    cultureTitle:"Văn hóa trong nhịp sống",cultureDesc:"Từ trang phục, hoa văn thổ cẩm, nhà sàn, nhạc cụ đến lễ hội và phong tục – mỗi tư liệu góp phần kể một câu chuyện về cộng đồng H'rê.",
-    discoverCulture:"Tìm hiểu các chủ đề ↗",artisansTitle:"Người giữ hồn di sản",artisansDesc:"Tôn vinh nghệ nhân, người cao tuổi và những người đang gìn giữ, trao truyền tiếng nói, câu chuyện và làn điệu dân gian.",
-    learningTitle:"Em tìm hiểu văn hóa H'rê",learningDesc:"Một không gian dành cho học sinh đọc, nghe, đặt câu hỏi và cùng gia đình, thầy cô sưu tầm tư liệu văn hóa tại địa phương.",
-    learn1:"Đọc một câu chuyện",learn2:"Lắng nghe một làn điệu",learn3:"Tìm hiểu một nghệ nhân",
-    quote:"Một di sản chỉ thực sự sống khi được lắng nghe, trân trọng và trao truyền.",quoteCredit:"THÔNG ĐIỆP CỦA KHO TÀNG VĂN HÓA H'RÊ",
-    footerDesc:"Không gian số giới thiệu, học tập và lan tỏa những giá trị văn hóa của dân tộc H'rê.",footerExplore:"Khám phá",footerContact:"Thông tin dự án",
-    qrTitle:"Chia sẻ tư liệu này",qrDesc:"Quét mã QR để mở trực tiếp nội dung trên website."
-  },
-  hre: {
-    navStories:"Truyện cổ",navSongs:"Dân ca",navCulture:"Văn hóa",navArtisans:"Nghệ nhân",navLearning:"Góc học sinh",
-    heroEyebrow:"DI SẢN ĐƯỢC GÌN GIỮ BẰNG TÌNH YÊU",heroTitle:"Kho tàng<br><em>văn hóa H'rê</em>",
-    heroLead:"Nội dung tiếng H'rê đang được bổ sung và kiểm chứng cùng nghệ nhân, người am hiểu ngôn ngữ tại địa phương.",
-    explore:"Khám phá kho tàng",aboutProject:"Về dự án ↓",heroNote:"TIẾNG NÓI · CÂU CHUYỆN · ÂM THANH · BẢN SẮC",
-    strip1:"Lưu giữ ký ức cộng đồng",strip2:"Tôn trọng tiếng nói bản địa",strip3:"Kết nối các thế hệ",
-    storiesTitle:"Chuyện xưa còn vang",storiesDesc:"Chọn một tư liệu để xem phần nguyên bản tiếng H'rê và bản dịch tiếng Việt đã được đối chiếu.",
-    viewAll:"Khám phá tư liệu ↓",searchPlaceholder:"Tìm truyện, dân ca, nghệ nhân...",allCategories:"Tất cả chủ đề",
-    soundTitle:"Thanh âm đại ngàn",soundDesc:"Lắng nghe tiếng nói và làn điệu được cộng đồng gìn giữ, trao truyền qua các thế hệ.",
-    listenExplore:"Nghe và khám phá ↗",mediaTitle:"Nghe lời kể – Xem điệu hát",mediaDesc:"Tư liệu âm thanh và hình ảnh do cộng đồng cung cấp, có thông tin nguồn và sự đồng thuận khi công bố.",
-    cultureTitle:"Văn hóa trong nhịp sống",cultureDesc:"Khám phá trang phục, nhà sàn, nhạc cụ, lễ hội, phong tục và tri thức của cộng đồng H'rê.",
-    discoverCulture:"Tìm hiểu các chủ đề ↗",artisansTitle:"Người giữ hồn di sản",artisansDesc:"Gặp gỡ những người gìn giữ và trao truyền tiếng nói, câu chuyện và làn điệu dân gian.",
-    learningTitle:"Em tìm hiểu văn hóa H'rê",learningDesc:"Cùng đọc, nghe, đặt câu hỏi và sưu tầm tư liệu văn hóa tại địa phương.",
-    learn1:"Đọc một câu chuyện",learn2:"Lắng nghe một làn điệu",learn3:"Tìm hiểu một nghệ nhân",
-    quote:"Một di sản chỉ thực sự sống khi được lắng nghe, trân trọng và trao truyền.",quoteCredit:"THÔNG ĐIỆP CỦA KHO TÀNG VĂN HÓA H'RÊ",
-    footerDesc:"Không gian số giới thiệu, học tập và lan tỏa những giá trị văn hóa của dân tộc H'rê.",footerExplore:"Khám phá",footerContact:"Thông tin dự án",
-    qrTitle:"Chia sẻ tư liệu này",qrDesc:"Quét mã QR để mở trực tiếp nội dung trên website."
-  }
-};
-function safe(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function categoryName(type){return ({story:"Truyện cổ",legend:"Truyền thuyết",song:"Dân ca"}[type]||"Tư liệu văn hóa");}
-function renderStories(){
-  const q=($("#searchInput").value||"").toLocaleLowerCase("vi");
-  const cat=$("#categoryFilter").value;
-  const items=(data.stories||[]).filter(x=>(cat==="all"||x.type===cat)&&[x.title,x.summary,x.narrator,x.location].join(" ").toLocaleLowerCase("vi").includes(q));
-  $("#storyGrid").innerHTML=items.map((x,i)=>`
-    <article class="content-card" tabindex="0" data-id="${safe(x.id)}" aria-label="Mở ${safe(x.title)}">
-      <div class="card-art">${x.image?`<img src="${safe(x.image)}" alt="">`:`<span class="art-symbol">${x.type==="song"?"♫":x.type==="legend"?"◇":"❧"}</span>`}<span class="card-type">${categoryName(x.type)}</span></div>
-      <div class="card-info"><h3>${safe(x.title)}</h3><p>${safe(x.summary||"Mở để xem nội dung tư liệu.")}</p>
-      <div class="card-foot"><span>${safe(x.location||"Địa phương: chưa bổ sung")}</span><b>XEM TƯ LIỆU ↗</b></div></div>
-    </article>`).join("");
-  $("#emptyState").hidden=items.length>0;
-  document.querySelectorAll(".content-card").forEach(card=>{
-    const open=()=>openDetail((data.stories||[]).find(x=>x.id===card.dataset.id));
-    card.addEventListener("click",open);card.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open();}});
-  });
+"use strict";
+const $=s=>document.querySelector(s);
+const data=window.HRE_DATA||{};
+const items=Array.isArray(data.stories)?data.stories:[];
+const base="https://nhuydinh2009-svg.github.io/Kho_tang_van_hoa_hre/";
+const normalize=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/đ/g,"d").replace(/\s+/g," ").trim();
+const safe=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function urlValue(value){
+  const s=String(value??"").trim();if(!s)return "";
+  try{const u=new URL(s,location.href);return ["http:","https:"].includes(u.protocol)||(location.protocol==="file:"&&u.protocol==="file:")?s:"";}catch{return "";}
 }
-function youtubeEmbed(url){
-  try{const u=new URL(url);let id="";if(u.hostname.includes("youtu.be"))id=u.pathname.slice(1);else if(u.hostname.includes("youtube.com"))id=u.searchParams.get("v")||u.pathname.split("/").pop();return id?`https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}`:"";}catch(e){return "";}
+function embedInfo(value){
+  const s=urlValue(value);if(!s)return null;
+  try{const u=new URL(s,location.href);let id="";
+    if(u.hostname==="drive.google.com"){
+      id=u.pathname.match(/^\/file\/d\/([\w-]+)/)?.[1]||u.searchParams.get("id")||"";
+      if(/^[\w-]+$/.test(id))return {src:"https://drive.google.com/file/d/"+id+"/preview",kind:"drive"};
+    }
+    if(["youtu.be","www.youtube.com","youtube.com","m.youtube.com","www.youtube-nocookie.com","youtube-nocookie.com"].includes(u.hostname)){
+      id=u.hostname==="youtu.be"?u.pathname.split("/")[1]:u.searchParams.get("v")||u.pathname.match(/^\/(?:embed|shorts|live)\/([\w-]+)/)?.[1]||"";
+      if(/^[\w-]{11}$/.test(id))return {src:"https://www.youtube-nocookie.com/embed/"+id,kind:"youtube"};
+    }
+  }catch{}return null;
 }
-function renderMedia(){
-  $("#mediaGrid").innerHTML=(data.media||[]).map(m=>{
-    let player="";
-    if(m.url&&m.kind==="audio")player=`<audio controls preload="none" src="${safe(m.url)}">Trình duyệt không hỗ trợ audio.</audio>`;
-    else if(m.url&&m.kind==="video")player=`<video controls preload="metadata" src="${safe(m.url)}"></video>`;
-    else if(m.url&&m.kind==="youtube"){const embed=youtubeEmbed(m.url);player=embed?`<iframe loading="lazy" src="${embed}" title="${safe(m.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`:`<a href="${safe(m.url)}" target="_blank" rel="noopener">Mở video ↗</a>`;}
-    else player=`<div class="media-placeholder">♫</div><p><em>Chưa có tệp. Thầy cập nhật đường dẫn trong data.js.</em></p>`;
-    return `<article class="media-card"><span class="media-label">${m.kind==="audio"?"AUDIO · MP3":m.kind==="youtube"?"VIDEO · YOUTUBE":"VIDEO"}</span><h3>${safe(m.title)}</h3><p>${safe(m.description||"")}</p>${player}<p class="media-label">${safe(m.credit||"")}</p></article>`;
-  }).join("");
+function player(value,kind="video",title="Video tư liệu"){
+  const s=urlValue(value);if(!s)return "";
+  const embed=embedInfo(s), link='<a href="'+safe(s)+'" target="_blank" rel="noopener noreferrer">Mở tư liệu trong tab mới ↗</a>';
+  if(embed)return '<iframe loading="lazy" src="'+safe(embed.src)+'" title="'+safe(title)+'" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>'+link+(embed.kind==="drive"?'<p class="source-note">Nếu video không phát, kiểm tra quyền chia sẻ Google Drive hoặc mở trong tab mới.</p>':"");
+  if(kind==="audio")return '<audio controls preload="none" src="'+safe(s)+'"></audio>'+link;
+  if(/\.(mp4|webm|ogv|mov)(?:[?#]|$)/i.test(s)||kind==="video")return '<video controls playsinline preload="metadata" src="'+safe(s)+'"></video>'+link;
+  return link;
 }
-function renderTopics(){ $("#topicGrid").innerHTML=(data.topics||[]).map(t=>`<article class="topic-card"><span>${safe(t.icon||"✧")}</span><h3>${safe(t.title)}</h3><p>${safe(t.description)}</p></article>`).join("");}
-function renderArtisans(){ $("#artisanGrid").innerHTML=(data.artisans||[]).map(a=>`<article class="artisan-card"><div class="artisan-avatar">✺</div><div><h3>${safe(a.name)}</h3><p>${safe(a.role)} · ${safe(a.place)}</p><p>${safe(a.note||"")}</p></div></article>`).join("");}
-function openDetail(item){
-  if(!item)return;activeItem=item;activeBodyLang="vi";
-  $("#modalCategory").textContent=categoryName(item.type);
-  $("#modalTitle").textContent=item.title||"Tư liệu văn hóa H'rê";
-  $("#modalMeta").textContent=[item.narrator&&"Người kể: "+item.narrator,item.location&&"Địa phương: "+item.location].filter(Boolean).join(" · ");
-  document.querySelectorAll(".language-tabs button").forEach(b=>b.classList.toggle("active",b.dataset.lang==="vi"));
-  renderModalBody();
-  let media="";
-  if(item.audio)media+=`<p><b>Nghe giọng kể / bản thu:</b></p><audio controls preload="none" src="${safe(item.audio)}"></audio>`;
-  if(item.video){const e=youtubeEmbed(item.video);media+=e?`<iframe src="${e}" title="Video tư liệu" allowfullscreen></iframe>`:`<a href="${safe(item.video)}" target="_blank" rel="noopener">Xem video tư liệu ↗</a>`;}
-  $("#modalMedia").innerHTML=media;
-  $("#modalSource").textContent="Nguồn tư liệu: "+(item.source||"Chưa bổ sung. Vui lòng cập nhật nguồn trước khi công bố.");
-  $("#detailModal").classList.add("open");$("#detailModal").setAttribute("aria-hidden","false");document.body.style.overflow="hidden";
-  $("#qrcode").innerHTML="";
-  const url=new URL(location.href);url.hash="item="+encodeURIComponent(item.id);
-  if(window.QRCode)new QRCode($("#qrcode"),{text:url.href,width:100,height:100,colorDark:"#244b38",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M});
+function songType(x){
+  const n=normalize(x.songType||x.genre||"");if(["ka leu","ka-leu","kaleu"].includes(n))return "ka-leu";if(["ka choi","ka-choi","kachoi"].includes(n))return "ka-choi";return "other";
 }
-function renderModalBody(){const val=activeBodyLang==="hre"?(activeItem.hre||"Chưa có nguyên bản tiếng H'rê được xác minh."): (activeItem.vi||activeItem.summary||"Chưa có nội dung.");$("#modalBody").textContent=val;}
-function closeModal(){ $("#detailModal").classList.remove("open");$("#detailModal").setAttribute("aria-hidden","true");document.body.style.overflow=""; }
-function setLanguage(lang){
-  currentLang=lang;document.documentElement.lang=lang==="vi"?"vi":"vi";
-  document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key])el.innerHTML=translations[lang][key];});
-  document.querySelectorAll("[data-i18n-placeholder]").forEach(el=>{const key=el.dataset.i18nPlaceholder;if(translations[lang][key])el.placeholder=translations[lang][key];});
-  $("#langSwitch").textContent=lang==="vi"?"H'rê / VI":"VI / H'rê";
+function category(x){return x.type==="song"?({"ka-leu":"Ka lêu","ka-choi":"Ka choi","other":"Dân ca"}[songType(x)]):x.type==="legend"?"Truyền thuyết":"Truyện cổ";}
+function matches(x,q){return normalize([x.title,x.summary,x.narrator,x.location,x.source,x.songType,x.vi,x.hre].join(" ")).includes(normalize(q));}
+function gallery(x){return (Array.isArray(x.gallery)?x.gallery:[]).map(g=>typeof g==="string"?{src:g,caption:""}:g||{}).filter(g=>urlValue(g.src||g.url)).map(g=>({src:urlValue(g.src||g.url),caption:g.caption||""}));}
+let active=null,lang="vi",lastFocus=null,priorHash="",shareUrl="";
+function card(x){const img=urlValue(x.image)||gallery(x)[0]?.src||"";return '<article class="content-card" tabindex="0" role="button" data-id="'+safe(x.id)+'" aria-label="Mở '+safe(x.title)+'"><div class="card-art">'+(img?'<img loading="lazy" src="'+safe(img)+'" alt="">':'<span class="art-symbol">'+(x.type==="song"?"♫":x.type==="legend"?"◇":"❧")+'</span>')+'<span class="card-type">'+category(x)+'</span></div><div class="card-info"><h3>'+safe(x.title)+'</h3><p>'+safe(x.summary||"Mở để xem nội dung tư liệu.")+'</p><div class="card-foot"><span>'+safe(x.location||"Chưa bổ sung địa phương")+'</span><b>XEM TƯ LIỆU ↗</b></div></div></article>';}
+function renderGrid(grid,empty,list,message){$(grid).innerHTML=list.map(card).join("");$(empty).textContent=message;$(empty).hidden=!!list.length;$(grid).querySelectorAll(".content-card").forEach(c=>{const open=()=>openDetail(items.find(x=>String(x.id)===c.dataset.id));c.onclick=open;c.onkeydown=e=>{if(["Enter"," "].includes(e.key)){e.preventDefault();open();}};});}
+function renderStories(){const c=$("#categoryFilter").value,q=$("#searchInput").value;renderGrid("#storyGrid","#emptyState",items.filter(x=>x.type!=="song"&&(c==="all"||x.type===c)&&matches(x,q)),!window.HRE_DATA?"Không tải được dữ liệu. Kiểm tra tệp data.js.":"Chưa có truyện phù hợp.");}
+function renderSongs(){const c=$("#songFilter").value,q=$("#songSearch").value;renderGrid("#songGrid","#songEmpty",items.filter(x=>x.type==="song"&&(c==="all"||songType(x)===c)&&matches(x,q)),"Chưa có tư liệu dân ca phù hợp. Tư liệu mới sẽ được bổ sung sau khi xác minh.");}
+function renderOther(){
+  const media=(data.media||[]).filter(m=>urlValue(m.url));
+  $("#mediaGrid").innerHTML=media.map(m=>'<article class="media-card"><span class="media-label">'+(m.kind==="audio"?"AUDIO":"VIDEO")+'</span><h3>'+safe(m.title)+'</h3><p>'+safe(m.description)+'</p>'+player(m.url,m.kind,m.title)+'<p class="media-label">'+safe(m.credit)+'</p></article>').join("");
+  $("#mediaEmpty").hidden=!!media.length;
+  $("#topicGrid").innerHTML=(data.topics||[]).map(t=>'<article class="topic-card"><span>'+safe(t.icon||"✧")+'</span><h3>'+safe(t.title)+'</h3><p>'+safe(t.description)+'</p></article>').join("");
+  const artisans=(data.artisans||[]).filter(a=>a.name&&!normalize(a.name).startsWith("bo sung"));
+  $("#artisanGrid").innerHTML=artisans.map(a=>'<article class="artisan-card"><div class="artisan-avatar">✺</div><div><h3>'+safe(a.name)+'</h3><p>'+safe(a.role)+' · '+safe(a.place)+'</p><p>'+safe(a.note)+'</p></div></article>').join("");
+  $("#artisanEmpty").hidden=!!artisans.length;
 }
-$("#searchInput").addEventListener("input",renderStories);$("#categoryFilter").addEventListener("change",renderStories);
-$("#langSwitch").addEventListener("click",()=>setLanguage(currentLang==="vi"?"hre":"vi"));
-$("#menuToggle").addEventListener("click",()=>$("#mainNav").classList.toggle("open"));
-$("#mainNav").querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>$("#mainNav").classList.remove("open")));
-$("#modalClose").addEventListener("click",closeModal);
-$("#detailModal").addEventListener("click",e=>{if(e.target.dataset.close)closeModal();});
-document.querySelectorAll(".language-tabs button").forEach(b=>b.addEventListener("click",()=>{activeBodyLang=b.dataset.lang;document.querySelectorAll(".language-tabs button").forEach(x=>x.classList.toggle("active",x===b));renderModalBody();}));
-$("#printQr").addEventListener("click",()=>{const img=$("#qrcode img");const canvas=$("#qrcode canvas");const src=img?img.src:(canvas?canvas.toDataURL("image/png"):"");if(!src){alert("Chưa tạo được mã QR. Vui lòng thử lại.");return;}const w=window.open("");if(!w){alert("Trình duyệt đang chặn cửa sổ in. Hãy cho phép cửa sổ bật lên.");return;}w.document.write(`<title>QR H'rê Heritage</title><img src="${src}" onload="window.print()">`);w.document.close();});
-$("#year").textContent=new Date().getFullYear();
-$("#projectOwner").textContent=data.projectOwner||"Bổ sung thông tin";
-renderStories();renderMedia();renderTopics();renderArtisans();
-const hash=decodeURIComponent(location.hash||"");if(hash.startsWith("#item=")){const id=hash.slice(6);const found=(data.stories||[]).find(x=>x.id===id);if(found)openDetail(found);}
+function renderBody(){if(active)$("#modalBody").textContent=lang==="hre"?(active.hre||"Chưa có nguyên bản tiếng H’rê được xác minh."):(active.vi||active.summary||"Chưa có nội dung tiếng Việt.");}
+function makeShare(id){const u=new URL(location.protocol==="file:"?base:location.href);u.search="";u.hash="item="+encodeURIComponent(id);return u.href;}
+function openDetail(x,fromHash=false){
+  if(!x)return;const already=$("#detailModal").classList.contains("open");
+  if(!already){lastFocus=document.activeElement;priorHash=fromHash?(x.type==="song"?"#songArchive":"#stories"):location.hash;}
+  active=x;lang="vi";
+  $("#modalCategory").textContent=category(x);$("#modalTitle").textContent=x.title||"Tư liệu";
+  $("#modalMeta").textContent=[x.narrator&&"Người kể / trình bày: "+x.narrator,x.location&&"Địa phương: "+x.location].filter(Boolean).join(" · ");
+  document.querySelectorAll(".language-tabs button").forEach(b=>{b.classList.toggle("active",b.dataset.lang==="vi");b.setAttribute("aria-pressed",String(b.dataset.lang==="vi"));});renderBody();
+  const images=gallery(x);$("#gallerySection").hidden=!images.length;
+  $("#galleryGrid").innerHTML=images.map((g,i)=>'<figure><a href="'+safe(g.src)+'" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="'+safe(g.src)+'" alt="'+safe(g.caption||"Tranh minh họa "+(i+1))+'"></a>'+(g.caption?'<figcaption>'+safe(g.caption)+'</figcaption>':"")+'</figure>').join("");
+  $("#modalMedia").innerHTML=(x.audio?'<h3>Nghe bản thu</h3>'+player(x.audio,"audio",x.title):"")+(x.video?'<h3>Xem video</h3>'+player(x.video,"video",x.title):"");
+  $("#modalSource").textContent="Nguồn tư liệu: "+(x.source||"Chưa bổ sung.");
+  $("#detailModal").classList.add("open");$("#detailModal").setAttribute("aria-hidden","false");document.body.style.overflow="hidden";$("#detailModal").scrollTop=0;$("#modalClose").focus();
+  shareUrl=makeShare(x.id);if(!fromHash)history.replaceState(null,"","#item="+encodeURIComponent(x.id));
+  $("#qrcode").innerHTML="";$("#printQr").disabled=true;
+  try{if(!window.QRCode)throw Error("QR");new QRCode($("#qrcode"),{text:shareUrl,width:116,height:116,colorDark:"#244b38",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M});$("#printQr").disabled=false;$("#qrStatus").textContent="Quét mã QR để mở trực tiếp tư liệu.";}catch{$("#qrcode").textContent="QR chưa tải";$("#qrStatus").textContent="Có thể sao chép liên kết để chia sẻ.";}
+}
+function closeModal(update=true){if(!active)return;$("#modalMedia").innerHTML="";$("#detailModal").classList.remove("open");$("#detailModal").setAttribute("aria-hidden","true");document.body.style.overflow="";active=null;if(update)history.replaceState(null,"",location.pathname+location.search+(priorHash||""));if(lastFocus?.focus)lastFocus.focus();}
+function hashOpen(){const h=location.hash;if(h.startsWith("#item=")){try{const id=decodeURIComponent(h.slice(6));const x=items.find(x=>String(x.id)===id);if(x)openDetail(x,true);}catch{}}else if(active)closeModal(false);}
+$("#searchInput").oninput=renderStories;$("#categoryFilter").onchange=renderStories;$("#songSearch").oninput=renderSongs;$("#songFilter").onchange=renderSongs;
+$("#menuToggle").onclick=()=>{const b=$("#mainNav").classList.toggle("open");$("#menuToggle").setAttribute("aria-expanded",String(b));};$("#mainNav").querySelectorAll("a").forEach(a=>a.onclick=()=>{$("#mainNav").classList.remove("open");$("#menuToggle").setAttribute("aria-expanded","false");});
+$("#modalClose").onclick=()=>closeModal();$("#detailModal").onclick=e=>{if(e.target.dataset.close)closeModal();};
+document.querySelectorAll(".language-tabs button").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;document.querySelectorAll(".language-tabs button").forEach(x=>{x.classList.toggle("active",x===b);x.setAttribute("aria-pressed",String(x===b));});renderBody();});
+document.addEventListener("keydown",e=>{if(!active)return;if(e.key==="Escape"){e.preventDefault();closeModal();}if(e.key==="Tab"){const a=[...$("#detailModal").querySelectorAll("button:not(:disabled),a[href],audio,video,iframe")].filter(x=>x.getClientRects().length);if(!a.length)return;if(e.shiftKey&&document.activeElement===a[0]){e.preventDefault();a.at(-1).focus();}else if(!e.shiftKey&&document.activeElement===a.at(-1)){e.preventDefault();a[0].focus();}}});
+$("#copyLink").onclick=async()=>{try{await navigator.clipboard.writeText(shareUrl);$("#qrStatus").textContent="Đã sao chép liên kết.";}catch{prompt("Sao chép liên kết:",shareUrl);}};
+$("#printQr").onclick=()=>{const canvas=$("#qrcode canvas"),img=$("#qrcode img");const src=canvas?canvas.toDataURL("image/png"):img?.src;if(!src)return;const w=window.open("");if(!w){alert("Cho phép cửa sổ bật lên để in mã QR.");return;}const a=w.document.createElement("img");a.onload=()=>w.print();a.src=src;a.width=240;a.alt="QR tư liệu";w.document.title="QR H’rê Heritage";w.document.body.append(a);};
+$("#year").textContent=new Date().getFullYear();$("#projectOwner").textContent=data.projectOwner||"Thông tin dự án đang cập nhật.";$("#projectEmail").textContent=data.projectEmail?"Email: "+data.projectEmail:"";
+renderStories();renderSongs();renderOther();hashOpen();window.addEventListener("hashchange",hashOpen);
