@@ -341,7 +341,7 @@ window.HRE_DATA = {
       "id": "TC009",
       "type": "story",
       "songType": "",
-      "title": "CÓC VÀ",
+      "title": "CÓC VÀ CHUỘT",
       "summary": "Cóc và chuột vốn là đôi bạn, thường mời nhau đến nhà chơi. Trong một lần đến thăm nhà chuột trên ngọn cây cao, cóc không thể trèo lên nên được chuột giúp đỡ bằng cách cắn chặt vào đuôi để chuột kéo lên. Khi gần đến ngọn cây, cóc quá thích thú trước cảnh đẹp và làn gió mát nên quên lời dặn, mở miệng reo lên rồi rơi xuống đất. Từ đó, theo cách lý giải của truyện cổ, trên mình cóc xuất hiện nhiều mụn sần sùi và cóc trở nên ít nói.",
       "narrator": "",
       "location": "",
