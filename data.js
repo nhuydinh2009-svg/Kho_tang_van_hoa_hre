@@ -336,6 +336,43 @@ window.HRE_DATA = {
           "caption": "Gần sáng, cả hai kiệt sức vì cuộc ganh đua vô ích."
         }
       ]
+    },
+    {
+      "id": "TC009",
+      "type": "story",
+      "songType": "",
+      "title": "CÓC VÀ",
+      "summary": "Cóc và chuột vốn là đôi bạn, thường mời nhau đến nhà chơi. Trong một lần đến thăm nhà chuột trên ngọn cây cao, cóc không thể trèo lên nên được chuột giúp đỡ bằng cách cắn chặt vào đuôi để chuột kéo lên. Khi gần đến ngọn cây, cóc quá thích thú trước cảnh đẹp và làn gió mát nên quên lời dặn, mở miệng reo lên rồi rơi xuống đất. Từ đó, theo cách lý giải của truyện cổ, trên mình cóc xuất hiện nhiều mụn sần sùi và cóc trở nên ít nói.",
+      "narrator": "",
+      "location": "",
+      "source": "",
+      "vi": "Cóc ở trong hang dưới đất, chuột làm tổ trên ngọn cây cao. Ngày nọ hai con gặp nhau trò chuyện, cóc bảo chuột đến chơi nhà.\n\n[[anh:1]]\n\nChuột đến, chúng ăn uống vui đùa. Lúc về, chuột cũng bảo cóc đến nhà nó chơi.\n\n[[anh:2]]\n\nHôm sau, cóc tìm đến nhà chuột. Đến chỗ gốc cây, nó kêu to:\n\n– Nhà chuột ở đâu?\n\nChuột trên ngọn cây trả lời:\n\n– Lên nhà đi.\n\nCóc trèo không được, chuột chạy xuống bảo:\n\n– Cắn chặt lấy đuôi tôi, tôi kéo anh, chúng mình cùng lên.\n\n[[anh:3]]\n\nChuột kéo cóc. Khi gần tới ngọn cây, cóc nhìn xuống đất, thấy đất ở xa, và gió thổi rất mát.\n\n[[anh:4]]\n\nNó thích quá kêu to:\n\n– Đẹp quá, mát quá!\n\nVừa mở miệng, cóc rơi ngay xuống đất. Nó rơi trúng tảng đá, không chết nhưng xây xát khắp người. Từ đó, người cóc có nhiều mụn và cả ngày im lặng không nói câu nào.\n\n[[anh:5]]\n\nÝ NGHĨA VÀ BÀI HỌC\nBằng lối kể chuyện mộc mạc, dí dỏm và giàu trí tưởng tượng, truyện thể hiện cách lý giải dân gian của người H’rê về đặc điểm của loài cóc. Truyện đề cao tình bạn và sự giúp đỡ lẫn nhau, nhắc nhở con người biết lắng nghe, thận trọng, giữ tập trung và rút kinh nghiệm từ sai lầm. Chi tiết kết truyện là cách lý giải dân gian, không phải kiến thức sinh học về loài cóc.",
+      "hre": "",
+      "image": "cocchuot-04.png",
+      "audio": "",
+      "video": "",
+      "gallery": [
+        {
+          "src": "occhuot-01.png",
+          "caption": "Cóc và chuột gặp nhau, vui vẻ trò chuyện."
+        },
+        {
+          "src": "cocchuot-02.png",
+          "caption": "Chuột đến thăm nhà cóc, hai bạn cùng ăn uống vui đùa."
+        },
+        {
+          "src": "cocchuot-03.png",
+          "caption": "Cóc đến gốc cây tìm nhà chuột nhưng không thể trèo lên."
+        },
+        {
+          "src": "cocchuot-04.png",
+          "caption": "Cóc cắn chặt đuôi chuột, được kéo lên gần ngọn cây."
+        },
+        {
+          "src": "cocchuot-05.png",
+          "caption": "Cóc rơi trúng tảng đá và trở nên im lặng."
+        }
+      ]
     }
   ],
   "media": [
