@@ -63,10 +63,79 @@ function renderOther(){
   $("#articleEmpty").hidden=!!articles.length;
   HREMedia.bind($("#mediaGrid"));
   $("#topicGrid").innerHTML=(data.topics||[]).map(t=>'<article class="topic-card"><span>'+safe(t.icon||"✧")+'</span><h3>'+safe(t.title)+'</h3><p>'+safe(t.description)+'</p></article>').join("");
-  const artisans=(data.artisans||[]).filter(a=>a.name&&!normalize(a.name).startsWith("bo sung"));
-  $("#artisanGrid").innerHTML=artisans.map(a=>'<article class="artisan-card"><div class="artisan-avatar">✺</div><div><h3>'+safe(a.name)+'</h3><p>'+safe(a.role)+' · '+safe(a.place)+'</p><p>'+safe(a.note)+'</p></div></article>').join("");
-  $("#artisanEmpty").hidden=!!artisans.length;
+  renderArchives();
 }
+
+// 2.6: kho thư mục thu gọn; chỉ tạo trình phát và ảnh khi mở bài.
+const ARCHIVES={
+  artisanPosts:{folders:["Hồ sơ nghệ nhân","Phỏng vấn & lời kể","Hình ảnh tư liệu","Âm thanh & video"],root:"#artisanFolders",panel:"#artisanPanel"},
+  studentPosts:{folders:["Bài viết & nghiên cứu","Phỏng vấn & sưu tầm","Tranh ảnh & sáng tạo","Âm thanh & video"],root:"#studentFolders",panel:"#studentPanel"}
+};
+function archiveCollections(key){
+  const cfg=ARCHIVES[key], folders=new Map(cfg.folders.map(name=>[name,[]]));
+  if(key==="artisanPosts"){
+    for(const x of Array.isArray(data.artisans)?data.artisans:[]){
+      if(!x?.name||normalize(x.name).startsWith("bo sung"))continue;
+      folders.get("Hồ sơ nghệ nhân").push({...x,title:x.name,author:x.role,location:x.place,body:x.note,legacy:true});
+    }
+  }
+  for(const x of Array.isArray(data[key])?data[key]:[]){
+    if(!x?.title)continue;
+    const name=String(x.folder||"").trim()||cfg.folders[0];
+    const canonical=[...folders.keys()].find(n=>normalize(n)===normalize(name))||name;
+    if(!folders.has(canonical))folders.set(canonical,[]);
+    folders.get(canonical).push(x);
+  }
+  return folders;
+}
+function archiveBody(x){
+  const images=gallery(x), media=HREMedia.storyMedia(x);
+  const link=HREMedia.url(x.url,true);
+  const layout=storyLayout(x.body||"",images);
+  return (x.summary?'<p class="archive-summary">'+safe(x.summary)+'</p>':'')+
+    (x.body?'<div class="archive-body">'+layout.html+'</div>':'')+
+    (layout.remaining.length?'<div class="gallery-grid archive-gallery">'+layout.remaining.map(({g,i})=>figureMarkup(g,i)).join("")+'</div>':'')+
+    media.map(a=>'<section class="archive-media"><h4>'+safe(a.title||(a.kind==="audio"?"Bản thu âm":"Video"))+'</h4>'+player(a.url,a.kind,a.title||x.title,a.mode)+'<p class="media-credit">'+safe([HREMedia.originLabel(a.origin),a.source].filter(Boolean).join(" · "))+'</p></section>').join("")+
+    (link?player(link,"article",x.title):'')+
+    (x.source?'<p class="archive-source">Nguồn / quyền sử dụng: '+safe(x.source)+'</p>':'')||
+    '<p>Đang bổ sung nội dung.</p>';
+}
+function renderArchive(key){
+  const cfg=ARCHIVES[key],root=$(cfg.root),panel=$(cfg.panel),folders=archiveCollections(key);
+  root.replaceChildren();panel.replaceChildren();panel.hidden=true;
+  let current=null;
+  const closePanel=()=>{panel.replaceChildren();panel.hidden=true;current=null;root.querySelectorAll("button").forEach(b=>b.setAttribute("aria-expanded","false"));};
+  for(const [name,entries] of folders){
+    const b=document.createElement("button");b.type="button";b.className="archive-folder";
+    b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls",panel.id);
+    b.innerHTML='<span class="folder-icon" aria-hidden="true"></span><span class="folder-info"><strong>'+safe(name)+'</strong><small>'+entries.length+' tư liệu</small></span><span class="folder-chevron" aria-hidden="true">›</span>';
+    b.onclick=()=>{
+      if(current===name){closePanel();return;}
+      closePanel();current=name;b.setAttribute("aria-expanded","true");panel.hidden=false;
+      const heading=document.createElement("div");heading.className="archive-panel-heading";
+      heading.innerHTML='<h3>'+safe(name)+'</h3>';
+      const close=document.createElement("button");close.type="button";close.className="archive-close";close.textContent="Thu gọn ↑";close.onclick=()=>{closePanel();b.focus();};
+      heading.append(close);panel.append(heading);
+      if(!entries.length){const empty=document.createElement("p");empty.className="archive-empty";empty.textContent="Chưa có tư liệu trong thư mục này.";panel.append(empty);return;}
+      for(const x of entries){
+        const d=document.createElement("details");d.className="archive-entry";
+        const meta=[x.author,x.location,x.date].filter(Boolean).join(" · ");
+        const kinds=[x.body||x.summary||x.url?"Bài viết":"",gallery(x).length?"Ảnh":"",HREMedia.storyMedia(x).some(a=>a.kind==="audio")?"Âm thanh":"",HREMedia.storyMedia(x).some(a=>a.kind==="video")?"Video":""].filter(Boolean);
+        d.innerHTML='<summary><span><strong>'+safe(x.title)+'</strong>'+(meta?'<small>'+safe(meta)+'</small>':'')+'</span><small class="archive-kinds">'+safe(kinds.join(" · "))+'</small></summary><div class="archive-entry-content"></div>';
+        d.addEventListener("toggle",()=>{
+          const body=d.querySelector(".archive-entry-content");
+          if(!d.open){body.replaceChildren();return;}
+          panel.querySelectorAll(".archive-entry[open]").forEach(other=>{if(other!==d){other.open=false;other.querySelector(".archive-entry-content").replaceChildren();}});
+          body.innerHTML=archiveBody(x);HREMedia.bind(body);
+        });
+        panel.append(d);
+      }
+    };
+    root.append(b);
+  }
+}
+function renderArchives(){Object.keys(ARCHIVES).forEach(renderArchive);}
+
 // H're Heritage 2.1: [[anh:1]] refers to the first image in the gallery.
 // Unplaced illustrations remain in the gallery; legacy entries are unchanged.
 function figureMarkup(g,i){

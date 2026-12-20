@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=2.5.1">
-<link rel="stylesheet" href="upgrade.css?v=2.5">
+<link rel="stylesheet" href="upgrade.css?v=2.6">
 </head>
 <body>
 <div class="topline"></div>
@@ -64,15 +64,21 @@ Chuyên mục “Chuyện xưa còn vang” là không gian lưu giữ, giới t
 <section class="section article-section" id="articles"><div class="section-heading"><div><h2>Bài viết và báo chí</h2><p class="section-desc">Bài viết của dự án và các bài báo, tư liệu trực tuyến được giới thiệu kèm đường dẫn về nguồn gốc.</p></div></div><div class="media-grid" id="articleGrid"></div><p class="empty-state" id="articleEmpty" hidden>Chưa có bài viết. Nội dung sẽ được bổ sung.</p></section>
 <section class="culture-band" id="culture"><figure class="culture-image"><img src="hre-living-heritage.webp" alt="Tranh minh họa phụ nữ H’rê dệt thổ cẩm bên nhà sàn và sinh hoạt cộng đồng" width="828" height="471" loading="lazy" decoding="async"><figcaption>Ảnh minh họa AI</figcaption></figure><div class="culture-copy"><p class="eyebrow">04 / LIVING HERITAGE</p><h2>Văn hóa trong nhịp sống</h2><p>Từ trang phục, hoa văn thổ cẩm, nhà sàn, nhạc cụ đến lễ hội và phong tục – mỗi tư liệu góp phần kể một câu chuyện về cộng đồng H'rê.</p><a class="under-link" href="#cultureTopics">Tìm hiểu các chủ đề ↗</a></div></section>
 <section class="section topics-section" id="cultureTopics"><div class="topic-grid" id="topicGrid"></div></section>
-<section class="artisan-section" id="artisans"><div class="section-heading"><div><p class="eyebrow">05 / KEEPERS OF MEMORY</p><h2>Người giữ hồn di sản</h2><p class="section-desc">Tôn vinh nghệ nhân, người cao tuổi và những người đang gìn giữ, trao truyền tiếng nói, câu chuyện và làn điệu dân gian.</p></div></div><div class="artisan-grid" id="artisanGrid"></div><p class="empty-state" id="artisanEmpty" hidden>Thông tin nghệ nhân đang được bổ sung.</p></section>
-<section class="learning-section" id="learning"><div class="learning-card"><div><p class="eyebrow">06 / LEARN & SHARE</p><h2>Em tìm hiểu văn hóa H'rê</h2><p>Một không gian dành cho học sinh đọc, nghe, đặt câu hỏi và cùng gia đình, thầy cô sưu tầm tư liệu văn hóa tại địa phương.</p></div><div class="learning-stamp">HỌC<br>ĐỂ HIỂU<br>VÀ GÌN GIỮ</div></div><div class="learning-links"><a href="#stories"><span>01</span><b>Đọc một câu chuyện</b><i>↗</i></a><a href="#songs"><span>02</span><b>Lắng nghe một làn điệu</b><i>↗</i></a><a href="#artisans"><span>03</span><b>Tìm hiểu một nghệ nhân</b><i>↗</i></a></div></section>
+<section class="artisan-section archive-section" id="artisans">
+  <div class="section-heading"><div><p class="eyebrow">05 / KEEPERS OF MEMORY</p><h2>Người giữ hồn di sản</h2><p class="section-desc">Tôn vinh nghệ nhân, người cao tuổi và những người đang gìn giữ, trao truyền văn hóa H’rê.</p></div></div>
+  <div class="archive-folders" id="artisanFolders" aria-label="Thư mục Người giữ hồn di sản"></div><div class="archive-panel" id="artisanPanel" hidden></div>
+</section>
+<section class="learning-section archive-section" id="learning">
+  <div class="section-heading"><div><p class="eyebrow">06 / LEARN &amp; SHARE</p><h2>Em tìm hiểu văn hóa H’rê</h2><p class="section-desc">Lưu giữ sản phẩm học tập, tư liệu sưu tầm và những câu chuyện văn hóa do học sinh thực hiện.</p></div></div>
+  <div class="archive-folders" id="studentFolders" aria-label="Thư mục sản phẩm học sinh"></div><div class="archive-panel" id="studentPanel" hidden></div>
+</section>
 <section class="quote-section" id="about"><p class="quote-mark">“</p><blockquote>Một di sản chỉ thực sự sống khi được lắng nghe, trân trọng và trao truyền.</blockquote><p class="quote-credit">THÔNG ĐIỆP CỦA KHO TÀNG VĂN HÓA H'RÊ</p></section>
 </main>
 <footer class="footer"><div class="footer-main"><div><a class="brand brand-light" href="#home"><span class="brand-mark">H'</span><span><strong>KHO TÀNG VĂN HÓA H'RÊ</strong><small>H'RÊ HERITAGE</small></span></a><p class="footer-desc">Không gian số giới thiệu, học tập và lan tỏa những giá trị văn hóa của dân tộc H'rê.</p></div><div><h3>Khám phá</h3><a href="#stories">Truyện cổ</a><a href="#songs">Dân ca</a><a href="#culture">Văn hóa</a></div><div><h3>Thông tin dự án</h3><p id="projectOwner"></p><p id="projectEmail"></p></div></div><div class="footer-bottom"><span>© <span id="year"></span> H'rê Heritage</span><span>Tôn trọng cộng đồng – Ghi rõ nguồn tư liệu – Xin phép trước khi công bố.</span></div></footer>
 <div class="modal" id="detailModal" aria-hidden="true"><div class="modal-backdrop" data-close="true"></div><article class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1"><button class="modal-close" id="modalClose" aria-label="Đóng">×</button><p class="eyebrow" id="modalCategory"></p><h2 id="modalTitle"></h2><p class="modal-meta" id="modalMeta"></p><div class="language-tabs"><button class="active" data-lang="vi">Tiếng Việt</button><button data-lang="hre">Tiếng H'rê</button></div><div class="modal-body" id="modalBody"></div><section id="gallerySection" hidden><h3>Tranh minh họa</h3><div id="galleryGrid" class="gallery-grid"></div></section><div class="modal-media" id="modalMedia"></div><p class="source-note" id="modalSource"></p><div class="qr-area"><div id="qrcode"></div><div><strong>Chia sẻ tư liệu này</strong><p id="qrStatus">Quét mã QR để mở trực tiếp nội dung trên website.</p><button class="small-button" id="printQr">In / lưu mã QR</button> <button class="small-button" id="copyLink">Sao chép liên kết</button></div></div></article></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
-<script src="data.js?v=2.4" defer></script>
+<script src="data.js?v=2.6" defer></script>
 <script src="media-tools.js?v=2.4" defer></script>
-<script src="app.js?v=2.5" defer></script>
+<script src="app.js?v=2.6" defer></script>
 </body>
 </html>
