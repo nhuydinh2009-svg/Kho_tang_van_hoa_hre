@@ -373,6 +373,22 @@ window.HRE_DATA = {
           "caption": "Cóc rơi trúng tảng đá và trở nên im lặng."
         }
       ]
+    },
+    {
+      "id": "DC003",
+      "type": "song",
+      "songType": "ka-choi",
+      "title": "NGHỆ THUẬT BIỂU DIỄN KA LÊU, KA",
+      "summary": "Ka lêu (Ta lêu) và Ka choi (Ca chôi) là hai làn điệu dân ca trụ cột, kết tinh trọn vẹn tâm hồn và bản sắc của đồng bào H’rê tại Quảng Ngãi. Nếu Ka lêu mang âm hưởng trầm lắng, tự sự – nơi người nghệ nhân kể lại sử thi, chuyện bản làng và răn dạy con cháu bên bếp lửa nhà sàn – thì Ka choi lại rộn ràng, trữ tình, là tiếng hát giao duyên và lời chúc phúc trong các dịp lễ hội cộng đồng. Cùng với tiếng đàn Brook mộc mạc, hai làn điệu này chính là \"linh hồn\" của âm nhạc dân gian H’rê được trao truyền qua nhiều thế hệ.",
+      "narrator": "",
+      "location": "",
+      "source": "",
+      "vi": "Trong đời sống tinh thần của đồng bào H’rê ở vùng cao Quảng Ngãi, dân ca không chỉ là tiếng hát giải khuây sau những giờ lên nương làm rẫy, mà còn là cuốn sử thi truyền miệng lưu giữ ký ức cội nguồn, đạo lý làm người và những cung bậc tình cảm sâu kín. Nổi bật và giàu sức sống nhất trong kho tàng ấy chính là hai làn điệu tiêu biểu: Ka lêu (Ta lêu) và Ka choi (Ca chôi).\n• Ka lêu (Ta lêu) – Mạch nguồn tự sự và ký ức đại ngàn: Đây là làn điệu mang tính kể chuyện, giãi bày tâm tình với âm điệu khoan thai, trầm lắng, thường vang lên bên bếp lửa nhà sàn vào ban đêm. Ka lêu được chia thành hai dòng rõ rệt: Ka lêu cổ tái hiện những truyền thuyết về thần linh (Giàng), các vị anh hùng bảo vệ buôn làng và triết lý ứng xử hài hòa giữa con người với rừng núi; trong khi Ka lêu mới phản ánh hơi thở đương đại, ca ngợi quê hương đổi mới, tình đoàn kết cộng đồng và tình yêu lao động.\n• Ka choi (Ca chôi) – Giai điệu trữ tình và nhịp cầu giao duyên: Khác với chất tự sự sâu lắng của Ka lêu, làn điệu Ka choi mang sắc thái tươi sáng, nhịp nhàng và giàu tính đối đáp. Đây là làn điệu không thể thiếu trong các dịp lễ hội cộng đồng, ngày vui mừng lúa mới hay những đêm trăng thanh nam nữ thanh niên gặp gỡ, gửi gắm ước vọng về cuộc sống ấm no, bình yên và tình yêu đôi lứa thủy chung.\nQua bao thế hệ, Ka lêu và Ka choi luôn hòa quyện cùng tiếng đàn Brook, tiếng sáo Ta lía, trở thành sợi dây gắn kết tâm hồn các thế hệ người H’rê và làm nên bản sắc văn hóa phi vật thể độc đáo của miền Tây Quảng Ngãi.",
+      "hre": "",
+      "image": "",
+      "audio": "",
+      "video": "https://www.youtube.com/watch?v=arJEQOI84ZQ&t=11s",
+      "gallery": []
     }
   ],
   "media": [
