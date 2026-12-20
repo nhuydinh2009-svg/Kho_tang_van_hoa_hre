@@ -299,6 +299,43 @@ window.HRE_DATA = {
       "audio": "",
       "video": "https://www.youtube.com/watch?v=5nMiLLliNvU&list=RD5nMiLLliNvU&start_radio=1",
       "gallery": []
+    },
+    {
+      "id": "TC008",
+      "type": "story",
+      "songType": "",
+      "title": "ĐẾM SAO TRÊN",
+      "summary": "Chuyện kể về hai người giàu có trong một làng H’rê, luôn tranh cãi xem ai nhiều của cải hơn. Một vị khách thông minh đã khiến họ phải thức suốt đêm đếm những vì sao trên trời để so sánh sự giàu có. Đến gần sáng, cả hai đều mệt mỏi và phải gánh chịu hậu quả từ thói khoe khoang của mình.\nQua câu chuyện dí dỏm, người H’rê gửi gắm bài học về đức tính khiêm tốn, phê phán sự khoe khoang, tự cao và ganh đua vô ích.",
+      "narrator": "",
+      "location": "",
+      "source": "Tri thức & Văn học nghệ thuật dân gian dân tộc H'rê tỉnh Quảng Ngãi của tác giả Nga Ri Vê, xuất bản năm 2013.",
+      "vi": "NỘI DUNG TRUYỆN (theo văn bản thầy cung cấp, chuẩn hóa dấu câu)\nỞ làng nọ có hai người rất giàu, họ hay cãi cọ nhau vì ai cũng nói mình giàu hơn. Một hôm có người khách từ nơi khác đến, nghe họ cãi nhau, người khách hỏi:\n\n– Của cải các anh nhiều chừng nào?\n\nNghe hỏi, hai người tranh nhau khoe mình giàu có. Người khách im lặng một lúc rồi nói:\n\n– Các anh rất giàu, nhưng tôi giàu hơn.\n\nNghe khách nói giàu hơn, hai người tức giận:\n\n– Vậy của cải anh nhiều chừng nào?\n\nKhách trả lời:\n\n– Lúa bắp của tôi nhiều như sao trên trời, trâu bò của tôi nhiều như sao trên trời.\n\nHai người tranh nhau hỏi:\n\n– Như sao trên trời là bao nhiêu?\n\nKhách nói:\n\n– Nhiều lắm, các anh đếm rồi sẽ biết.\n\nĐêm đó, hai tên nhà giàu ngồi đếm sao. Lúc đầu sao ít, càng về khuya sao càng nhiều, sao chi chít khắp trời nên đếm hoài không hết. Gần sáng, một người đếm nhiều quá líu cả lưỡi, thành ra nói ngọng. Người kia ngửa cổ đếm lâu quá, thành ra nghẹo cổ. Thì ra vì họ quá thích khoe khoang, nên bị nói ngọng và bị nghẹo cổ.\n\nÝ NGHĨA\nTruyện phê phán thói khoe khoang, tự cao và ganh đua vô ích, nhắc nhở con người sống khiêm tốn, biết trân trọng những gì mình có. Chi tiết kết truyện thuộc trí tưởng tượng dân gian, không phải lời giải thích y khoa về tật nói ngọng hay các vấn đề ở cổ.",
+      "hre": "",
+      "image": "demsao-04.png",
+      "audio": "",
+      "video": "",
+      "gallery": [
+        {
+          "src": "demsao-01.png",
+          "caption": "Hai người giàu tranh cãi, ai cũng cho rằng mình nhiều của cải hơn."
+        },
+        {
+          "src": "demsao-02.png",
+          "caption": "Vị khách đến làng và hỏi về của cải của hai người."
+        },
+        {
+          "src": "demsao-03.png",
+          "caption": "Vị khách nói lúa bắp, trâu bò của mình nhiều như sao trên trời."
+        },
+        {
+          "src": "demsao-04.png",
+          "caption": "Hai người ngồi đếm sao suốt đêm nhưng không sao đếm hết."
+        },
+        {
+          "src": "demsao-05.png",
+          "caption": "Gần sáng, cả hai kiệt sức vì cuộc ganh đua vô ích."
+        }
+      ]
     }
   ],
   "media": [
