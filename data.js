@@ -1,5 +1,5 @@
 window.HRE_DATA = {
-  "projectOwner": "Bổ sung đơn vị/nhóm thực hiện và thông tin liên hệ",
+  "projectOwner": "Nhóm tác giả thực hiện và thông tin liên hệ: Đinh Thị Ý Như và Đinh Thị Thanh Thúy. GVHD: Cô Đinh Thị Thêu và Thầy Đinh Ngọc Thái.",
   "stories": [
     {
       "id": "TC001",
