@@ -219,7 +219,7 @@ window.HRE_DATA = {
       "hre": "",
       "image": "",
       "audio": "",
-      "video": "",
+      "video": "https://sites.google.com/view/thuviensotruyencohre/video-truy%E1%BB%87n-c%E1%BB%95?authuser=0",
       "gallery": [
         {
           "src": "dantoc-01.png",
