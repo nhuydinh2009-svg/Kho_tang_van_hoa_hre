@@ -304,7 +304,7 @@ window.HRE_DATA = {
       "id": "TC008",
       "type": "story",
       "songType": "",
-      "title": "ĐẾM SAO TRÊN",
+      "title": "ĐẾM SAO TRÊN TRỜI",
       "summary": "Chuyện kể về hai người giàu có trong một làng H’rê, luôn tranh cãi xem ai nhiều của cải hơn. Một vị khách thông minh đã khiến họ phải thức suốt đêm đếm những vì sao trên trời để so sánh sự giàu có. Đến gần sáng, cả hai đều mệt mỏi và phải gánh chịu hậu quả từ thói khoe khoang của mình.\nQua câu chuyện dí dỏm, người H’rê gửi gắm bài học về đức tính khiêm tốn, phê phán sự khoe khoang, tự cao và ganh đua vô ích.",
       "narrator": "",
       "location": "",
