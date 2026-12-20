@@ -333,6 +333,14 @@ window.HRE_DATA = {
       "description": "Chuyện cổ \"Chó và Heo\" của đồng bào dân tộc Hrê, với phần kể chuyện ở cuối video từ bà Đinh Thị Vây. Từng lời kể mộc mạc ấy là cách văn hóa xưa vẫn đang sống và thở trong nhịp sống hôm nay.\nMình làm chuỗi video này để góp phần giữ gìn bản sắc dân tộc, mong rằng từ các bạn học sinh trường nội trú đến các bạn bên ngoài đều có thể biết đến, lắng nghe và hiểu thêm về kho tàng truyện cổ Hrê.",
       "url": "https://www.facebook.com/share/v/1KRVoMATiA/",
       "credit": "Cụ bà Đinh Thị Vây"
+    },
+    {
+      "id": "VD006",
+      "kind": "audio",
+      "title": "RU CON (VAĐHÔ CON)",
+      "description": "Vađhô con là làn điệu hát ru con, ru cháu thuộc dòng dân ca trữ tình sinh hoạt của người H'rê. Những câu hát mộc mạc, êm dịu vang lên bên nếp nhà sàn hay trên lưng mẹ nơi nương rẫy, gửi gắm tình yêu thương cùng ước mong con ngủ ngoan, chóng lớn và khỏe mạnh.",
+      "url": "kaleu-01",
+      "credit": "Đinh Văn Ý, huyện Minh Long cũ, nay là xã Minh Long, tỉnh Quảng Ngãi"
     }
   ],
   "topics": [
