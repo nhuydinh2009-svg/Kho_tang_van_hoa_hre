@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="upgrade.css?v=2.4">
+<link rel="stylesheet" href="upgrade.css?v=2.5">
 </head>
 <body>
 <div class="topline"></div>
@@ -33,8 +33,33 @@ Giữa núi rừng miền Tây Quảng Ngãi, những câu chuyện cổ của n
 Chuyên mục “Chuyện xưa còn vang” là không gian lưu giữ, giới thiệu và lan tỏa kho tàng truyện cổ dân gian H’rê thông qua văn bản, tranh minh họa, âm thanh và video. Mỗi câu chuyện là một nhịp cầu kết nối quá khứ với hiện tại, giúp thế hệ trẻ thêm hiểu, thêm yêu và nâng cao ý thức gìn giữ bản sắc văn hóa của dân tộc mình.
 </p></div><a class="under-link" href="#allContent">Khám phá tư liệu ↓</a></div>
 <div class="toolbar"><label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Tìm truyện, người kể, địa phương (có dấu hoặc không dấu)"></label><select id="categoryFilter" aria-label="Lọc truyện"><option value="all">Tất cả truyện</option><option value="story">Truyện cổ</option><option value="legend">Truyền thuyết</option></select></div><div class="content-grid" id="storyGrid" aria-live="polite"></div><p class="empty-state" id="emptyState" hidden></p></section>
-<section class="sound-section" id="songs"><div class="sound-copy"><p class="eyebrow">02 / SOUND & SONG</p><h2>Thanh âm đại ngàn</h2><p>Dân ca không chỉ để nghe. Đó còn là ký ức, tình cảm và cách cộng đồng kể câu chuyện của mình.</p><a class="btn btn-outline-light" href="#songArchive">Nghe và khám phá ↗</a></div><div class="sound-symbol" aria-hidden="true"><span>♫</span><i></i><b></b><small>H'RÊ</small></div></section>
-<section class="section" id="songArchive"><div class="section-heading"><div><h2>Dân ca Ka lêu – Ka choi</h2><p class="section-desc">Chọn làn điệu để khám phá các bản thu đã có nguồn tư liệu.</p></div></div><div class="toolbar"><label class="searchbox"><span>⌕</span><input id="songSearch" type="search" placeholder="Tìm dân ca, nghệ nhân..."></label><select id="songFilter" aria-label="Lọc dân ca"><option value="all">Tất cả làn điệu</option><option value="ka-leu">Ka lêu</option><option value="ka-choi">Ka choi</option><option value="other">Chưa phân loại / khác</option></select></div><div class="content-grid" id="songGrid" aria-live="polite"></div><p class="empty-state" id="songEmpty" hidden></p></section>
+<section class="sound-section song-hero" id="songs">
+  <div class="sound-copy">
+    <h2>Thanh âm<br>đại ngàn</h2>
+    <p>Khám phá những lời ca, ký ức và tiếng nói được trao truyền qua các thế hệ người H’rê.</p>
+    <a class="btn btn-outline-light" href="#songArchive">Nghe và khám phá ↗</a>
+  </div>
+  <span class="song-hero-credit">Ảnh minh họa AI</span>
+</section>
+<section class="section song-archive" id="songArchive">
+  <div class="section-heading"><div><h2>Dân ca Ka lêu – Ka choi</h2><p class="section-desc">Tìm hiểu làn điệu và lắng nghe những bản thu được lưu giữ trong kho tư liệu.</p></div></div>
+  <div class="song-collections" aria-label="Chọn làn điệu dân ca">
+    <button type="button" class="song-collection" data-song-filter="ka-leu" aria-pressed="false">
+      <img src="dan-ca-ka-leu.jpg" alt="" loading="lazy">
+      <span class="song-collection-shade"></span><span class="song-collection-text"><strong>Ka lêu</strong><span id="kaLeuCount"></span></span><span class="song-collection-arrow" aria-hidden="true">↗</span>
+    </button>
+    <button type="button" class="song-collection" data-song-filter="ka-choi" aria-pressed="false">
+      <img src="dan-ca-ka-choi.jpg" alt="" loading="lazy">
+      <span class="song-collection-shade"></span><span class="song-collection-text"><strong>Ka choi</strong><span id="kaChoiCount"></span></span><span class="song-collection-arrow" aria-hidden="true">↗</span>
+    </button>
+  </div>
+  <p class="song-art-credit">Ảnh bìa minh họa bằng AI, không phải ảnh tư liệu gốc về làn điệu.</p>
+  <div class="song-results" id="songResults">
+    <div class="toolbar"><label class="searchbox"><span>⌕</span><input id="songSearch" type="search" placeholder="Tìm dân ca, nghệ nhân..." aria-label="Tìm dân ca, nghệ nhân"></label><select id="songFilter" aria-label="Lọc dân ca"><option value="all">Tất cả làn điệu</option><option value="ka-leu">Ka lêu</option><option value="ka-choi">Ka choi</option><option value="other">Chưa phân loại / khác</option></select></div>
+    <div class="song-results-heading"><h3 id="songResultsTitle">Kho bản thu</h3><p id="songResultCount" role="status" aria-live="polite"></p></div>
+    <div class="content-grid song-grid" id="songGrid" aria-live="polite"></div><p class="empty-state" id="songEmpty" hidden></p>
+  </div>
+</section>
 <section class="section media-section" id="allContent"><div class="section-heading"><div><p class="eyebrow">03 / AUDIO & VIDEO</p><h2>Nghe lời kể – Xem điệu hát</h2><p class="section-desc">Tư liệu âm thanh, video và các liên kết giới thiệu văn hóa H’rê, có thông tin nguồn.</p></div></div><div class="media-grid" id="mediaGrid"></div><p class="empty-state" id="mediaEmpty" hidden>Chưa có tư liệu âm thanh hoặc video được đăng.</p></section>
 <section class="section article-section" id="articles"><div class="section-heading"><div><h2>Bài viết và báo chí</h2><p class="section-desc">Bài viết của dự án và các bài báo, tư liệu trực tuyến được giới thiệu kèm đường dẫn về nguồn gốc.</p></div></div><div class="media-grid" id="articleGrid"></div><p class="empty-state" id="articleEmpty" hidden>Chưa có bài viết. Nội dung sẽ được bổ sung.</p></section>
 <section class="culture-band" id="culture"><div class="culture-image" role="img" aria-label="Họa tiết trang trí lấy cảm hứng từ thổ cẩm"></div><div class="culture-copy"><p class="eyebrow">04 / LIVING HERITAGE</p><h2>Văn hóa trong nhịp sống</h2><p>Từ trang phục, hoa văn thổ cẩm, nhà sàn, nhạc cụ đến lễ hội và phong tục – mỗi tư liệu góp phần kể một câu chuyện về cộng đồng H'rê.</p><a class="under-link" href="#cultureTopics">Tìm hiểu các chủ đề ↗</a></div></section>
@@ -48,6 +73,6 @@ Chuyên mục “Chuyện xưa còn vang” là không gian lưu giữ, giới t
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
 <script src="data.js?v=2.4" defer></script>
 <script src="media-tools.js?v=2.4" defer></script>
-<script src="app.js?v=2.4" defer></script>
+<script src="app.js?v=2.5" defer></script>
 </body>
 </html>

@@ -31,7 +31,28 @@ let active=null,lang="vi",lastFocus=null,priorHash="",shareUrl="";
 function card(x){const img=urlValue(x.image)||gallery(x)[0]?.src||"";return '<article class="content-card" tabindex="0" role="button" data-id="'+safe(x.id)+'" aria-label="Mở '+safe(x.title)+'"><div class="card-art">'+(img?'<img loading="lazy" src="'+safe(img)+'" alt="">':'<span class="art-symbol">'+(x.type==="song"?"♫":x.type==="legend"?"◇":"❧")+'</span>')+'<span class="card-type">'+category(x)+'</span></div><div class="card-info"><h3>'+safe(x.title)+'</h3><p>'+safe(x.summary||"Mở để xem nội dung tư liệu.")+'</p><div class="card-foot"><span>'+safe(x.location||"Chưa bổ sung địa phương")+'</span><b>XEM TƯ LIỆU ↗</b></div></div></article>';}
 function renderGrid(grid,empty,list,message){$(grid).innerHTML=list.map(card).join("");$(empty).textContent=message;$(empty).hidden=!!list.length;$(grid).querySelectorAll(".content-card").forEach(c=>{const open=()=>openDetail(items.find(x=>String(x.id)===c.dataset.id));c.onclick=open;c.onkeydown=e=>{if(["Enter"," "].includes(e.key)){e.preventDefault();open();}};});}
 function renderStories(){const c=$("#categoryFilter").value,q=$("#searchInput").value;renderGrid("#storyGrid","#emptyState",items.filter(x=>x.type!=="song"&&(c==="all"||x.type===c)&&matches(x,q)),!window.HRE_DATA?"Không tải được dữ liệu. Kiểm tra tệp data.js.":"Chưa có truyện phù hợp.");}
-function renderSongs(){const c=$("#songFilter").value,q=$("#songSearch").value;renderGrid("#songGrid","#songEmpty",items.filter(x=>x.type==="song"&&(c==="all"||songType(x)===c)&&matches(x,q)),"Chưa có tư liệu dân ca phù hợp. Tư liệu mới sẽ được bổ sung sau khi xác minh.");}
+// 2.5: bìa cho từng làn điệu, ảnh mặc định và phát bản thu trực tiếp trên thẻ.
+const songCovers={"ka-leu":"dan-ca-ka-leu.jpg","ka-choi":"dan-ca-ka-choi.jpg","other":"dan-ca-bia.jpg"};
+function songArt(x){const personal=urlValue(x.image)||gallery(x)[0]?.src||"";return {src:personal||songCovers[songType(x)],fallback:songCovers[songType(x)],isDefault:!personal};}
+function songCard(x){
+  const art=songArt(x), audio=HREMedia.storyMedia(x).find(a=>a.kind==="audio"), meta=[x.narrator&&"Nghệ nhân / người trình bày: "+x.narrator,x.location&&"Địa phương: "+x.location].filter(Boolean);
+  return '<article class="content-card song-card"><div class="card-art song-card-art"><img class="song-card-img" loading="lazy" src="'+safe(art.src)+'" data-fallback="'+safe(art.fallback)+'" alt=""><span class="card-type">'+safe(category(x))+'</span><span class="song-cover-label"'+(art.isDefault?"":" hidden")+'>Ảnh minh họa AI</span></div><div class="card-info"><h3>'+safe(x.title||"Dân ca H’rê")+'</h3>'+(meta.length?'<p class="song-meta">'+meta.map(m=>safe(m)).join("<br>")+'</p>':"")+'<p class="song-summary">'+safe(x.summary||"Mở để xem thông tin tư liệu.")+'</p>'+(audio?'<div class="song-inline-player">'+player(audio.url,"audio",audio.title||x.title,audio.mode)+'</div>':'<p class="song-not-available">Chưa có bản thu âm trực tiếp.</p>')+'<button type="button" class="song-open" data-id="'+safe(x.id)+'">Xem toàn bộ tư liệu <span aria-hidden="true">↗</span></button></div></article>';
+}
+function renderSongs(){
+  const c=$("#songFilter").value,q=$("#songSearch").value,songs=items.filter(x=>x.type==="song");
+  const list=songs.filter(x=>(c==="all"||songType(x)===c)&&matches(x,q));
+  $("#kaLeuCount").textContent=songs.filter(x=>songType(x)==="ka-leu").length+" tư liệu";
+  $("#kaChoiCount").textContent=songs.filter(x=>songType(x)==="ka-choi").length+" tư liệu";
+  $("#songResultsTitle").textContent=c==="all"?"Kho bản thu":c==="ka-leu"?"Tư liệu Ka lêu":c==="ka-choi"?"Tư liệu Ka choi":"Dân ca khác / chưa phân loại";
+  $("#songResultCount").textContent=list.length+" tư liệu";
+  document.querySelectorAll("[data-song-filter]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.songFilter===c)));
+  $("#songGrid").innerHTML=list.map(songCard).join("");
+  $("#songEmpty").hidden=!!list.length;
+  $("#songEmpty").textContent=q.trim()?"Không tìm thấy tư liệu phù hợp.": "Chưa có tư liệu trong mục này. Kho tư liệu sẽ được bổ sung.";
+  $("#songGrid").querySelectorAll(".song-open").forEach(b=>b.onclick=()=>openDetail(items.find(x=>String(x.id)===b.dataset.id)));
+  $("#songGrid").querySelectorAll(".song-card-img").forEach(img=>{img.onerror=()=>{const fallback=img.dataset.fallback;if(!img.src.endsWith("/"+fallback)){img.src=fallback;const label=img.parentElement.querySelector(".song-cover-label");if(label)label.hidden=false;}else img.hidden=true;};});
+  HREMedia.bind($("#songGrid"));
+}
 function renderOther(){
   const all=Array.isArray(data.media)?data.media:[];
   const media=all.filter(m=>!["article","article-local"].includes(m.kind)&&String(m.url??"").trim());
@@ -136,7 +157,7 @@ function renderBody(){
 }
 function makeShare(id){const u=new URL(location.protocol==="file:"?base:location.href);u.search="";u.hash="item="+encodeURIComponent(id);return u.href;}
 function openDetail(x,fromHash=false){
-  if(!x)return;stopSpeech();const already=$("#detailModal").classList.contains("open");
+  if(!x)return;document.querySelectorAll("#songGrid audio,#songGrid video").forEach(el=>{if(!el.paused)el.pause();});stopSpeech();const already=$("#detailModal").classList.contains("open");
   if(!already){lastFocus=document.activeElement;priorHash=fromHash?(x.type==="song"?"#songArchive":"#stories"):location.hash;}
   active=x;lang="vi";
   $("#modalCategory").textContent=category(x);$("#modalTitle").textContent=x.title||"Tư liệu";
@@ -154,6 +175,7 @@ function openDetail(x,fromHash=false){
 function closeModal(update=true){if(!active)return;stopSpeech();$("#modalMedia").innerHTML="";$("#detailModal").classList.remove("open");$("#detailModal").setAttribute("aria-hidden","true");document.body.style.overflow="";active=null;if(update)history.replaceState(null,"",location.pathname+location.search+(priorHash||""));if(lastFocus?.focus)lastFocus.focus();}
 function hashOpen(){const h=location.hash;if(h.startsWith("#item=")){try{const id=decodeURIComponent(h.slice(6));const x=items.find(x=>String(x.id)===id);if(x)openDetail(x,true);}catch{}}else if(active)closeModal(false);}
 $("#searchInput").oninput=renderStories;$("#categoryFilter").onchange=renderStories;$("#songSearch").oninput=renderSongs;$("#songFilter").onchange=renderSongs;
+document.querySelectorAll("[data-song-filter]").forEach(b=>b.onclick=()=>{$("#songFilter").value=b.dataset.songFilter;renderSongs();$("#songResults").scrollIntoView({behavior:"smooth",block:"start"});});
 $("#menuToggle").onclick=()=>{const b=$("#mainNav").classList.toggle("open");$("#menuToggle").setAttribute("aria-expanded",String(b));};$("#mainNav").querySelectorAll("a").forEach(a=>a.onclick=()=>{$("#mainNav").classList.remove("open");$("#menuToggle").setAttribute("aria-expanded","false");});
 $("#modalClose").onclick=()=>closeModal();$("#detailModal").onclick=e=>{if(e.target.dataset.close)closeModal();};
 document.querySelectorAll(".language-tabs button").forEach(b=>b.onclick=()=>{stopSpeech();lang=b.dataset.lang;document.querySelectorAll(".language-tabs button").forEach(x=>{x.classList.toggle("active",x===b);x.setAttribute("aria-pressed",String(x===b));});renderBody();});
