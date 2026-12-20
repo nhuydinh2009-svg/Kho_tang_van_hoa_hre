@@ -283,6 +283,22 @@ window.HRE_DATA = {
           "caption": "Cha con Vu-Bum trở lại bầu trời đầy trăng sao"
         }
       ]
+    },
+    {
+      "id": "DC002",
+      "type": "song",
+      "songType": "ka-leu",
+      "title": "RU CON",
+      "summary": "Trong kho tàng dân ca truyền thống của đồng bào H'rê tại Quảng Ngãi, những làn điệu hát ru (Vađhô con) luôn mang một sức sống bền bỉ, mộc mạc mà sâu lắng. Qua giọng hát truyền cảm của hai nghệ nhân Đinh Thị Nghi và Đinh Thị Lăng đến từ huyện Sơn Hà, bài dân ca Ru con không chỉ tái hiện không gian ấm áp bên bếp lửa nhà sàn, mà còn gửi gắm tình yêu thương của người mẹ, lời răn dạy về cội nguồn và ước vọng bình yên cho thế hệ mai sau. Tiết mục được ghi hình trong khuôn khổ Chương trình giao lưu văn hóa, văn nghệ chào mừng 65 năm Ngày Khởi nghĩa Trà Bồng và miền Tây Quảng Ngãi.",
+      "narrator": "Đinh Thị Nghi và Đinh Thị Lăng",
+      "location": "huyện Sơn Hà, tỉnh Quảng Ngãi.",
+      "source": "https://www.youtube.com/watch?v=5nMiLLliNvU&list=RD5nMiLLliNvU&start_radio=1",
+      "vi": "",
+      "hre": "",
+      "image": "",
+      "audio": "",
+      "video": "https://www.youtube.com/watch?v=5nMiLLliNvU&list=RD5nMiLLliNvU&start_radio=1",
+      "gallery": []
     }
   ],
   "media": [
