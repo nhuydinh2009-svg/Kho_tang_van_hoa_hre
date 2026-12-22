@@ -452,9 +452,9 @@ window.HRE_DATA = {
     {
       "id": "VD007",
       "kind": "audio",
-      "title": "HEI PLING TỐ EANG - ĐINH VĂN Ý",
+      "title": "HEI PLING TỐ EANG - Đinh Văn Ý (Minh Long)",
       "description": "Đây là bài Ka lêu kể về người anh hùng tên Nih.",
-      "url": "Kaleu-02-hei-plinh-to-eang.mp4",
+      "url": "kaleu-02-hei-plinh-to-eang.mp3",
       "mode": "auto",
       "origin": "reference",
       "credit": "Đinh Văn Ý - xã Minh Long, tỉnh Quảng Ngãi"
