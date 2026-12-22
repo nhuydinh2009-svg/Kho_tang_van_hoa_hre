@@ -448,6 +448,16 @@ window.HRE_DATA = {
       "description": "Vađhô con là làn điệu hát ru con, ru cháu thuộc dòng dân ca trữ tình sinh hoạt của người H'rê. Những câu hát mộc mạc, êm dịu vang lên bên nếp nhà sàn hay trên lưng mẹ nơi nương rẫy, gửi gắm tình yêu thương cùng ước mong con ngủ ngoan, chóng lớn và khỏe mạnh.",
       "url": "Kaleu-01.mp3",
       "credit": "Đinh Văn Ý, huyện Minh Long cũ, nay là xã Minh Long, tỉnh Quảng Ngãi"
+    },
+    {
+      "id": "VD007",
+      "kind": "audio",
+      "title": "Nih",
+      "description": "Đây là bài Ka lêu kể về người anh hùng tên Nih.",
+      "url": "Kaleu-02-Nnih-Y.mp4",
+      "mode": "auto",
+      "origin": "reference",
+      "credit": "Đinh Văn Ý - xã Minh Long, tỉnh Quảng Ngãi"
     }
   ],
   "topics": [
