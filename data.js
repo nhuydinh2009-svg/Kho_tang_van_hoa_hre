@@ -471,6 +471,16 @@ window.HRE_DATA = {
       "date": "",
       "body": "",
       "credit": ""
+    },
+    {
+      "id": "VD008",
+      "kind": "youtube",
+      "title": "Văn hóa Dân tộc Hrê - Đặc trưng Văn hoá người H'rê",
+      "description": "Người Hrê sinh tụ rất lâu đời ở vùng Trường Sơn - Tây Nguyên. Một số học giả cho rằng, nguồn gốc tộc người Hrê có thể liên quan đến nạn hồng thủy và quá trình di cư. Theo số liệu điều tra 53 dân tộc thiểu số 1/4/ 2019, tổng dân số người Hrê: 149.460 người; dân số nam: 74.017 người; dân số nữ: 75.443 người; quy mô hộ: 3.6 người/hộ; tỷ lệ dân số sống ở khu vực nông thôn: 92.5%.\nDân tộc Hrê có tên tự gọi là Hrê, tên gọi khác như: Chăm Rê, Chom, Thượng Ba Tơ, Mọi Luỹ, Mọi Sơn Phòng, Mọi Ðá Vách, Chăm Quảng Ngãi, Mọi Chòm, Rê, Màn Thạch Bích.\nNgười Hrê sống chủ yếu ở miền tây tỉnh Quảng Ngãi (các huyện Sơn Hà, Ba Tơ, Minh Long) và tỉnh Bình Ðịnh (huyện An Lão), một số ít ở tỉnh Kon Tum (huyện Kon Plông).\nNgười Hrê dùng ngôn ngữ thuộc nhóm Môn-Khơ Me (Ngữ hệ Nam Á). Từ thời kỳ trước năm 1975, người Hrê đã có chữ viết dùng hệ thống kí tự La-tinh. Chữ viết này từng được sử dụng rộng rãi nhưng nay đã bị mai một.",
+      "url": "https://www.youtube.com/watch?v=do0mFq1FphQ",
+      "mode": "auto",
+      "origin": "reference",
+      "credit": "Nguồn: Youtube Văn hóa dân tộc."
     }
   ],
   "topics": [
