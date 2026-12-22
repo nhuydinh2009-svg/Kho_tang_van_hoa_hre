@@ -458,6 +458,19 @@ window.HRE_DATA = {
       "mode": "auto",
       "origin": "reference",
       "credit": "Đinh Văn Ý - xã Minh Long, tỉnh Quảng Ngãi"
+    },
+    {
+      "id": "tu-lieu-01",
+      "kind": "article",
+      "title": "Dân tộc Hrê",
+      "description": "",
+      "url": "https://sdttg.quangngai.gov.vn/cac-dan-toc/dan-toc-hre",
+      "image": "",
+      "sourceName": "Trang Thông tin điện tử Sở Dân tộc và Tôn giáo Tỉnh Quảng",
+      "author": "",
+      "date": "",
+      "body": "",
+      "credit": ""
     }
   ],
   "topics": [
