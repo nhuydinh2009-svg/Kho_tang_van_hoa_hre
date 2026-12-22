@@ -124,7 +124,7 @@ window.HRE_DATA = {
       "vi": "",
       "hre": "",
       "image": "",
-      "audio": "kaleu-01.mp3",
+      "audio": "Kaleu-01.mp3",
       "video": "",
       "gallery": []
     },
@@ -378,7 +378,7 @@ window.HRE_DATA = {
       "id": "DC003",
       "type": "song",
       "songType": "ka-choi",
-      "title": "NGHỆ THUẬT BIỂU DIỄN KA LÊU, KA",
+      "title": "NGHỆ THUẬT BIỂU DIỄN KA LÊU, KA CHOI",
       "summary": "Ka lêu (Ta lêu) và Ka choi (Ca chôi) là hai làn điệu dân ca trụ cột, kết tinh trọn vẹn tâm hồn và bản sắc của đồng bào H’rê tại Quảng Ngãi. Nếu Ka lêu mang âm hưởng trầm lắng, tự sự – nơi người nghệ nhân kể lại sử thi, chuyện bản làng và răn dạy con cháu bên bếp lửa nhà sàn – thì Ka choi lại rộn ràng, trữ tình, là tiếng hát giao duyên và lời chúc phúc trong các dịp lễ hội cộng đồng. Cùng với tiếng đàn Brook mộc mạc, hai làn điệu này chính là \"linh hồn\" của âm nhạc dân gian H’rê được trao truyền qua nhiều thế hệ.",
       "narrator": "",
       "location": "",
@@ -388,7 +388,8 @@ window.HRE_DATA = {
       "image": "",
       "audio": "",
       "video": "https://www.youtube.com/watch?v=arJEQOI84ZQ&t=11s",
-      "gallery": []
+      "gallery": [],
+      "attachments": []
     }
   ],
   "media": [
@@ -445,7 +446,7 @@ window.HRE_DATA = {
       "kind": "audio",
       "title": "RU CON (VAĐHÔ CON)",
       "description": "Vađhô con là làn điệu hát ru con, ru cháu thuộc dòng dân ca trữ tình sinh hoạt của người H'rê. Những câu hát mộc mạc, êm dịu vang lên bên nếp nhà sàn hay trên lưng mẹ nơi nương rẫy, gửi gắm tình yêu thương cùng ước mong con ngủ ngoan, chóng lớn và khỏe mạnh.",
-      "url": "kaleu-01",
+      "url": "Kaleu-01.mp3",
       "credit": "Đinh Văn Ý, huyện Minh Long cũ, nay là xã Minh Long, tỉnh Quảng Ngãi"
     }
   ],
@@ -511,5 +512,7 @@ window.HRE_DATA = {
       "note": "là nhà thơ, nhà giáo và nhà nghiên cứu văn hóa dân gian tiêu biểu của đồng bào Hrê. Trưởng thành từ thế hệ học sinh miền Nam ra Bắc, sau năm 1975, bà là người đầu tiên đặt nền móng xây dựng chương trình phát thanh tiếng Hrê tại Quảng Ngãi. Với hơn nửa thế kỷ gắn bó cùng buôn làng, bà đã xuất bản nhiều tập thơ, truyện ký và các công trình biên khảo giá trị như Đóa hoa rừng, Truyện cổ H'rê, Văn hóa dân gian dân tộc Hrê Quảng Ngãi...,\nĐược ví như \"người giữ lửa\" của đại ngàn Trường Sơn – Quảng Ngãi, nhà thơ Nga Ri Vê dành trọn tâm huyết cho việc điền dã, ghi chép và phục dựng những giá trị văn hóa nguyên bản của người Hrê. Những trang viết của bà không chỉ mang hơi thở mộc mạc, giàu chất thơ của núi rừng mà còn là nguồn tư liệu quý giá, giúp thế hệ trẻ hôm nay hiểu và tự hào hơn về cội nguồn dân tộc mình."
     }
   ],
-  "projectEmail": "nhuydinh2009@gmail.com"
+  "projectEmail": "nhuydinh2009@gmail.com",
+  "artisanPosts": [],
+  "studentPosts": []
 };
