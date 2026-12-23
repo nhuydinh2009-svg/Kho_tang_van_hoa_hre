@@ -546,6 +546,32 @@ window.HRE_DATA = {
     }
   ],
   "projectEmail": "nhuydinh2009@gmail.com",
-  "artisanPosts": [],
+  "artisanPosts": [
+    {
+      "id": "TL003",
+      "folder": "Hình ảnh tư liệu",
+      "title": "Nghệ nhân Phạm Văn Sự tích cực bảo tồn văn hóa H’rê",
+      "author": "",
+      "location": "Xã Ba Vinh, tỉnh Quảng Ngãi)",
+      "date": "",
+      "summary": "Nghệ nhân Phạm Văn Sự nay đã 85 vẫn đang miệt mài lưu giữ lại những giá trị văn hóa truyền thống của dân tộc H’rê.",
+      "body": "",
+      "gallery": [],
+      "audio": "https://dantocphattrien.vietnamnet.vn/nghe-nhan-pham-van-su-tich-cuc-bao-ton-van-hoa-h-re-26982.html",
+      "video": "",
+      "url": "",
+      "source": "",
+      "attachments": [
+        {
+          "kind": "video",
+          "title": "",
+          "url": "https://dantocphattrien.vietnamnet.vn/nghe-nhan-pham-van-su-tich-cuc-bao-ton-van-hoa-h-re-26982.html",
+          "mode": "auto",
+          "origin": "",
+          "source": "https://dantocphattrien.vietnamnet.vn/"
+        }
+      ]
+    }
+  ],
   "studentPosts": []
 };
