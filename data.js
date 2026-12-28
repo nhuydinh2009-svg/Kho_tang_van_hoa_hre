@@ -585,6 +585,24 @@ window.HRE_DATA = {
           "source": "https://dantocphattrien.vietnamnet.vn/"
         }
       ]
+    },
+    {
+      "id": "tu-lieu-03",
+      "folder": "Hồ sơ nghệ nhân",
+      "title": "Ông Đinh B'Rum – giữ hồn văn hóa Hre",
+      "author": "",
+      "location": "Làng Mùng, xã Sơn Hà, tỉnh Quảng Ngãi",
+      "date": "26/12/2026",
+      "summary": "Nghệ nhân Đinh B’Rum, người dân tộc H’rê ở thôn Làng Mùng, vùng Sơn Hà, tỉnh Quảng Ngãi, là một trong những người tâm huyết với việc bảo tồn và phát huy bản sắc văn hóa dân tộc.",
+      "body": "Nghệ nhân Đinh B’Rum – Người giữ hồn văn hóa H’rê\n\nNghệ nhân Đinh B’Rum, người dân tộc H’rê ở thôn Làng Mùng, vùng Sơn Hà, tỉnh Quảng Ngãi, là một trong những người tâm huyết với việc bảo tồn và phát huy bản sắc văn hóa dân tộc.\n\nMang trong mình tình yêu âm nhạc truyền thống từ thuở nhỏ, ông đã dành nhiều thập kỷ để gìn giữ, chế tác và biểu diễn các loại nhạc cụ đặc trưng của người H’rê như Ca Râu, Pơ Roác, Ra Ngói, Ta Lía, Tá Vố và chiêng Ka La.\n\nKhông chỉ am hiểu dân ca, dân nhạc, ông còn tích cực truyền dạy cho thế hệ trẻ, góp phần duy trì hoạt động văn nghệ dân gian trong cộng đồng.\n\nBằng niềm đam mê, sự tận tụy và tình yêu sâu sắc dành cho văn hóa dân tộc, nghệ nhân Đinh B’Rum đã trở thành nhịp cầu nối giữa quá khứ, hiện tại và tương lai, để những thanh âm của núi rừng H’rê mãi ngân vang cùng năm tháng.",
+      "gallery": [],
+      "audio": "",
+      "video": "https://www.facebook.com/reel/1352741426324524",
+      "url": "",
+      "source": "",
+      "portrait": "nghe-nhan-Dinh-B'rum.jpg",
+      "articleLinks": [],
+      "attachments": []
     }
   ],
   "studentPosts": [
