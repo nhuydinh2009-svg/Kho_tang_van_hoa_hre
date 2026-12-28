@@ -478,6 +478,23 @@ window.HRE_DATA = {
         }
       ],
       "attachments": []
+    },
+    {
+      "id": "KL03",
+      "type": "song",
+      "songType": "ka-leu",
+      "title": "KA LÊU CỦA NGƯỜI H'RÊ",
+      "summary": "",
+      "narrator": "Đinh Nhật Tân",
+      "location": "xã Sơn Hạ, tỉnh Quảng Ngãi",
+      "source": "Tự hào Tây Nguyên",
+      "vi": "Đinh Nhật Tân – Người lan tỏa niềm tự hào văn hóa H’rê\n\nSinh năm 1981 tại thôn Trường Khay, xã Sơn Hạ, tỉnh Quảng Ngãi, họa sĩ Đinh Nhật Tân là người con dân tộc H’rê luôn mang trong mình tình yêu sâu sắc đối với văn hóa cội nguồn.\n\nTốt nghiệp Trường Đại học Mỹ thuật TP. Hồ Chí Minh, anh lựa chọn con đường kết hợp sáng tạo nghệ thuật với bảo tồn bản sắc văn hóa dân tộc. Không chỉ đưa hơi thở núi rừng vào những tác phẩm điêu khắc gỗ, anh còn dành nhiều tâm huyết đến các bản làng để sưu tầm, ghi hình và lưu giữ những làn điệu dân ca, nhạc cụ cùng các giá trị văn hóa truyền thống.\n\nThông qua kênh “Tự hào Tây Nguyên”, anh góp phần đưa di sản văn hóa của đồng bào H’rê và các dân tộc miền Trung – Tây Nguyên đến gần hơn với công chúng.\n\nNhững việc làm bền bỉ của họa sĩ Đinh Nhật Tân không chỉ góp phần gìn giữ ký ức cộng đồng mà còn khơi dậy niềm tự hào dân tộc, truyền cảm hứng cho thế hệ trẻ tiếp nối và phát huy những giá trị tốt đẹp của cha ông.",
+      "hre": "",
+      "image": "",
+      "audio": "",
+      "video": "https://www.youtube.com/watch?v=qgDwPEYMzKo",
+      "gallery": [],
+      "attachments": []
     }
   ],
   "media": [
