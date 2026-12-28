@@ -583,14 +583,30 @@ window.HRE_DATA = {
       "date": "18/12/2026",
       "summary": "Để lưu truyền lại các làn điệu ka lêu của dân tộc H'rê, các bạn hãy cùng học hát với chúng mình nhé!",
       "body": "LỜI BÀI HÁT CALEU HRE\nLêu lêu lêu lêu ôi vi ỏ\nThê ranh hoc chu ó vi ỏ\nThê tịa vao thày ó ỏ\nThê hoc mà thiq\n\nHocq đoiq proq cá ôi yên\nHọc tía Bac Ho ôi yên\nĐảng khoi pa tô\nVen proq tịa ó và\n\nPlay venhq hi cô đôi mơi\nRim nhem rim play lem vui\nRim noi rim ngay phat trien\nLêu lêu lêu lêu lêu\n\nPi ọ a tân ôi va\nPi ọ don canh ôi va\nDon canh xay dựng đat nươc\nTia tron Bac Ho\n\nLêu lêu lêu lêu lêu lêu\n……\nDịch\nLêu lêu lêu lêu ơ em\nHãy gắng học hành ơ em\nNghe theo lời dạy ơ em\nPhấn đấu rèn luyện.\n\n\nHọc hành chăm ngoan ơ éo\nVâng theo Bác Hồ ơ em\nChủ Trương của Đảng\nRọi sáng muôn nhà\n\nQuê hương hôm nay đổi thay\nKhắp xóm khắp buôn vui mừng\nChiêng túc ta lêu vang lừng\nLêu lêu lêu lêu\n\nNào mình cùng cố gắng lên\nTiếp bước cha ông lêu lêu\nXây nước non nhà lêu lêu\nXóm thôn đẹp giàu.",
+      "gallery": [],
+      "audio": "tu-lieu-01-co-gang-hoc-hanh.m4a",
+      "video": "",
+      "url": "",
+      "source": "",
+      "attachments": []
+    },
+    {
+      "id": "tu-lieu-02",
+      "folder": "Phỏng vấn & sưu tầm",
+      "title": "Hành trình đi tìm làn điệu Dân ca H'rê",
+      "author": "Đinh Thị Ý Như & Đinh Thị THanh Thúy cùng các bạn",
+      "location": "Xã Minh Long, tỉnh Quảng Ngãi",
+      "date": "15/12/",
+      "summary": "Có những câu chuyện, nếu hôm nay không ai hỏi, mai này sẽ chẳng còn ai kể.\nCó những câu hát, nếu hôm nay không ai nghe, mai này sẽ chẳng còn ai nhớ.\nVậy nên chúng mình lên đường. 🌾",
+      "body": "Có những câu chuyện, nếu hôm nay không ai hỏi, mai này sẽ chẳng còn ai kể.\nCó những câu hát, nếu hôm nay không ai nghe, mai này sẽ chẳng còn ai nhớ.\nVậy nên chúng mình lên đường. 🌾\nQua những nương xanh, qua những rặng chuối ven đường, dưới bầu trời đầy mây, điểm đến là một mái nhà nhỏ. Ở đó, trà đã rót, trái cây đã bày, và ký ức bắt đầu lên tiếng.\nRồi giữa những lời kể, tiếng Ca lêu cất lên. 🎶\nMộc mạc, chân tình, như gói cả núi rừng, quê hương và một đời thương nhớ vào từng câu hát.\nNgười kể bằng cả một đời đã đi qua.\nNgười hát bằng cả tấm lòng với quê hương.\nNgười nghe bằng tất cả sự trân trọng của tuổi trẻ.\nRồi tiếng vỗ tay vang lên, và hai thế hệ bỗng thật gần nhau. 👏\n🎬 HÀNH TRÌNH ĐI TÌM TƯ LIỆU\nKhông chỉ đi tìm những điều đã cũ, mà để câu chuyện còn được kể, câu Ca lêu còn được hát, và những điều đáng nhớ không bao giờ cũ. ❤️\n👉 Mời bạn dành hơn 3 phút cùng chúng mình nghe chuyện, nghe dân ca.\n💬 Còn bạn, câu chuyện hay câu hát nào của ông bà khiến bạn nhớ mãi? Kể cho chúng mình nghe với!\n Nhóm Tuyên truyền xin chân thành cảm ơn ông bà, cô chú đã kể, đã hát và cung cấp tư liệu cho chúng mình.",
       "gallery": [
         {
-          "src": "tu-lieu-01.jpg",
+          "src": "di-tim-tu-lieu-02.jpg",
           "caption": ""
         }
       ],
-      "audio": "recording_10.m4a",
-      "video": "",
+      "audio": "",
+      "video": "https://www.facebook.com/reel/1684510686547947",
       "url": "",
       "source": "",
       "attachments": []
