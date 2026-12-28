@@ -543,7 +543,14 @@ window.HRE_DATA = {
       "name": "Nghệ nhân ưu tú - Đinh Công Bôn",
       "role": "Người thực hành dân ca",
       "place": "xã Sơn Hà, tỉnh Quảng Ngãi",
-      "note": "Ghi rõ đóng góp, tư liệu và sự đồng ý khi đăng hình/ghi âm."
+      "note": "",
+      "portrait": "https://image.sggp.org.vn/w680/Uploaded/2026/bpqbzivo/2025_05_15/suu-tam-2623-1512.jpg.webp",
+      "articleLinks": [
+        {
+          "title": "Người nghệ nhân cất công sưu tầm nhạc cụ H’rê",
+          "url": "https://www.sggp.org.vn/nguoi-nghe-nhan-cat-cong-suu-tam-nhac-cu-hre-post795272.html"
+        }
+      ]
     },
     {
       "name": "Nga Ri Vê - Nhà nghiên cứu văn hóa dân gian tiêu biểu của đồng bào H'rê",
