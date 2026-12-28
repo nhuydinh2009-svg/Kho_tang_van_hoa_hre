@@ -390,6 +390,44 @@ window.HRE_DATA = {
       "video": "https://www.youtube.com/watch?v=arJEQOI84ZQ&t=11s",
       "gallery": [],
       "attachments": []
+    },
+    {
+      "id": "TC10",
+      "type": "story",
+      "songType": "",
+      "title": "VẾCH VÀ QUẠ",
+      "summary": "Ngày xưa, chim vếch và quạ đều có bộ lông trắng muốt và sống hòa thuận dưới một mái nhà. Một lần được nhờ trông nom đàn con của vếch, quạ nghịch ngợm lấy nhọ nồi bôi lên mình những chú chim non. Vếch mẹ hết sức tức giận nhưng đành nén lòng.\n\nĐến khi quạ có con, vếch tìm cách trả thù bằng việc nhuộm đen cả đàn quạ con. Mâu thuẫn giữa hai loài chim ngày càng gay gắt, khiến chúng không còn chung sống với nhau. Từ đó, theo cách lý giải của truyện cổ, quạ có bộ lông đen bóng và kiếm ăn ban ngày, còn vếch mang bộ lông lấm chấm hoa mơ, thường kiếm ăn khi trời tối.\n2. Ý nghĩa và bài học\nTruyện thể hiện trí tưởng tượng phong phú của người H’rê trong việc lý giải đặc điểm và tập tính của các loài chim, đồng thời phản ánh những bài học sâu sắc về cách ứng xử trong cuộc sống cộng đồng.\n- Biết tôn trọng và có trách nhiệm với những người tin tưởng mình.\n- Không đùa nghịch ác ý, làm tổn thương người khác.\n- Biết tha thứ, bao dung và giải quyết mâu thuẫn bằng sự hòa giải.\n- Không lấy oán trả oán, bởi sự trả thù chỉ khiến mâu thuẫn ngày càng nghiêm trọng.\n- Trân trọng tình bạn và giữ gìn sự đoàn kết trong cộng đồng.\nThông điệp: Lòng bao dung có thể hóa giải mâu thuẫn, còn sự trả thù có thể phá vỡ cả những tình cảm tốt đẹp nhất.",
+      "narrator": "Theo lời kể của BŎK DƯA",
+      "location": "xã Sơn Kỳ, huyện Sơn Hà, tỉnh Nghĩa Bình. Nay là xã Sơn Kỳ, tỉnh Quảng Ngãi.",
+      "source": "Truyện cổ Hrê do Đinh Xăng Hiền sưu tầm và biên soạn. NXB Văn hóa, năm 1985.",
+      "vi": "Ngày xửa ngày xưa, chim vếch và quạ đều có bộ lông trắng muốt và cùng ở chung một nhà.\n\n[[anh:1]]\n\nMột hôm, vếch nhờ quạ trông coi giùm đàn con chưa mọc lông của mình để đi kiếm củi. Quạ nhận lời miễn cưỡng. Vếch mẹ vừa ra khỏi nhà, quạ ta liền lấy nhọ nồi bôi vào mình vếch con để xem chơi. Càng bôi nhiều nhọ nồi vào mình vếch con, quạ ta càng thấy thích thú.\n\n[[anh:2]]\n\nCõng củi về, vếch mẹ vội vã trèo lên nhà với con ngay. Nhìn mặt mũi mình mẩy của con mình, thì chao ôi, vếch tức đến cổ họng. Chẳng biết nói gì hơn với người ở cùng nhà, vếch nén giận, lặng lẽ bế con ra suối tắm. Nhưng không tài nào rửa sạch hết được những nhọ nồi, chấm đen trắng, nâu vàng, như con gà hoa mơ đã bám chặt vào mình con vếch con... Tuy vậy vếch và quạ vẫn sống hòa thuận với nhau như chẳng có chuyện gì xảy ra cả.\n\n[[anh:3]]\n\nCho đến lúc quạ đẻ được đàn con lít nhít, một hôm đi xa quạ lại nhờ vếch trông coi giùm. Tất nhiên vếch vui vẻ nhận lời. Quạ ra khỏi nhà, vếch liền nghĩ ngay đến việc phải trả mối thù xưa. Vếch cầm từng con quạ con ủi vào đít nồi. Cả đàn quạ con đều bị nhuộm đen từ chân tới hai con mắt như thế. Quạ về nhà thấy thế, không lo đi tắm rửa cho con mà chỉ lao vào đánh vếch. Nếu không có các loài chim đến can ngăn, chắc đã gây ra thiệt mạng, vì chẳng ai chịu thua ai.\n\n[[anh:4]]\n\nVì vậy, đến nay ta thấy loài quạ đen bóng thường đi kiếm ăn ban ngày. Còn vếch lấm chấm hoa mơ, thường đi kiếm mồi ăn vào chập tối hoặc ban đêm. Vì cả hai đều thề không sống chung với nhau từ khi xảy ra chuyện xích mích trầm trọng đó, nên mỗi loài đều đã có cách kiếm sống riêng.\n\n[[anh:5]]\n\n\nÝ NGHĨA VÀ BÀI HỌC\nTruyện thể hiện trí tưởng tượng phong phú của người H’rê trong cách lý giải đặc điểm và tập tính các loài chim, đồng thời nhắc nhở con người có trách nhiệm khi được tin tưởng, không đùa nghịch làm tổn thương người khác, biết bao dung và giải quyết mâu thuẫn bằng hòa giải. Không lấy oán trả oán, bởi sự trả thù có thể phá vỡ tình bạn và sự đoàn kết trong cộng đồng. Đây là cách lý giải dân gian, không phải kết luận khoa học về nguồn gốc màu lông hoặc tập tính của chim.",
+      "hre": "",
+      "image": "vechqua-05.png",
+      "audio": "",
+      "video": "",
+      "gallery": [
+        {
+          "src": "vechqua-01.png",
+          "caption": "Vếch và quạ sống chung một nhà"
+        },
+        {
+          "src": "vechqua-02.png",
+          "caption": "Quạ bôi nhọ nồi lên đàn vếch con"
+        },
+        {
+          "src": "vechqua-03.png",
+          "caption": "Vếch mẹ tắm cho con bên suối"
+        },
+        {
+          "src": "vechqua-04.png",
+          "caption": "Vếch trả thù quạ"
+        },
+        {
+          "src": "vechqua-05.png",
+          "caption": "Hai loài chim có cách kiếm sống riêng"
+        }
+      ],
+      "attachments": []
     }
   ],
   "media": [
