@@ -78,7 +78,7 @@ function enhanceIndex(html, records){
     const markup='<details class="seo-archive" style="margin-top:24px"><summary style="cursor:pointer;font-weight:600;color:#244b38">'+label+'</summary><ul style="margin:12px 0 0;line-height:1.9">'+list.map(r=>'<li><a style="color:#244b38" href="'+esc(r.url)+'">'+esc(r.item.title)+'</a></li>').join('')+'</ul></details>';
     html=html.replace(re,(_,div)=>div+'\n'+markup);
   }
-  return html;
+  return html.replace(/(\b(?:app|data)\.js)\?v=[^"']+/g,'$1?v=2.7.1');
 }
 // Never overwrite the repository. Copy only into a fresh build directory.
 if(ROOT===OUT||ROOT.startsWith(OUT+path.sep))throw Error('Thư mục đích không được là thư mục nguồn hoặc thư mục cha.');

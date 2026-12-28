@@ -88,15 +88,20 @@ function archiveCollections(key){
   }
   return folders;
 }
+function profilePortrait(x){return urlValue(x.portrait??(x.legacy?x.image:""));}
+function profileLinks(x){return (Array.isArray(x.articleLinks)?x.articleLinks:[]).map(v=>typeof v==="string"?{url:v,title:""}:v||{}).filter(v=>/^https?:\/\//i.test(String(v.url||""))&&HREMedia.url(v.url,true));}
 function archiveBody(x){
   const images=gallery(x), media=HREMedia.storyMedia(x);
   const link=HREMedia.url(x.url,true);
   const layout=storyLayout(x.body||"",images);
-  return (x.summary?'<p class="archive-summary">'+safe(x.summary)+'</p>':'')+
+  const portrait=profilePortrait(x),links=profileLinks(x);
+  return (portrait?'<figure style="max-width:240px;margin:0 0 18px"><a href="'+safe(portrait)+'" target="_blank" rel="noopener noreferrer"><img src="'+safe(portrait)+'" alt="Ảnh chân dung '+safe(x.title||'nghệ nhân')+'" loading="lazy" style="display:block;max-width:100%;max-height:300px;object-fit:contain;border-radius:8px"></a><figcaption style="font-size:13px;margin-top:6px">'+safe(x.title||'Ảnh chân dung')+'</figcaption></figure>':'')+
+    (x.summary?'<p class="archive-summary">'+safe(x.summary)+'</p>':'')+
     (x.body?'<div class="archive-body">'+layout.html+'</div>':'')+
     (layout.remaining.length?'<div class="gallery-grid archive-gallery">'+layout.remaining.map(({g,i})=>figureMarkup(g,i)).join("")+'</div>':'')+
     media.map(a=>'<section class="archive-media"><h4>'+safe(a.title||(a.kind==="audio"?"Bản thu âm":"Video"))+'</h4>'+player(a.url,a.kind,a.title||x.title,a.mode)+'<p class="media-credit">'+safe([HREMedia.originLabel(a.origin),a.source].filter(Boolean).join(" · "))+'</p></section>').join("")+
     (link?player(link,"article",x.title):'')+
+    (links.length?'<section style="margin:20px 0"><h4>Bài viết liên quan</h4><ul style="padding-left:22px;line-height:1.9">'+links.map(a=>'<li><a href="'+safe(a.url)+'" target="_blank" rel="noopener noreferrer" style="color:#244b38;overflow-wrap:anywhere">'+safe(a.title||a.url)+' ↗</a></li>').join('')+'</ul></section>':'')+
     (x.source?'<p class="archive-source">Nguồn / quyền sử dụng: '+safe(x.source)+'</p>':'')||
     '<p>Đang bổ sung nội dung.</p>';
 }
@@ -120,8 +125,8 @@ function renderArchive(key){
       for(const x of entries){
         const d=document.createElement("details");d.className="archive-entry";
         const meta=[x.author,x.location,x.date].filter(Boolean).join(" · ");
-        const kinds=[x.body||x.summary||x.url?"Bài viết":"",gallery(x).length?"Ảnh":"",HREMedia.storyMedia(x).some(a=>a.kind==="audio")?"Âm thanh":"",HREMedia.storyMedia(x).some(a=>a.kind==="video")?"Video":""].filter(Boolean);
-        d.innerHTML='<summary><span><strong>'+safe(x.title)+'</strong>'+(meta?'<small>'+safe(meta)+'</small>':'')+'</span><small class="archive-kinds">'+safe(kinds.join(" · "))+'</small></summary><div class="archive-entry-content"></div>';
+        const kinds=[x.body||x.summary||x.url||profileLinks(x).length?"Bài viết":"",gallery(x).length||profilePortrait(x)?"Ảnh":"",HREMedia.storyMedia(x).some(a=>a.kind==="audio")?"Âm thanh":"",HREMedia.storyMedia(x).some(a=>a.kind==="video")?"Video":""].filter(Boolean);
+        d.innerHTML='<summary>'+(profilePortrait(x)?'<img src="'+safe(profilePortrait(x))+'" alt="" loading="lazy" style="width:52px;height:64px;flex:0 0 52px;object-fit:cover;border-radius:6px">':'')+'<span><strong>'+safe(x.title)+'</strong>'+(meta?'<small>'+safe(meta)+'</small>':'')+'</span><small class="archive-kinds">'+safe(kinds.join(" · "))+'</small></summary><div class="archive-entry-content"></div>';
         d.addEventListener("toggle",()=>{
           const body=d.querySelector(".archive-entry-content");
           if(!d.open){body.replaceChildren();return;}
