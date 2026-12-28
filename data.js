@@ -603,6 +603,24 @@ window.HRE_DATA = {
       "portrait": "nghe-nhan-Dinh-B'rum.jpg",
       "articleLinks": [],
       "attachments": []
+    },
+    {
+      "id": "tu-lieu-04",
+      "folder": "Hồ sơ nghệ nhân",
+      "title": "Nữ nghệ nhân Hrê dành trọn tâm huyết cho văn hóa truyền thống",
+      "author": "",
+      "location": "",
+      "date": "28/12/2026",
+      "summary": "à Đinh Thị Tuyết (56 tuổi), một nghệ nhân ở thôn 7, xã An Lão (Gia Lai), vẫn lặng lẽ gìn giữ và trao truyền văn hóa của dân tộc mình bằng tình yêu và đam mê. Nhờ vậy, tiếng cồng chiêng và làn điệu dân ca của đồng bào Hrê vẫn vang vọng khắp các thôn làng.",
+      "body": "",
+      "gallery": [],
+      "audio": "",
+      "video": "https://dantocphattrien.vietnamnet.vn/nu-nghe-nhan-hre-danh-tron-tam-huyet-cho-van-hoa-truyen-thong-70238.html",
+      "url": "https://dantocphattrien.vietnamnet.vn/nu-nghe-nhan-hre-danh-tron-tam-huyet-cho-van-hoa-truyen-thong-70238.html",
+      "source": "",
+      "portrait": "https://vnn.1cdn.vn/2025/10/17/uploads-2025-thang-10-ngay-16-nhat-btuyet1.jpg",
+      "articleLinks": [],
+      "attachments": []
     }
   ],
   "studentPosts": [
