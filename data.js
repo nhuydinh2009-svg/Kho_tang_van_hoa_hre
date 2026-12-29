@@ -754,7 +754,7 @@ window.HRE_DATA = {
       "video": "https://www.facebook.com/reel/1352741426324524",
       "url": "",
       "source": "",
-      "portrait": "nghe-nhan-Dinh-B'rum.jpg",
+      "portrait": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNyYoWM_iNAsFiaPHGLA-vgQ3uI1Oj-Od0ivzUS7moZPXE-d-PVJKDwFM&s=10",
       "articleLinks": [],
       "attachments": []
     },
