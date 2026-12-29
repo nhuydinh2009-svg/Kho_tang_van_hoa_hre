@@ -495,6 +495,23 @@ window.HRE_DATA = {
       "video": "https://www.youtube.com/watch?v=qgDwPEYMzKo",
       "gallery": [],
       "attachments": []
+    },
+    {
+      "id": "DC004",
+      "type": "song",
+      "songType": "ka-leu",
+      "title": "KA LÊU TÌM VỢ",
+      "summary": "",
+      "narrator": "Đinh Nhật Tân",
+      "location": "xã Sơn Hạ, tỉnh Quảng Ngãi",
+      "source": "Tự hào Tây nguyên",
+      "vi": "",
+      "hre": "",
+      "image": "",
+      "audio": "",
+      "video": "https://www.youtube.com/watch?v=9z1dtZIFt9s",
+      "gallery": [],
+      "attachments": []
     }
   ],
   "media": [
