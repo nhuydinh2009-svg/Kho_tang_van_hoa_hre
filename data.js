@@ -688,9 +688,20 @@ window.HRE_DATA = {
     },
     {
       "name": "Nga Ri Vê - Nhà nghiên cứu văn hóa dân gian tiêu biểu của đồng bào H'rê",
-      "role": "nhà thơ, nhà giáo và nhà nghiên cứu văn hóa dân gian tiêu biểu của đồng bào Hrê",
-      "place": "Sơn Hà",
-      "note": "là nhà thơ, nhà giáo và nhà nghiên cứu văn hóa dân gian tiêu biểu của đồng bào Hrê. Trưởng thành từ thế hệ học sinh miền Nam ra Bắc, sau năm 1975, bà là người đầu tiên đặt nền móng xây dựng chương trình phát thanh tiếng Hrê tại Quảng Ngãi. Với hơn nửa thế kỷ gắn bó cùng buôn làng, bà đã xuất bản nhiều tập thơ, truyện ký và các công trình biên khảo giá trị như Đóa hoa rừng, Truyện cổ H'rê, Văn hóa dân gian dân tộc Hrê Quảng Ngãi...,\nĐược ví như \"người giữ lửa\" của đại ngàn Trường Sơn – Quảng Ngãi, nhà thơ Nga Ri Vê dành trọn tâm huyết cho việc điền dã, ghi chép và phục dựng những giá trị văn hóa nguyên bản của người Hrê. Những trang viết của bà không chỉ mang hơi thở mộc mạc, giàu chất thơ của núi rừng mà còn là nguồn tư liệu quý giá, giúp thế hệ trẻ hôm nay hiểu và tự hào hơn về cội nguồn dân tộc mình."
+      "role": "hà thơ, nhà giáo và nhà nghiên cứu văn hóa dân gian tiêu biểu của đồng bào Hrê",
+      "place": "xã Sơn Hà",
+      "note": "là nhà thơ, nhà giáo và nhà nghiên cứu văn hóa dân gian tiêu biểu của đồng bào Hrê. Trưởng thành từ thế hệ học sinh miền Nam ra Bắc, sau năm 1975, bà là người đầu tiên đặt nền móng xây dựng chương trình phát thanh tiếng Hrê tại Quảng Ngãi. Với hơn nửa thế kỷ gắn bó cùng buôn làng, bà đã xuất bản nhiều tập thơ, truyện ký và các công trình biên khảo giá trị như Đóa hoa rừng, Truyện cổ H'rê, Văn hóa dân gian dân tộc Hrê Quảng Ngãi...,\nĐược ví như \"người giữ lửa\" của đại ngàn Trường Sơn – Quảng Ngãi, nhà thơ Nga Ri Vê dành trọn tâm huyết cho việc điền dã, ghi chép và phục dựng những giá trị văn hóa nguyên bản của người Hrê. Những trang viết của bà không chỉ mang hơi thở mộc mạc, giàu chất thơ của núi rừng mà còn là nguồn tư liệu quý giá, giúp thế hệ trẻ hôm nay hiểu và tự hào hơn về cội nguồn dân tộc mình.",
+      "portrait": "https://sacmauthoigian.wordpress.com/wp-content/uploads/2012/12/images289551_hove.jpg",
+      "articleLinks": [
+        {
+          "title": "Cô Nga Ri Vê - Người truy tìm Tri Thức văn hoá cổ của người H'rê",
+          "url": "https://www.youtube.com/watch?v=9J76Y8mOzgM&t=1s"
+        },
+        {
+          "title": "Nhà thơ Hơ Vê (Ngarivê)",
+          "url": "https://sacmauthoigian.wordpress.com/2012/12/17/nha-tho-ho-ve-ngarive/"
+        }
+      ]
     }
   ],
   "projectEmail": "nhuydinh2009@gmail.com",
