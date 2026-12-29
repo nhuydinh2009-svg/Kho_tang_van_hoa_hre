@@ -590,9 +590,21 @@ window.HRE_DATA = {
   ],
   "topics": [
     {
-      "icon": "▧",
+      "icon": "▧ TP001",
       "title": "Trang phục & thổ cẩm",
-      "description": "Hoa văn, kỹ thuật dệt, trang phục và ý nghĩa trong đời sống."
+      "description": "Hoa văn, kỹ thuật dệt, trang phục và ý nghĩa trong đời sống.",
+      "videoLinks": [
+        {
+          "title": "",
+          "url": "https://www.youtube.com/watch?v=Ht3_t5lo9Ow"
+        }
+      ],
+      "articleLinks": [
+        {
+          "title": "Dân tộc Hrê",
+          "url": "https://www.youtube.com/watch?v=Ht3_t5lo9Ow"
+        }
+      ]
     },
     {
       "icon": "⌂",
