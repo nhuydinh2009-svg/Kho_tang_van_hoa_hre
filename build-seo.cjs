@@ -1,4 +1,4 @@
-/* H're Heritage 2.7 — build-only SEO enhancement, Node.js 20+; no dependencies. */
+/* H're Heritage 2.8 — build-only SEO enhancement, Node.js 20+; no dependencies. */
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
@@ -6,6 +6,7 @@ const vm = require('node:vm');
 const ROOT = path.resolve(process.argv[2] || '.');
 const OUT = path.resolve(process.argv[3] || '_site');
 const BASE = 'https://nhuydinh2009-svg.github.io/Kho_tang_van_hoa_hre/';
+const MOBILE_LINK = '<link rel="stylesheet" href="'+BASE+'mobile.css?v=2.8">';
 const NAME = "Kho tàng văn hóa H’rê – H’rê Heritage";
 const DESC = 'Kho tư liệu văn hóa H’rê tại Quảng Ngãi: truyện cổ, dân ca Ka lêu, Ka choi, lời kể nghệ nhân, hình ảnh và sản phẩm học sinh.';
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -63,7 +64,7 @@ function page(x,record,all){
   const legacy=BASE+'#item='+encodeURIComponent(record.id);
   const remaining=main.remaining.map(({g,i})=>figure(g,i)).join('');
   const related=all.filter(r=>r.group===record.group&&r.id!==record.id).slice(0,5).map(r=>'<li><a href="'+esc(r.url)+'">'+esc(r.item.title)+'</a></li>').join('');
-  return '<!doctype html>\n<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#244b38">\n'+tags({title,description:desc,url:record.url,image,type:'article'})+'\n<link rel="stylesheet" href="'+BASE+'seo-detail.css?v=2.7"></head><body><header class="detail-header"><a href="'+BASE+'">'+esc(NAME)+'</a></header><main class="detail-wrap"><nav aria-label="Đường dẫn"><a href="'+BASE+'">Trang chủ</a> / <a href="'+BASE+(x.type==='song'?'#songArchive':'#stories')+'">'+esc(category(x))+'</a></nav><article><p class="detail-badge">'+esc(category(x))+'</p><h1>'+esc(x.title)+'</h1>'+(meta.length?'<p class="detail-meta">'+esc(meta.join(' · '))+'</p>':'')+'<div class="detail-actions"><a href="'+esc(legacy)+'">Mở tư liệu đầy đủ (nghe, đọc, QR)</a><a href="'+BASE+'">Về kho tàng</a></div>'+(summary&&vi&&flat(summary)!==flat(vi)?'<h2>Giới thiệu</h2>'+paragraphs(summary):'')+(main.html?'<h2>Tư liệu tiếng Việt</h2>'+main.html:'')+(remaining?'<h2>Tranh minh họa</h2>'+remaining:'')+(hre?'<h2>Nguyên bản tiếng H’rê</h2>'+original.html:'')+detailMedia(x)+(x.source?'<p class="credit">Nguồn tư liệu: '+esc(x.source)+'</p>':'')+'</article>'+(related?'<aside class="detail-related"><h2>Tư liệu cùng chuyên mục</h2><ul>'+related+'</ul></aside>':'')+'</main><footer class="detail-footer">Tôn trọng cộng đồng – ghi rõ nguồn tư liệu – xin phép trước khi công bố.</footer></body></html>';
+  return '<!doctype html>\n<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#244b38">\n'+tags({title,description:desc,url:record.url,image,type:'article'})+'\n<link rel="stylesheet" href="'+BASE+'seo-detail.css?v=2.7">'+MOBILE_LINK+'</head><body><header class="detail-header"><a href="'+BASE+'">'+esc(NAME)+'</a></header><main class="detail-wrap"><nav aria-label="Đường dẫn"><a href="'+BASE+'">Trang chủ</a> / <a href="'+BASE+(x.type==='song'?'#songArchive':'#stories')+'">'+esc(category(x))+'</a></nav><article><p class="detail-badge">'+esc(category(x))+'</p><h1>'+esc(x.title)+'</h1>'+(meta.length?'<p class="detail-meta">'+esc(meta.join(' · '))+'</p>':'')+'<div class="detail-actions"><a href="'+esc(legacy)+'">Mở tư liệu đầy đủ (nghe, đọc, QR)</a><a href="'+BASE+'">Về kho tàng</a></div>'+(summary&&vi&&flat(summary)!==flat(vi)?'<h2>Giới thiệu</h2>'+paragraphs(summary):'')+(main.html?'<h2>Tư liệu tiếng Việt</h2>'+main.html:'')+(remaining?'<h2>Tranh minh họa</h2>'+remaining:'')+(hre?'<h2>Nguyên bản tiếng H’rê</h2>'+original.html:'')+detailMedia(x)+(x.source?'<p class="credit">Nguồn tư liệu: '+esc(x.source)+'</p>':'')+'</article>'+(related?'<aside class="detail-related"><h2>Tư liệu cùng chuyên mục</h2><ul>'+related+'</ul></aside>':'')+'</main><footer class="detail-footer">Tôn trọng cộng đồng – ghi rõ nguồn tư liệu – xin phép trước khi công bố.</footer></body></html>';
 }
 function escapeReg(v){return v.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
 function appendBefore(html, needle, addition){if(!html.includes(needle))throw Error('Không tìm thấy vị trí '+needle+' trong index.html; dừng để bảo toàn website.');return html.replace(needle,addition+'\n'+needle);}
@@ -78,12 +79,13 @@ function enhanceIndex(html, records){
     const markup='<details class="seo-archive" style="margin-top:24px"><summary style="cursor:pointer;font-weight:600;color:#244b38">'+label+'</summary><ul style="margin:12px 0 0;line-height:1.9">'+list.map(r=>'<li><a style="color:#244b38" href="'+esc(r.url)+'">'+esc(r.item.title)+'</a></li>').join('')+'</ul></details>';
     html=html.replace(re,(_,div)=>div+'\n'+markup);
   }
-  return html.replace(/(\b(?:app|data)\.js)\?v=[^"']+/g,'$1?v=2.7.1');
+  html=appendBefore(html,'</head>',MOBILE_LINK);
+  return html.replace(/(\b(?:app|data)\.js)\?v=[^"']+/g,'$1?v=2.8');
 }
 // Never overwrite the repository. Copy only into a fresh build directory.
 if(ROOT===OUT||ROOT.startsWith(OUT+path.sep))throw Error('Thư mục đích không được là thư mục nguồn hoặc thư mục cha.');
 if(fs.existsSync(OUT)&&fs.readdirSync(OUT).length)throw Error('Thư mục đích phải trống; không xoá tệp có sẵn.');
-for(const f of ['index.html','data.js','app.js','styles.css'])if(!fs.existsSync(path.join(ROOT,f)))throw Error('Thiếu '+f);
+for(const f of ['index.html','data.js','app.js','styles.css','mobile.css'])if(!fs.existsSync(path.join(ROOT,f)))throw Error('Thiếu '+f);
 const context=vm.createContext({window:{}}); vm.runInContext(read('data.js'),context,{timeout:1500,filename:'data.js'});
 const data=context.window.HRE_DATA;if(!data||!Array.isArray(data.stories))throw Error('data.js không có window.HRE_DATA.stories.');
 const records=[], ids=new Set(), routes=new Set();
@@ -113,6 +115,14 @@ const urls=[BASE,...records.map(r=>r.url)];
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>'  <url><loc>'+esc(u)+'</loc></url>').join('\n')+'\n</urlset>\n');
 write('.nojekyll','');
 // Keep admin accessible, but not a search landing page.
-if(fs.existsSync(path.join(OUT,'admin.html'))){const html=read('admin.html');if(!/<meta\b[^>]*name=["']robots["']/i.test(html))write('admin.html',appendBefore(html,'</head>','<meta name="robots" content="noindex">'));}
+if(fs.existsSync(path.join(OUT,'admin.html'))){
+  let html=read('admin.html');
+  if(!/<meta\b[^>]*name=["']robots["']/i.test(html))html=appendBefore(html,'</head>','<meta name="robots" content="noindex">');
+  html=appendBefore(html,'</head>',MOBILE_LINK);
+  html=html.replace(/<html\b/i,'<html data-hre-admin');
+  html=html.replace(/(\b(?:admin|data)\.js)\?v=[^"']+/g,'$1?v=2.8');
+  html=html.replace(/>2\.(?:6|7\.1)<\/small>/,'>2.8</small>');
+  write('admin.html',html);
+}
 for(const r of records)if(!fs.existsSync(path.join(OUT,r.route,'index.html')))throw Error('Thiếu trang '+r.route);
-console.log('H’rê Heritage 2.7: '+records.length+' trang tư liệu, '+urls.length+' URL sitemap. Không sửa data.js/source.');
+console.log('H’rê Heritage 2.8: '+records.length+' trang tư liệu, '+urls.length+' URL sitemap. Không sửa data.js/source.');
