@@ -1,4 +1,4 @@
-/* H're Heritage 2.8 — build-only SEO enhancement, Node.js 20+; no dependencies. */
+/* H're Heritage 2.8.1 — build-only SEO enhancement, Node.js 20+; no dependencies. */
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
@@ -79,9 +79,37 @@ function enhanceIndex(html, records){
     const markup='<details class="seo-archive" style="margin-top:24px"><summary style="cursor:pointer;font-weight:600;color:#244b38">'+label+'</summary><ul style="margin:12px 0 0;line-height:1.9">'+list.map(r=>'<li><a style="color:#244b38" href="'+esc(r.url)+'">'+esc(r.item.title)+'</a></li>').join('')+'</ul></details>';
     html=html.replace(re,(_,div)=>div+'\n'+markup);
   }
-  html=appendBefore(html,'</head>',MOBILE_LINK);
-  return html.replace(/(\b(?:app|data)\.js)\?v=[^"']+/g,'$1?v=2.8');
+  html=appendBefore(html,'</head>',MOBILE_LINK+'<link rel="stylesheet" href="'+BASE+'culture-links.css?v=2.8.1">');
+  return html.replace(/(\b(?:app|data)\.js)\?v=[^"']+/g,'$1?v=2.8.1');
 }
+const ADMIN_CULTURE="// H're Heritage 2.8.1 — separate topic links, without changing the other forms.\nfunction topicLinkValues(x,key){\n  const existing=x[key];\n  if(Array.isArray(existing))return existing.map(v=>typeof v===\"string\"?{url:v}:v||{});\n  const old=key===\"videoLinks\"?x.video:x.url;\n  return typeof old===\"string\"&&old.trim()?[{url:old}]:[];\n}\nfunction topicLinkEditor(container,x,key,heading,buttonText,kind){\n  const box=el(\"div\",{className:\"wide\"}),list=el(\"div\",{id:\"topic_\"+key});\n  box.append(el(\"h2\",{},heading),el(\"p\",{className:\"note\"},kind===\"video\"?\"Dán URL video công khai, ví dụ YouTube hoặc youtu.be. Video được nhúng nếu nền tảng cho phép.\":\"Dán URL bài viết gốc từ báo, website hoặc trang tư liệu; không cần sao chép bài viết.\"),list);\n  function addRow(v={}){\n    const row=el(\"div\",{className:\"attachment\"});\n    const title=el(\"input\",{value:v.title||\"\",placeholder:kind===\"video\"?\"Tên video (không bắt buộc)\":\"Tiêu đề bài viết (không bắt buộc)\"}),url=el(\"input\",{type:\"url\",value:v.url||\"\",placeholder:\"https://…\"});\n    title.dataset.topicKey=\"title\";url.dataset.topicKey=\"url\";\n    title.oninput=url.oninput=()=>dirty=true;\n    const titleLabel=el(\"label\",{},\"Tiêu đề\"),urlLabel=el(\"label\",{},\"Đường dẫn URL\");titleLabel.append(title);urlLabel.append(url);\n    const remove=el(\"button\",{type:\"button\",className:\"danger\"},\"Xóa liên kết\");remove.onclick=()=>{row.remove();dirty=true;};\n    row.append(titleLabel,urlLabel,remove);list.append(row);\n  }\n  const saved=topicLinkValues(x,key);saved.forEach(addRow);\n  if(!saved.length)addRow();\n  const add=el(\"button\",{type:\"button\",className:\"secondary\"},buttonText);add.onclick=()=>{addRow();dirty=true;};box.append(add);container.append(box);\n}\nfunction saveTopicLinks(x){\n  for(const key of [\"videoLinks\",\"articleLinks\"]){\n    const rows=[...$(\"#topic_\"+key).children];\n    const values=rows.map(row=>Object.fromEntries([...row.querySelectorAll(\"[data-topic-key]\")].map(i=>[i.dataset.topicKey,i.value.trim()]))).filter(v=>v.title||v.url);\n    for(const v of values){\n      try{const u=new URL(v.url);if(!/^https?:\\/\\//i.test(v.url)||![\"http:\",\"https:\"].includes(u.protocol)||u.username||u.password)throw Error(\"URL\");}\n      catch{alert(\"Mỗi liên kết văn hóa cần URL đầy đủ bắt đầu bằng https:// hoặc http://. Xóa dòng trống nếu không dùng.\");return false;}\n    }\n    x[key]=values;\n  }\n  return true;\n}\n";
+const PUBLIC_CULTURE="// H're Heritage 2.8.1 — safe source links; create video players only on demand.\nfunction topicPublicLinks(t,key){\n  const legacy=key===\"videoLinks\"?t.video:t.url;\n  return (Array.isArray(t[key])?t[key]:typeof legacy===\"string\"?[legacy]:[]).map(v=>typeof v===\"string\"?{url:v}:v||{}).filter(v=>{\n    try{const u=new URL(v.url);return /^https?:\\/\\//i.test(v.url)&&[\"http:\",\"https:\"].includes(u.protocol)&&!u.username&&!u.password;}catch{return false;}\n  });\n}\nfunction topicSourceLink(v,label){\n  return '<a class=\"topic-source-link\" href=\"'+safe(v.url)+'\" target=\"_blank\" rel=\"noopener noreferrer\">'+safe(v.title||label)+' ↗</a>';\n}\nfunction topicCard(t,i){\n  const videos=topicPublicLinks(t,\"videoLinks\"),articles=topicPublicLinks(t,\"articleLinks\");\n  return '<article class=\"topic-card\"><span>'+safe(t.icon||\"✧\")+'</span><h3>'+safe(t.title)+'</h3><p>'+safe(t.description)+'</p>'+\n    (videos.length||articles.length?'<details class=\"topic-resources\" data-topic-index=\"'+i+'\"><summary>Xem tư liệu ('+(videos.length+articles.length)+')</summary>'+\n    (videos.length?'<section><h4>Video liên quan</h4>'+videos.map((v,j)=>'<div class=\"topic-video\"><h5>'+safe(v.title||\"Video \"+(j+1))+'</h5><div class=\"topic-player\" data-video-index=\"'+j+'\"></div>'+topicSourceLink(v,\"Mở video gốc\")+'</div>').join(\"\")+'</section>':'')+\n    (articles.length?'<section><h4>Bài viết liên quan</h4><ul>'+articles.map(v=>'<li>'+topicSourceLink(v,v.url)+'</li>').join(\"\")+'</ul></section>':'')+'</details>':'')+'</article>';\n}\nfunction mountTopicResources(){\n  const topics=Array.isArray(data.topics)?data.topics:[];\n  const root=$(\"#topicGrid\");if(!root)return;\n  root.innerHTML=topics.map(topicCard).join(\"\");\n  root.querySelectorAll(\".topic-resources\").forEach(details=>details.addEventListener(\"toggle\",()=>{\n    const videos=topicPublicLinks(topics[Number(details.dataset.topicIndex)],\"videoLinks\");\n    details.querySelectorAll(\".topic-player\").forEach(box=>{\n      if(!details.open){box.replaceChildren();return;}\n      const v=videos[Number(box.dataset.videoIndex)];if(!v)return;\n      box.innerHTML=player(v.url,\"video\",v.title||\"Video văn hóa\",\"auto\");HREMedia.bind(box);\n    });\n  }));\n}\n";
+const CULTURE_CSS=".topic-card{min-width:0;overflow-wrap:anywhere}\n.topic-resources{margin-top:14px;border-top:1px solid #d7ccba;padding-top:8px;font-size:14px}\n.topic-resources summary{cursor:pointer;color:#244b38;font-weight:650;min-height:44px;display:flex;align-items:center;gap:6px}\n.topic-resources summary::before{content:\"▸\"}.topic-resources[open] summary::before{content:\"▾\"}\n.topic-resources h4{font-size:14px;color:#244b38;margin:12px 0 6px}\n.topic-resources h5{font-size:13px;margin:10px 0 6px}\n.topic-resources ul{padding-left:18px;margin:6px 0;line-height:1.7}\n.topic-source-link{display:inline-block;color:#244b38;font-weight:600;overflow-wrap:anywhere;padding:8px 0}\n.topic-video{margin:8px 0 16px;min-width:0}\n.topic-player iframe,.topic-player video{max-width:100%;width:100%;height:auto;aspect-ratio:16/9;border:0;display:block}\n.topic-player iframe.hre-portrait{aspect-ratio:9/16}\n.topic-resources .hre-player,.topic-resources .hre-original{min-width:0;max-width:100%;overflow-wrap:anywhere}\n@media(max-width:700px){.topic-resources{font-size:14px}.topic-resources .topic-source-link{min-height:44px}}\n";
+
+function injectOnce(source,anchor,addition,label){
+  const i=source.indexOf(anchor);
+  if(i<0||source.indexOf(anchor,i+anchor.length)>=0)throw Error('Không khớp mã '+label+'; dừng để bảo toàn thay đổi hiện tại.');
+  return source.slice(0,i)+addition+source.slice(i);
+}
+function patchCultureAdmin(source){
+  if(source.includes('function saveTopicLinks('))return source;
+  source=injectOnce(source,'function render(){',ADMIN_CULTURE,'admin/render');
+  source=injectOnce(source,'  if(index===-1&&$("#f_id"))',
+    '  if(group==="topics"){topicLinkEditor(f,x,"videoLinks","Video YouTube / video liên quan","+ Thêm video","video");topicLinkEditor(f,x,"articleLinks","Bài viết từ các trang khác","+ Thêm bài viết","article");}\n','admin/fields');
+  const start=source.indexOf('$("#editForm").onsubmit=');
+  if(start<0)throw Error('Không tìm thấy form quản trị.');
+  const offset=source.indexOf('  if(group==="stories"||isArchive()){',start);
+  if(offset<0)throw Error('Không tìm thấy vị trí lưu văn hóa.');
+  return source.slice(0,offset)+'  if(group==="topics"&&!saveTopicLinks(x))return;\n'+source.slice(offset);
+}
+function patchCulturePublic(source){
+  if(source.includes('function mountTopicResources('))return source;
+  source=injectOnce(source,'function renderOther(){',PUBLIC_CULTURE,'app/renderOther');
+  const old=/^  \$\("#topicGrid"\)\.innerHTML=\(data\.topics\|\|\[\]\)\.map\(t=>[^\n]+$/m;
+  if(!old.test(source))throw Error('Không tìm thấy thẻ chủ đề văn hóa; dừng để bảo toàn giao diện.');
+  return source.replace(old,'  mountTopicResources();');
+}
+
 // Never overwrite the repository. Copy only into a fresh build directory.
 if(ROOT===OUT||ROOT.startsWith(OUT+path.sep))throw Error('Thư mục đích không được là thư mục nguồn hoặc thư mục cha.');
 if(fs.existsSync(OUT)&&fs.readdirSync(OUT).length)throw Error('Thư mục đích phải trống; không xoá tệp có sẵn.');
@@ -109,6 +137,8 @@ for(const entry of fs.readdirSync(ROOT,{withFileTypes:true})){
   else if(entry.isFile())fs.copyFileSync(src,dst);
 }
 write('index.html',enhanceIndex(read('index.html'),records));
+write('app.js',patchCulturePublic(read('app.js')));
+write('culture-links.css',CULTURE_CSS);
 write('seo-detail.css',detailCSS);
 for(const r of records)write(r.route+'index.html',page(r.item,r,records));
 const urls=[BASE,...records.map(r=>r.url)];
@@ -120,9 +150,11 @@ if(fs.existsSync(path.join(OUT,'admin.html'))){
   if(!/<meta\b[^>]*name=["']robots["']/i.test(html))html=appendBefore(html,'</head>','<meta name="robots" content="noindex">');
   html=appendBefore(html,'</head>',MOBILE_LINK);
   html=html.replace(/<html\b/i,'<html data-hre-admin');
-  html=html.replace(/(\b(?:admin|data)\.js)\?v=[^"']+/g,'$1?v=2.8');
-  html=html.replace(/>2\.(?:6|7\.1)<\/small>/,'>2.8</small>');
+  html=html.replace(/(\b(?:admin|data)\.js)\?v=[^"']+/g,'$1?v=2.8.1');
+  html=html.replace(/>2\.(?:6|7\.1)<\/small>/,'>2.8.1</small>');
+  html=html.replace(/(<option\s+value=["']topics["']>)[^<]*(<\/option>)/i,'$1Văn hóa trong nhịp sống$2');
+  write('admin.js',patchCultureAdmin(read('admin.js')));
   write('admin.html',html);
 }
 for(const r of records)if(!fs.existsSync(path.join(OUT,r.route,'index.html')))throw Error('Thiếu trang '+r.route);
-console.log('H’rê Heritage 2.8: '+records.length+' trang tư liệu, '+urls.length+' URL sitemap. Không sửa data.js/source.');
+console.log('H’rê Heritage 2.8.1: '+records.length+' trang tư liệu, '+urls.length+' URL sitemap. Không sửa data.js/source.');
