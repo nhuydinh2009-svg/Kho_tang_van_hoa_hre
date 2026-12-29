@@ -629,9 +629,21 @@ window.HRE_DATA = {
       "description": "Không gian cư trú, sinh hoạt gia đình và cộng đồng."
     },
     {
-      "icon": "♫",
+      "icon": "♫NC001",
       "title": "Nhạc cụ & cồng chiêng",
-      "description": "Nhạc cụ, chiêng Ba và không gian diễn xướng."
+      "description": "Nhạc cụ, chiêng Ba và không gian diễn xướng.",
+      "videoLinks": [
+        {
+          "title": "Nghệ thuật trình diễn Chiêng Ba của đồng bào H'rê ở vùng núi Ba Tơ",
+          "url": "https://www.facebook.com/share/v/1HEaABhHid/"
+        }
+      ],
+      "articleLinks": [
+        {
+          "title": "Nghệ thuật trình diễn Chiêng ba của người Hrê huyện Ba Tơ, tỉnh Quảng Ngãi - Di sản văn hóa phi vật thể cấp quốc gia",
+          "url": "https://vanhoavaphattrien.vn/nghe-thuat-trinh-dien-chieng-ba-cua-nguoi-hre-huyen-ba-to-tinh-quang-ngai-di-san-van-hoa-phi-vat-the-cap-quoc-gia-a3315.html"
+        }
+      ]
     },
     {
       "icon": "✿",
