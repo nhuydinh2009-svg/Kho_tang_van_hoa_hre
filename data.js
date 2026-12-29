@@ -665,11 +665,15 @@ window.HRE_DATA = {
       "role": "Nghệ nhân / người vắt đất ra nhạc",
       "place": "Làng Ec, thôn Tà Pa, xã vùng cao Sơn Thượng, huyện Sơn Hà. Nay là xã Sơn Hà, tỉnh Quảng",
       "note": "• Họ và tên: Đinh Ngọc Su\n• Quê quán: Làng Ec, thôn Tà Pa, xã Sơn Thượng, huyện Sơn Hà, tỉnh Quảng Ngãi.\n• Danh hiệu: Nghệ nhân Dân gian (Hội Văn nghệ dân gian Việt Nam công nhận); Nghệ nhân Nhân dân (phong tặng năm 2019).\n• Lĩnh vực tiêu biểu: Chế tác, biểu diễn nhạc cụ dân tộc Hrê và hát dân ca (Ca lêu).\n• Dấu ấn di sản:\n\t• Khôi phục và hoàn thiện kỹ thuật chế tác nhạc cụ đất sét Tà vỗ.\n\t• Thành thạo nhiều loại nhạc khí truyền thống Hrê: Ra-ngói, B'rooc, Tà-lía, K'râu, A-khung.\n\t• Tích cực truyền dạy văn hóa âm nhạc dân gian cho thanh thiếu niên bản địa; từng đạt giải cao tại các kỳ liên hoan dân ca toàn quốc và tham gia biểu diễn giao lưu văn hóa quốc tế.",
-      "portrait": "O-SU-3.jpg",
+      "portrait": "https://media3.baotintuc.vn/images/WxRh97abB5z9NfT21A32wYdPvzd0pwV-BaHfQTJ0-nIXIeqze980dRYWNflK65NZ/O-SU-3.jpg.avif",
       "articleLinks": [
         {
           "title": "Người H'rê \"vắt đất ra nhạc\"",
           "url": "https://www.youtube.com/watch?v=p2lf6zyMjAc"
+        },
+        {
+          "title": "Người \"vắt đất ra nhạc\"",
+          "url": "https://baotintuc.vn/nguoi-vat-dat-ra-nhac-post523002.html"
         }
       ]
     },
