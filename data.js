@@ -524,9 +524,9 @@ window.HRE_DATA = {
       "source": "Video do các bạn trong Đội Tuyên Truyền ghi hình tại nhà Đa Năng Trường PTDTNT . Sử dụng cho mục đích giới thiệu, bảo tồn văn hoá dân gian trên website. Không sao chép hoặc dùng cho mục đích thương mại khi chưa được đồng ý",
       "vi": "Lêu lêu lêu lêu ơ em\nHãy gắng học hành ơ em\nNghe theo lời dạy ơ em\nPhấn đấu rèn luyện.\n\n\nHọc hành chăm ngoan ơ éo\nVâng theo Bác Hồ ơ em\nChủ Trương của Đảng\nRọi sáng muôn nhà\n\nQuê hương hôm nay đổi thay\nKhắp xóm khắp buôn vui mừng\nChiêng túc ta lêu vang lừng\nLêu lêu lêu lêu\n\nNào mình cùng cố gắng lên\nTiếp bước cha ông lêu lêu\nXây nước non nhà lêu lêu\nXóm thôn đẹp giàu.",
       "hre": "Lêu lêu lêu lêu ôi vi ỏ\nThê ranh hoc chu ó vi ỏ\nThê tịa vao thày ó ỏ\nThê hoc mà thiq\n\nHocq đoiq proq cá ôi yên\nHọc tía Bac Ho ôi yên\nĐảng khoi pa tô\nVen proq tịa ó và\n\nPlay venhq hi cô đôi mơi\nRim nhem rim play lem vui\nRim noi rim ngay phat trien\nLêu lêu lêu lêu lêu\n\nPi ọ a tân ôi va\nPi ọ don canh ôi va\nDon canh xay dựng đat nươc\nTia tron Bac Ho\n\nLêu lêu lêu lêu lêu lêu",
-      "image": "anh-dc005.jpg",
+      "image": "anh-dc005.jpg.ipg",
       "audio": "",
-      "video": "video-dc005.mp4",
+      "video": "video-dc005.mp4.mp4",
       "gallery": [],
       "attachments": []
     }
