@@ -512,6 +512,23 @@ window.HRE_DATA = {
       "video": "https://www.youtube.com/watch?v=9z1dtZIFt9s",
       "gallery": [],
       "attachments": []
+    },
+    {
+      "id": "DC005",
+      "type": "song",
+      "songType": "ka-leu",
+      "title": "\"Cùng nhau gắng học”",
+      "summary": "Bài Ka lêu khuyên các em chăm ngoan, cố gắng học tập và rèn luyện theo lời Bác Hồ dạy. Lời ca cũng ca ngợi chủ trương của Đảng, niềm vui trước sự đổi thay của quê hương, và nhắn nhủ thế hệ trẻ tiếp bước cha ông, xây dựng xóm làng giàu đẹp.",
+      "narrator": "Người am hiểu về Dân ca Hrê cô Trinh Sơn Uyên và cùng các bạn Đội Tuyên truyền",
+      "location": "Tại Trường PTDTNT",
+      "source": "Video do các bạn trong Đội Tuyên Truyền ghi hình tại nhà Đa Năng Trường PTDTNT . Sử dụng cho mục đích giới thiệu, bảo tồn văn hoá dân gian trên website. Không sao chép hoặc dùng cho mục đích thương mại khi chưa được đồng ý",
+      "vi": "Lêu lêu lêu lêu ơ em\nHãy gắng học hành ơ em\nNghe theo lời dạy ơ em\nPhấn đấu rèn luyện.\n\n\nHọc hành chăm ngoan ơ éo\nVâng theo Bác Hồ ơ em\nChủ Trương của Đảng\nRọi sáng muôn nhà\n\nQuê hương hôm nay đổi thay\nKhắp xóm khắp buôn vui mừng\nChiêng túc ta lêu vang lừng\nLêu lêu lêu lêu\n\nNào mình cùng cố gắng lên\nTiếp bước cha ông lêu lêu\nXây nước non nhà lêu lêu\nXóm thôn đẹp giàu.",
+      "hre": "Lêu lêu lêu lêu ôi vi ỏ\nThê ranh hoc chu ó vi ỏ\nThê tịa vao thày ó ỏ\nThê hoc mà thiq\n\nHocq đoiq proq cá ôi yên\nHọc tía Bac Ho ôi yên\nĐảng khoi pa tô\nVen proq tịa ó và\n\nPlay venhq hi cô đôi mơi\nRim nhem rim play lem vui\nRim noi rim ngay phat trien\nLêu lêu lêu lêu lêu\n\nPi ọ a tân ôi va\nPi ọ don canh ôi va\nDon canh xay dựng đat nươc\nTia tron Bac Ho\n\nLêu lêu lêu lêu lêu lêu",
+      "image": "%E1%BA%A3nh%20c%C3%B4%20uy%C3%AAn%20v%C3%A0%20%C4%91%E1%BB%99i%20tuy%C3%AAn%20truy%E1%BB%81n.jpg",
+      "audio": "",
+      "video": "video_ho%C3%A0n_ch%E1%BB%89nh_c%C3%B4_uy%C3%AAn_1.mp4",
+      "gallery": [],
+      "attachments": []
     }
   ],
   "media": [
