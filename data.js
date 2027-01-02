@@ -529,23 +529,6 @@ window.HRE_DATA = {
       "video": "video_ho%C3%A0n_ch%E1%BB%89nh_c%C3%B4_uy%C3%AAn_1.mp4",
       "gallery": [],
       "attachments": []
-    },
-    {
-      "id": "DC006",
-      "type": "song",
-      "songType": "ka-leu",
-      "title": "PHỤ NỮ GIÚP NHAU VƯỢT KHÓ",
-      "summary": "Các bạn trẻ trong trang phục truyền thống ngồi quây quần trên bậc thềm, cùng nhau biểu diễn và vỗ tay theo nhịp, tạo nên không khí vui tươi, gắn bó.",
-      "narrator": "Bạn Đinh Thị Thuỳ Trang và cùng Đội Tuyên truyền",
-      "location": "Tại Trường PTDTNT",
-      "source": "Video do các bạn trong Đội Tuyên truyền ghi hình tại Trường PTDTNT. Sử dụng cho mục đích giới thiệu, bảo tồn văn hoá dân gian trên website. Không sao chép hoặc dùng cho mục đích thương mại khi chưa được đồng ý.",
-      "vi": "",
-      "hre": "",
-      "image": "ninh%20v%C3%A0%20%C4%91%E1%BB%99i%20tuy%C3%AAn%20truy%E1%BB%81n.jpg",
-      "audio": "video%20b%C3%A9%20trang%20b3.mp4",
-      "video": "video%20b%C3%A9%20trang%20b3.mp4",
-      "gallery": [],
-      "attachments": []
     }
   ],
   "media": [
